@@ -1,0 +1,93 @@
+{
+  "slug": "emergency-saturday-boiler-replacement",
+  "job": "saturday-emergency-boiler-replacement",
+  "status": "draft",
+  "service": "boiler-replacement",
+  "query": "emergency boiler replacement no heat weekend",
+  "short": "Saturday emergency boiler replacement",
+  "h1": "Emergency boiler replacement on a Saturday: piped and wired in one shot",
+  "metaTitle": "Emergency Boiler Replacement on a Saturday | S. Meredith",
+  "description": "A customer needed heat for cool fall nights, so Shane replaced the boiler on a Saturday, piping and wiring the new boiler in one shot.",
+  "answer": "This was an emergency boiler replacement on a Saturday. The customer needed heat for cool fall nights, so Shane piped and wired the new boiler in one shot and made heat the priority. A few loose ends were left to button up later.",
+  "sections": [
+    {
+      "h": "What happened on this job",
+      "p": [
+        "Shane called this an emergency Saturday boiler replacement. The customer stressed needing heat for these cool fall nights.",
+        "So heat was the priority. Shane piped and wired the new boiler in one shot."
+      ]
+    },
+    {
+      "h": "What was left for later",
+      "p": [
+        "Shane is plain about it in the post: a few loose ends were left to go back and button up.",
+        "The new boiler went in first."
+      ]
+    },
+    {
+      "h": "What the photos show",
+      "list": [
+        "The old red boiler and its piping before the replacement.",
+        "The new blue boiler with fresh copper piping and an expansion tank.",
+        "A close view of the new boiler piping."
+      ],
+      "p": [
+        "Shane posted this job in October 2025."
+      ]
+    },
+    {
+      "h": "If you need a boiler replaced in a hurry",
+      "p": [
+        "Tell the plumber what matters most. On this job the customer said heat came first, and the work followed that.",
+        "Ask what will be done right away and what will be left to finish. Ask when the plumber will come back for it.",
+        "Checking an old boiler before cold weather can avoid a rushed Saturday."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What did Shane do on this Saturday boiler job?",
+      "a": "Shane replaced the boiler. Shane piped and wired the new boiler in one shot because the customer needed heat."
+    },
+    {
+      "q": "Was everything finished that day?",
+      "a": "No. Shane's post says a few loose ends were left to go back and button up."
+    },
+    {
+      "q": "What does an expansion tank have to do with a new boiler?",
+      "a": "The photo of the new boiler's piping shows an expansion tank. Shane's post does not say more about it."
+    }
+  ],
+  "source": {
+    "label": "Shane's Instagram post about this job, October 2025",
+    "href": "https://www.instagram.com/p/DPaCfN5kUMI/"
+  },
+  "sources": [],
+  "facts": [
+    {
+      "claim": "Emergency Saturday boiler replacement, piped and wired in one shot",
+      "source": "Instagram DPaCfN5kUMI caption"
+    },
+    {
+      "claim": "A few loose ends were left to go back and button up",
+      "source": "Instagram DPaCfN5kUMI caption"
+    },
+    {
+      "claim": "The customer stressed needing heat for cool fall nights and that was the priority",
+      "source": "Instagram DPaCfN5kUMI caption"
+    },
+    {
+      "claim": "Photos show the old red boiler, and the new blue boiler with copper piping and an expansion tank",
+      "source": "src/jobs.json photos alt"
+    },
+    {
+      "claim": "Posted October 2025",
+      "source": "src/jobs.json date"
+    },
+    {
+      "claim": "Ask what will be finished now and what will be left for a return visit",
+      "source": "general advice"
+    }
+  ],
+  "ownerAsset": "Shane's own account of the job and his 3 photos of the old boiler, the new boiler and its piping"
+}

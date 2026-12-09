@@ -1,0 +1,94 @@
+{
+  "slug": "indirect-water-heater-circulator-burned-out",
+  "job": "boiler-circulator-and-indirect-zone",
+  "status": "draft",
+  "service": "indirect-water-heaters",
+  "query": "indirect water heater not heating circulator pump",
+  "short": "Indirect water heater circulator",
+  "h1": "Indirect water heater not heating: a burned-out circulator pump",
+  "metaTitle": "Indirect Water Heater Not Heating | S. Meredith",
+  "description": "An indirect water heater stopped heating a customer's water properly after a steady drip burned out its circulator pump. Shane replaced the pump.",
+  "answer": "An indirect water heater stopped heating a customer's water properly because its circulator pump burned out. A steady drip from a purge draw-off on the heating zone led to the burnout. Shane replaced the circulator pump.",
+  "sections": [
+    {
+      "h": "What happened on this job",
+      "p": [
+        "The customer got a cold shower. The hot water was no longer heating adequately.",
+        "The cause started with a steady drip out of a purge draw-off on the indirect water heater's heating zone. That drip led to the circulator pump burning out."
+      ]
+    },
+    {
+      "h": "What an indirect water heater and its circulator do",
+      "p": [
+        "An indirect water heater is a hot water tank that the boiler heats. The tank does not have its own burner.",
+        "A circulator pump moves hot boiler water through the heating zone that serves the tank. If that pump stops, the tank does not get the heat it needs.",
+        "So a tank that stays lukewarm can be a pump problem, not a tank problem."
+      ]
+    },
+    {
+      "h": "What Shane did",
+      "list": [
+        "Diagnosed a steady drip from a purge draw-off on the indirect water heater zone.",
+        "Found the circulator pump burned out.",
+        "Replaced the circulator pump."
+      ],
+      "p": [
+        "Shane posted this job in August 2025. Shane's photos show the zone piping with a blue-handled valve, the old circulator pump, and the new circulator pump on the same zone."
+      ]
+    },
+    {
+      "h": "Drips on a heating system are worth checking",
+      "p": [
+        "Shane's own questions in the post are a good test. Is your boiler getting old? Do you have drips and leaks on your heating system that you have been putting off?",
+        "Shane asks that you get drips checked before the cold weather creeps up on you.",
+        "If your hot water from an indirect tank is no longer hot enough, mention any drip near the boiler when you call. It helps to know where to look."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why would an indirect water heater stop heating?",
+      "a": "On this job the circulator pump had burned out, so the heating zone could not move heat to the tank. Other causes are possible, so it needs to be diagnosed."
+    },
+    {
+      "q": "Can a small drip on a heating system damage a pump?",
+      "a": "It did here. A steady drip from a purge draw-off on the zone led to the circulator pump burning out."
+    },
+    {
+      "q": "Was the whole indirect water heater replaced?",
+      "a": "No. Shane replaced the circulator pump on the indirect zone."
+    }
+  ],
+  "source": {
+    "label": "Shane's Instagram post about this job, August 2025",
+    "href": "https://www.instagram.com/p/DNRaP0uxpC1/"
+  },
+  "sources": [],
+  "facts": [
+    {
+      "claim": "A steady drip out of a purge draw-off on the indirect water heater heating zone led to the circulator pump burning out",
+      "source": "Instagram DNRaP0uxpC1 caption"
+    },
+    {
+      "claim": "The customer got a cold shower and her water stopped heating adequately",
+      "source": "Instagram DNRaP0uxpC1 caption"
+    },
+    {
+      "claim": "The circulator pump was replaced",
+      "source": "src/jobs.json desc"
+    },
+    {
+      "claim": "Photos show zone piping with a blue-handled valve, the old circulator and the new circulator on the same zone",
+      "source": "src/jobs.json photos alt"
+    },
+    {
+      "claim": "Shane asks whether your boiler is getting old and whether you have drips and leaks you have been putting off",
+      "source": "Instagram DNRaP0uxpC1 caption"
+    },
+    {
+      "claim": "An indirect water heater is a tank heated by the boiler; a circulator pump moves boiler water through its zone",
+      "source": "general advice"
+    }
+  ],
+  "ownerAsset": "Shane's own diagnosis of the drip and the burned-out pump, and his 3 photos of the zone piping, the old circulator and the new one"
+}

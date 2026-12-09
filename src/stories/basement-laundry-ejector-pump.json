@@ -1,0 +1,95 @@
+{
+  "slug": "basement-laundry-ejector-pump",
+  "job": "ejector-pump-basement-laundry",
+  "status": "draft",
+  "service": "sump-pump-ejector-pumps",
+  "query": "basement laundry ejector pump",
+  "short": "Basement laundry ejector pump",
+  "h1": "Basement laundry ejector pump: a washer and dryer below the main drain",
+  "metaTitle": "Basement Laundry Ejector Pump | S. Meredith",
+  "description": "A customer with a basement living space wanted laundry downstairs. Shane used a Liberty 404 ejector pump to lift the drain up to the main drain.",
+  "answer": "A basement laundry ejector pump lets you put a washer and dryer below the main drain. On this job Shane used a Liberty 404 ejector pump to pump up to the main drain, so the customer no longer had to walk up to the 2nd floor to do laundry.",
+  "sections": [
+    {
+      "h": "The problem: laundry two floors away",
+      "p": [
+        "Shane posted this job in September 2025. The customer had a basement living space.",
+        "They did not want to keep walking up to the 2nd floor to wash and dry clothes."
+      ]
+    },
+    {
+      "h": "Why a pump solves a main drain that is too high",
+      "p": [
+        "With the Liberty 404 ejector pump, Shane says you do not have to worry about your main drain being too high. The pump can lift the drain up to it.",
+        "Liberty Pumps describes sewage and ejector pumps the same way: they lift waste water up to a higher drain."
+      ]
+    },
+    {
+      "h": "What Shane did",
+      "list": [
+        "Installed a Liberty 404 ejector pump so the basement laundry can drain up to the main drain."
+      ],
+      "p": [
+        "Shane says it worked out perfectly for this customer, who has a basement living space. Shane's photos show the ejector pump basin with its piping, and the washer and dryer in the basement."
+      ]
+    },
+    {
+      "h": "Thinking about laundry in your basement",
+      "p": [
+        "Shane described the problem as walking up 2 flights of stairs to do laundry.",
+        "If your basement drains sit below the main drain, ask a plumber whether an ejector pump fits your space. The answer depends on your house, so have it looked at first."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I put a washer and dryer in my basement if the main drain is too high?",
+      "a": "On this job, yes. Shane used a Liberty 404 ejector pump to pump up to the main drain. Ask a plumber to look at your house."
+    },
+    {
+      "q": "What does an ejector pump do?",
+      "a": "It lifts waste water up to a higher drain. Liberty Pumps describes its sewage and ejector pumps that way."
+    },
+    {
+      "q": "Which pump did Shane use for this basement laundry?",
+      "a": "A Liberty 404 ejector pump. It pumps up to the main drain so the laundry can stay in the basement."
+    }
+  ],
+  "source": {
+    "label": "Shane's Instagram post about this job, September 2025",
+    "href": "https://www.instagram.com/p/DOtC3LckXB_/"
+  },
+  "sources": [
+    {
+      "name": "Liberty Pumps: sewage and ejector pumps",
+      "href": "https://libertypumps.com/products/sewage-pumps"
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Liberty 404 ejector pump lets the drain be pumped up to a main drain that is too high",
+      "source": "Instagram DOtC3LckXB_ caption"
+    },
+    {
+      "claim": "Customer had a basement living space and did not want to keep walking to the 2nd floor to wash and dry clothes",
+      "source": "Instagram DOtC3LckXB_ caption"
+    },
+    {
+      "claim": "Photos show the ejector pump basin with white PVC discharge piping and a washer and dryer with vent run in the basement",
+      "source": "src/jobs.json photos alt"
+    },
+    {
+      "claim": "Posted September 2025",
+      "source": "src/jobs.json date"
+    },
+    {
+      "claim": "Sewage and ejector pumps lift waste water up to a higher drain",
+      "source": "https://libertypumps.com/products/sewage-pumps"
+    },
+    {
+      "claim": "Ask a plumber whether an ejector pump fits your basement",
+      "source": "general advice"
+    }
+  ],
+  "ownerAsset": "Shane's own account of this job (caption) and Shane's 2 photos of the pump basin and the basement laundry"
+}

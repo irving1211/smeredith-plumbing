@@ -1,0 +1,89 @@
+{
+  "slug": "gas-to-heat-pump-water-heater-conversion",
+  "job": "heat-pump-and-50-gallon-water-heaters",
+  "status": "draft",
+  "service": "water-heater-replacement",
+  "query": "gas water heater to heat pump water heater",
+  "short": "Gas to heat pump water heater",
+  "h1": "Gas water heater converted to a heat pump water heater",
+  "metaTitle": "Gas Water Heater to Heat Pump Water Heater | S. Meredith",
+  "description": "Shane converted a natural gas water heater to a hybrid heat pump water heater, in a week that also had a 50 gallon replacement and an ejector pump.",
+  "answer": "A natural gas water heater can be converted to a hybrid heat pump water heater, and Shane did that conversion on this job. Shane's post covers a busy week of 3 jobs, including a 50 gallon water heater replacement and a Liberty ejector pump.",
+  "sections": [
+    {
+      "h": "The conversion",
+      "p": [
+        "Shane's post lists a natural gas water heater converted to a hybrid heat pump water heater.",
+        "Shane's photo shows the hybrid heat pump water heater with copper piping."
+      ]
+    },
+    {
+      "h": "Two other jobs from the same week",
+      "p": [
+        "Shane called it a few jobs from a busy week. The same week also had 2 other jobs.",
+        "One was a 50 gallon water heater replacement. Shane's photo shows the new 50 gallon gas water heater against a brick wall.",
+        "The other was a Liberty ejector pump, finished for an outdoor pool bar sink."
+      ]
+    },
+    {
+      "h": "When the post went up",
+      "p": [
+        "Shane posted this job in August 2026."
+      ]
+    },
+    {
+      "h": "If you are thinking about a switch from gas",
+      "p": [
+        "A heat pump water heater is a different type of unit from a gas water heater. A conversion is not a like-for-like swap.",
+        "Ask the plumber what the change involves in your house and what else it touches.",
+        "Ask for the work to be explained in plain terms before it starts."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a natural gas water heater be converted to a heat pump water heater?",
+      "a": "Shane did it on this job. Shane's post describes a natural gas water heater converted to a hybrid heat pump water heater."
+    },
+    {
+      "q": "Were the other jobs in the post part of the same conversion?",
+      "a": "No. They were separate jobs from the same week: a 50 gallon water heater replacement and a Liberty ejector pump."
+    },
+    {
+      "q": "What does a heat pump water heater conversion cost?",
+      "a": "Shane's post does not say, so this page cannot. Ask for an estimate for your house."
+    }
+  ],
+  "source": {
+    "label": "Shane's Instagram post about this job, August 2026",
+    "href": "https://www.instagram.com/p/DcCly9FIBPX/"
+  },
+  "sources": [],
+  "facts": [
+    {
+      "claim": "Natural gas water heater converted to a hybrid heat pump water heater",
+      "source": "Instagram DcCly9FIBPX caption"
+    },
+    {
+      "claim": "50 gallon water heater replacement in the same week",
+      "source": "Instagram DcCly9FIBPX caption"
+    },
+    {
+      "claim": "Liberty ejector pump finished for an outdoor pool bar sink",
+      "source": "Instagram DcCly9FIBPX caption"
+    },
+    {
+      "claim": "Photos show a hybrid heat pump water heater with copper piping, a new 50 gallon gas water heater against a brick wall, and a pool bar sink served by an ejector pump",
+      "source": "src/jobs.json photos alt"
+    },
+    {
+      "claim": "Posted August 2026",
+      "source": "src/jobs.json date"
+    },
+    {
+      "claim": "A heat pump water heater is a different type of unit, so a conversion is not like-for-like",
+      "source": "general advice"
+    }
+  ],
+  "ownerAsset": "Shane's own photos of the heat pump water heater, the 50 gallon water heater and the pool bar sink from that week"
+}

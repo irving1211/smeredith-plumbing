@@ -107,6 +107,8 @@ for (const { file, s } of selected) {
   // gate 8 + voice: banned claims, no exclamation marks
   for (const re of BANNED_CLAIMS) { const m = text.match(re); if (m) fail(w, `gate 8: banned claim "${m[0]}" (design/VOICE.md)`); }
   if (/!/.test(text)) fail(w, 'voice: no exclamation marks (design/VOICE.md)');
+  // the page speaks for Shane; it never talks about its own source material
+  { const m = text.match(/\b(caption|the post has|this page does not)\b/i); if (m) fail(w, `voice: the page mentions its source material ("${m[0]}"); say what Shane did or says instead`); }
   // gate 9: one asset only Shane has
   if (!String(s.ownerAsset || '').trim()) fail(w, 'gate 9: ownerAsset missing (his photos, his diagnosis, his words)');
   if (!job.photos?.length) fail(w, 'gate 9: the job has no photos');

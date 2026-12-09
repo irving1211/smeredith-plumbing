@@ -7,14 +7,14 @@
       "job": "lynn-navien-combi-repair",
       "slug": "lynn-navien-combi-boiler-repair",
       "status": "draft",
-      "review": "3 rounds 2026-12-09: 82.7 -> 88 -> 87.2 (truth 93/90). Last fixes applied, not re-scored. Irving decides from the preview."
+      "review": "2026-12-09 re-score: 88.8, truth 95. Ask Shane: how the diverter failure showed up for the family."
     },
     {
       "kind": "story",
       "job": "revere-emergency-water-heater",
       "slug": "revere-emergency-water-heater-replacement",
       "status": "draft",
-      "review": "3 rounds: 78 -> 85 -> 85.5 (truth 90 then 80 on wording: homeowner/family vs customer). Last fixes applied, not re-scored."
+      "review": "2026-12-09 re-score: 89.1, truth 92; 3 truth nits fixed after."
     },
     {
       "kind": "story",
@@ -27,82 +27,131 @@
     {
       "kind": "story",
       "job": "boiler-circulator-and-indirect-zone",
-      "status": "ready",
+      "status": "draft",
       "query": "indirect water heater not hot enough circulator pump",
       "why": "heating season; caption gives cause (purge draw-off drip) and effect (circulator burned out, no hot water). No town in the post: the story names none.",
-      "post": "https://www.instagram.com/p/DNRaP0uxpC1/"
+      "post": "https://www.instagram.com/p/DNRaP0uxpC1/",
+      "slug": "indirect-water-heater-circulator-burned-out",
+      "review": "2026-12-09 os-reviewer, one re-score: 88.2; truth >= 92 on all",
+      "ask": "Ask Shane: how long the drip went on, and what the purge draw-off fix was."
     },
     {
       "kind": "story",
       "job": "indirect-tank-replacement-80-gallon",
-      "status": "ready",
+      "status": "draft",
       "query": "boiler pressure relief valve leaking indirect tank coil",
       "why": "caption explains a ruptured coil pushing house water pressure into the boiler. Hashtag says North Reading (outside the 14 towns): name no town.",
-      "post": "https://www.instagram.com/p/DZYxgTVkVwx/"
+      "post": "https://www.instagram.com/p/DZYxgTVkVwx/",
+      "slug": "indirect-tank-ruptured-coil-relief-valve",
+      "review": "2026-12-09 os-reviewer, one re-score: PASS 90.5; truth >= 92 on all"
     },
     {
       "kind": "story",
       "job": "saturday-emergency-boiler-replacement",
-      "status": "ready",
+      "status": "draft",
       "query": "emergency boiler replacement weekend",
       "why": "no-heat season. Caption: piped and wired in one shot, heat by end of day. Do not copy 'guaranteed'. No town.",
-      "post": "see posts.json: 'Emergency Saturday boiler replacement'"
+      "post": "see posts.json: 'Emergency Saturday boiler replacement'",
+      "slug": "emergency-saturday-boiler-replacement",
+      "review": "2026-12-09 os-reviewer, one re-score: 82.9; truth >= 92 on all",
+      "ask": "Ask Shane: boiler brand/size, the old boiler, and how long the install took."
     },
     {
       "kind": "story",
       "job": "stoneham-second-floor-remodel",
-      "status": "ready",
+      "status": "draft",
       "query": "second floor bathroom addition plumbing stoneham ma",
       "why": "rich caption (new stack from basement, laundry stack, kitchen repipe); Stoneham town page has impressions.",
-      "post": "https://www.instagram.com/p/DLQUuBYvdAw/"
+      "post": "https://www.instagram.com/p/DLQUuBYvdAw/",
+      "slug": "stoneham-second-floor-bathroom-addition",
+      "review": "2026-12-09 os-reviewer, one re-score: 86.4; truth >= 92 on all",
+      "ask": "Ask Shane: what made the new stack route work, and how long the rough-in took."
     },
     {
       "kind": "story",
       "job": "saugus-saddle-valve-leak",
-      "status": "ready",
+      "status": "draft",
       "query": "leak under kitchen sink no shut off valve saugus",
       "why": "home base town; clear problem and fix (saddle valve leak, no shut-offs, new shut-offs + faucet).",
-      "post": "https://www.instagram.com/p/DMZGmV7R0zs/"
+      "post": "https://www.instagram.com/p/DMZGmV7R0zs/",
+      "slug": "saugus-saddle-valve-leak-under-sink",
+      "review": "2026-12-09 os-reviewer, one re-score: PASS 90.9; truth >= 92 on all"
     },
     {
       "kind": "story",
       "job": "ejector-pump-swap",
-      "status": "ready",
+      "status": "draft",
       "query": "bathroom ejector pump replacement sewage backup",
       "why": "caption: seized motor + leak where the drain met the basin, backed up sewer. No town.",
-      "post": "see posts.json: 'Swapped out this old bathroom ejector pump'"
+      "post": "see posts.json: 'Swapped out this old bathroom ejector pump'",
+      "slug": "bathroom-ejector-pump-replacement-sewage-leak",
+      "review": "2026-12-09 os-reviewer, one re-score: 88.8; truth >= 92 on all",
+      "ask": "Ask Shane: how the customer noticed the problem, and how old the old pump was."
     },
     {
       "kind": "story",
       "job": "lynn-new-house-maintenance",
-      "status": "ready",
+      "status": "draft",
       "query": "new home plumbing inspection lynn ma",
       "why": "Lynn; preventive work for a new homeowner (shut-off with drain on house side, etc.).",
-      "post": "see posts.json: 'Preventive maintenance for a customer who just bought a new house in Lynn'"
+      "post": "see posts.json: 'Preventive maintenance for a customer who just bought a new house in Lynn'",
+      "slug": "lynn-new-home-plumbing-upgrades",
+      "review": "2026-12-09 os-reviewer, one re-score: PASS 91.7; truth >= 92 on all"
     },
     {
       "kind": "story",
       "job": "heat-pump-and-50-gallon-water-heaters",
-      "status": "ready",
+      "status": "draft",
       "query": "gas water heater to heat pump water heater conversion",
       "why": "caption: natural gas heater converted to a hybrid heat pump water heater. Check Mass Save facts before any rebate line; cite or drop.",
-      "post": "see posts.json: 'A few jobs from a busy week'"
+      "post": "see posts.json: 'A few jobs from a busy week'",
+      "slug": "gas-to-heat-pump-water-heater-conversion",
+      "review": "2026-12-09 os-reviewer, one re-score: 77.9; truth >= 92 on all",
+      "ask": "Thin: the post gives no conversion detail. Ask Shane: why the customer switched, tank size, venting/drain changes. Otherwise park."
     },
     {
       "kind": "story",
       "job": "lexington-therapy-office-half-bath",
-      "status": "ready",
+      "status": "draft",
       "query": "half bathroom remodel lexington ma",
       "why": "Lexington town page sits at position 34; small commercial half bath + coffee wash-down area.",
-      "post": "see posts.json: 'A little therapy office remodel in Lexington'"
+      "post": "see posts.json: 'A little therapy office remodel in Lexington'",
+      "slug": "lexington-office-half-bath-point-of-use-water-heater",
+      "review": "2026-12-09 os-reviewer, one re-score: 89.6; truth >= 92 on all",
+      "ask": "Ask Shane: which heater model, and why the building allowed only point-of-use heaters."
     },
     {
       "kind": "story",
       "job": "ejector-pump-basement-laundry",
-      "status": "ready",
+      "status": "draft",
       "query": "basement laundry ejector pump liberty 404",
       "why": "caption explains why: laundry in the basement below the main drain.",
-      "post": "see posts.json: 'Sick of walking up 2 flights of stairs'"
+      "post": "see posts.json: 'Sick of walking up 2 flights of stairs'",
+      "slug": "basement-laundry-ejector-pump",
+      "review": "2026-12-09 os-reviewer, one re-score: 88.8 (one FAQ fixed after re-score); truth >= 92 on all",
+      "ask": "Ask Shane: how far the pump lifts to the main drain."
+    },
+    {
+      "kind": "story",
+      "job": "saugus-half-bath-and-water-main",
+      "slug": "saugus-half-bath-water-main-upgrade",
+      "status": "draft",
+      "query": "add half bathroom first floor saugus ma",
+      "why": "added 2026-12-09: detailed post (half bath, illegally vented laundry/kitchen fixed, meter raised, main upsized to 3/4in, manifold).",
+      "post": "https://www.instagram.com/p/DNBfhIpvqzO/",
+      "review": "2026-12-09 os-reviewer, one re-score: 86.0; truth >= 92 on all",
+      "ask": "Ask Shane: what was illegal about the old laundry and kitchen venting."
+    },
+    {
+      "kind": "story",
+      "job": "saugus-kitchen-sink-and-laundry-valves",
+      "slug": "saugus-kitchen-sink-disposal-repair",
+      "status": "draft",
+      "query": "kitchen sink strainer and garbage disposal repair saugus ma",
+      "why": "added 2026-12-09: detailed repeat-customer service post.",
+      "post": "https://www.instagram.com/p/DNJp2C-Pemy/",
+      "review": "2026-12-09 os-reviewer, one re-score: 85.7; truth >= 92 on all",
+      "ask": "Ask Shane: what was wrong with the disposal, and repair or replace."
     },
     {
       "kind": "story",

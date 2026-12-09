@@ -1,0 +1,85 @@
+{
+  "slug": "lynn-new-home-plumbing-upgrades",
+  "job": "lynn-new-house-maintenance",
+  "status": "draft",
+  "service": "general-plumbing",
+  "query": "new house plumbing upgrades lynn ma water main shut off",
+  "short": "New house plumbing upgrades, Lynn",
+  "h1": "New house plumbing upgrades in Lynn, MA: a water main shut-off with drain",
+  "metaTitle": "New House Plumbing Upgrades in Lynn, MA | S. Meredith",
+  "description": "A customer who just bought a house in Lynn had a shut-off with drain added at the water meter and corroding SharkBite fittings repiped.",
+  "answer": "For a customer who had just bought a house in Lynn, Shane added a water main shut-off with a drain on the house side of the water meter. Shane also cut out corroding SharkBite fittings and repiped them with new pro-press fittings.",
+  "sections": [
+    {
+      "h": "Preventive maintenance on a new house",
+      "p": [
+        "Shane posted this job in January 2026. It was preventive maintenance for a customer who had just bought a house in Lynn.",
+        "Two jobs came out of it: a water main shut-off and a repipe of corroding fittings."
+      ]
+    },
+    {
+      "h": "A water main shut-off with a drain",
+      "p": [
+        "Shane added a shut-off with a drain on the house side of the water meter, for emergencies.",
+        "The water main is fine-thread brass. Shane used adapters to fit the shut-off to it."
+      ]
+    },
+    {
+      "h": "Corroding SharkBite fittings replaced",
+      "p": [
+        "Shane cut out the corroding SharkBite fittings. Shane repiped that section with new pro-press fittings.",
+        "Shane's photos show copper supply piping at the meter, copper repiped with press fittings beside a drain, and repiped copper lines under the floor joists."
+      ]
+    },
+    {
+      "h": "What to do in the first weeks in a new house",
+      "p": [
+        "Find your water main shut-off before you need it. Make sure everyone in the house knows where it is.",
+        "If you cannot find one, or it does not look like it would turn, ask a plumber to check it.",
+        "Look at the pipes near the meter and under the floor joists. If you see corrosion on a fitting, have it looked at before it leaks."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why add a shut-off with a drain at the water meter?",
+      "a": "Shane added it on the house side of the meter for emergencies. A shut-off lets you stop the water, and the drain is part of the same fitting."
+    },
+    {
+      "q": "Why were the SharkBite fittings replaced on this job?",
+      "a": "They were corroding. Shane cut them out and repiped with new pro-press fittings."
+    },
+    {
+      "q": "Does Shane do plumbing work for new homeowners in Lynn?",
+      "a": "Yes. This job was preventive maintenance for a customer who just bought a house in Lynn. Lynn is one of the 14 towns on Shane's service area list."
+    }
+  ],
+  "source": {
+    "label": "Shane's Instagram post about this job, January 2026",
+    "href": "https://www.instagram.com/p/DTGLfluEVVe/"
+  },
+  "sources": [],
+  "facts": [
+    {
+      "claim": "Preventive maintenance for a customer who just bought a new house in Lynn",
+      "source": "Instagram DTGLfluEVVe caption"
+    },
+    {
+      "claim": "Added a shut-off with drain on the house side of the water meter, with adapters for the fine-thread brass water main, for emergencies",
+      "source": "Instagram DTGLfluEVVe caption"
+    },
+    {
+      "claim": "Cut out corroding SharkBite fittings and repiped with new pro-press fittings",
+      "source": "Instagram DTGLfluEVVe caption"
+    },
+    {
+      "claim": "Job in Lynn, posted January 2026; photos show meter piping, press fittings beside a drain, and repiped copper under floor joists",
+      "source": "src/jobs.json town + date + photos alt"
+    },
+    {
+      "claim": "Find your water main shut-off early; have corroded fittings looked at",
+      "source": "general advice"
+    }
+  ],
+  "ownerAsset": "Shane's own account of this job (caption) and Shane's 4 photos of the meter, the new shut-off and the repiped copper"
+}

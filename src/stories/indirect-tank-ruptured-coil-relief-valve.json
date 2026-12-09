@@ -1,0 +1,89 @@
+{
+  "slug": "indirect-tank-ruptured-coil-relief-valve",
+  "job": "indirect-tank-replacement-80-gallon",
+  "status": "draft",
+  "service": "indirect-water-heaters",
+  "query": "boiler pressure relief valve leaking indirect tank",
+  "short": "Indirect tank replacement, 80 gallon",
+  "h1": "Boiler pressure relief valve leaking: a ruptured coil in an indirect tank",
+  "metaTitle": "Leaking Boiler Relief Valve, Indirect Tank | S. Meredith",
+  "description": "A boiler's pressure relief valve discharged water because a ruptured coil in the indirect tank let domestic water pressure in. Shane replaced the tank.",
+  "answer": "A boiler pressure relief valve leaking water can come from a ruptured coil in the indirect tank. On this job, the coil let domestic water pressure into the boiler system, and the valve discharged water. Shane replaced the 80 gallon indirect tank.",
+  "sections": [
+    {
+      "h": "What went wrong in the boiler system",
+      "p": [
+        "The system's pressure relief valve was discharging water. The cause was a ruptured coil in the indirect tank.",
+        "The ruptured coil was back feeding domestic water pressure into the boiler system. That created too much pressure."
+      ]
+    },
+    {
+      "h": "How a coil can do that",
+      "p": [
+        "An indirect tank is heated by the boiler. Boiler water runs through a coil inside the tank, and the household water sits around that coil.",
+        "If the coil ruptures, the household water supply can push into the boiler side. A pressure relief valve is a safety part that opens when pressure gets too high.",
+        "So a relief valve that keeps discharging is a sign. It is not the whole problem."
+      ]
+    },
+    {
+      "h": "What Shane did",
+      "list": [
+        "Traced the discharging relief valve to a ruptured coil in the indirect tank.",
+        "Replaced the tank with a new 80 gallon indirect tank."
+      ],
+      "p": [
+        "Shane posted this job in June 2026. Shane's photos show the new 80 gallon indirect tank beside the boiler piping and the old blue tank beside the same piping."
+      ]
+    },
+    {
+      "h": "If your relief valve is dripping",
+      "p": [
+        "Do not assume the valve itself is bad. Ask what is pushing it open.",
+        "If the boiler has an indirect tank, ask whether the coil inside could be leaking. A plumber can check that before replacing anything.",
+        "Keep an eye on any water coming from the valve's discharge pipe and mention it when you call."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why would a boiler pressure relief valve discharge water?",
+      "a": "On this job, a ruptured coil in the indirect tank sent domestic water pressure into the boiler system. The extra pressure opened the valve."
+    },
+    {
+      "q": "Does a ruptured coil mean the indirect tank gets replaced?",
+      "a": "On this job it did. Shane replaced the whole tank with an 80 gallon indirect tank."
+    },
+    {
+      "q": "Is a leaking relief valve a problem with the valve?",
+      "a": "Not always. Here the valve opened because the pressure was too high. The pressure came from the tank coil."
+    }
+  ],
+  "source": {
+    "label": "Shane's Instagram post about this job, June 2026",
+    "href": "https://www.instagram.com/p/DZYxgTVkVwx/"
+  },
+  "sources": [],
+  "facts": [
+    {
+      "claim": "80 gallon indirect tank replacement",
+      "source": "Instagram DZYxgTVkVwx caption"
+    },
+    {
+      "claim": "A ruptured coil back fed domestic water pressure into the boiler system, creating too much pressure and making the pressure relief valve discharge water",
+      "source": "Instagram DZYxgTVkVwx caption"
+    },
+    {
+      "claim": "Photos show the new 80 gallon indirect tank and the old blue tank beside the same boiler piping",
+      "source": "src/jobs.json photos alt"
+    },
+    {
+      "claim": "Posted June 2026",
+      "source": "src/jobs.json date"
+    },
+    {
+      "claim": "A relief valve opens when pressure gets too high; an indirect tank has a boiler water coil inside",
+      "source": "general advice"
+    }
+  ],
+  "ownerAsset": "Shane's own diagnosis of the ruptured coil and his 2 photos of the new and old tanks"
+}

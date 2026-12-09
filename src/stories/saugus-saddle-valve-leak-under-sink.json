@@ -1,0 +1,88 @@
+{
+  "slug": "saugus-saddle-valve-leak-under-sink",
+  "job": "saugus-saddle-valve-leak",
+  "status": "draft",
+  "service": "leak-and-pipe-repair",
+  "query": "leak under sink no shut off valve saugus ma",
+  "short": "Saddle valve leak under a sink, Saugus",
+  "h1": "Leak under the sink with no shut-off valve in Saugus, MA: an old saddle valve",
+  "metaTitle": "Leak Under the Sink in Saugus, MA | S. Meredith",
+  "description": "An unused saddle valve leaked in a Saugus home with no shut-off valves under the sink. The water to the whole house had to be shut off.",
+  "answer": "A leak from an old saddle valve that was no longer in use forced a Saugus homeowner to shut the water off to the whole house, because there were no shut-off valves under the sink. Shane added new shut-offs under the sink and installed the new faucet the homeowner asked for.",
+  "sections": [
+    {
+      "h": "What went wrong under the sink",
+      "p": [
+        "Shane posted this job in July 2025. The leak came from an old saddle valve that was no longer in use.",
+        "There were no shut-off valves under the sink. So the homeowner had to shut the water off to the whole house."
+      ]
+    },
+    {
+      "h": "A faucet that was also leaking",
+      "p": [
+        "The homeowner had a new Delta faucet and asked Shane to install it. The existing faucet leaked onto the counter every time it was used.",
+        "Shane did the faucet while there for the leak."
+      ]
+    },
+    {
+      "h": "What Shane did",
+      "list": [
+        "Traced the leak to the old saddle valve that was no longer in use.",
+        "Removed the corroded saddle valve from the supply line.",
+        "Put new shut-off valves on the supply lines under the sink.",
+        "Installed the new Delta faucet to replace the one that leaked on the counter."
+      ],
+      "p": []
+    },
+    {
+      "h": "What to check under your own sinks",
+      "p": [
+        "Open the cabinet under each sink in your house. Look for a small shut-off valve on each supply line.",
+        "If there is none, any leak at the faucet means shutting off the water to the whole house. Ask a plumber to add shut-offs.",
+        "If you have a saddle valve you no longer use, ask about taking it out. This one leaked while it sat unused."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why did the water have to be shut off to the whole house?",
+      "a": "There were no shut-off valves under the sink. With no local valve to close, the homeowner had to shut the water off to the whole house."
+    },
+    {
+      "q": "Can an old saddle valve that is not in use still leak?",
+      "a": "It did on this job. The leak came from an old saddle valve that was no longer in use. If you have one, ask a plumber to look at it."
+    },
+    {
+      "q": "Does Shane do leak repair in Saugus?",
+      "a": "Yes. This was a leak repair in Saugus, where Shane is based. Saugus is one of the 14 towns on Shane's service area list."
+    }
+  ],
+  "source": {
+    "label": "Shane's Instagram post about this job, July 2025",
+    "href": "https://www.instagram.com/p/DMZGmV7R0zs/"
+  },
+  "sources": [],
+  "facts": [
+    {
+      "claim": "Leak caused by an old saddle valve no longer in use; no shut-off valves under the sink, so water was shut off to the house",
+      "source": "Instagram DMZGmV7R0zs caption"
+    },
+    {
+      "claim": "Homeowner asked to have a new Delta faucet installed because the existing one leaked on the counter every time it was used",
+      "source": "Instagram DMZGmV7R0zs caption"
+    },
+    {
+      "claim": "New shut-off valves on the supply lines under the sink; corroded saddle valve removed",
+      "source": "src/jobs.json photos alt"
+    },
+    {
+      "claim": "Job in Saugus, posted July 2025",
+      "source": "src/jobs.json town + date; Instagram location tag Saugus, Massachusetts"
+    },
+    {
+      "claim": "Check for shut-off valves under each sink; ask about removing an unused saddle valve",
+      "source": "general advice"
+    }
+  ],
+  "ownerAsset": "Shane's own account of this job (caption) and Shane's 2 photos of the removed saddle valve and the new shut-offs"
+}

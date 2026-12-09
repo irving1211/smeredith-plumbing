@@ -26,3 +26,11 @@ One block per run, newest last.
 **Shipped (setup only)**: main fast-forwarded to 060c238 and pushed; production deployment `7ab3c353` (no visible change: 0 live stories, sitemap still 38 URLs, baseline unchanged). Rollback = promote `c49ddd01`. Tests 173 unit + 115 browser + 28 review pass.
 **Preview (drafts on)**: https://story-drafts-2026-12-09.smeredithplumbing.pages.dev/work/lynn-navien-combi-boiler-repair/ (also `/work/revere-emergency-water-heater-replacement/`, `/work/somerville-two-family-remodel-plumbing/`). Checked at 375 px: one h1, noindex, no sideways scroll.
 **Scheduled**: task `smeredith-seo-weekly`, Tuesdays 07:00, first run 2026-12-15.
+
+## 2026-12-09 (afternoon): 12 more job stories drafted
+- 12 drafts written from Shane's Instagram captions (10 from the queue + 2 Saugus posts added). All 15 drafts pass check-story; live build unchanged (baseline 39 pages).
+- Review (os-reviewer, one re-score each): PASS = indirect-tank coil, Saugus saddle valve, Lynn new-home upgrades. Truth >= 92 on all 14 scored. The rest miss 90 on usefulness: captions are thin. Each has one question for Shane in topics.json ("ask").
+- Heat pump conversion (77.9) is too thin to publish without Shane's details.
+- New gate: page text may not mention "caption", "the post has" or "this page does not".
+- Preview: https://story-drafts-2026-12-09.smeredithplumbing.pages.dev/work/ (noindex; drafts 404 on the live site).
+- Lesson: writers invent less when the brief says "no added steps, timings, people"; reviewer fixes can create repeats, so re-gate after every fix pass.

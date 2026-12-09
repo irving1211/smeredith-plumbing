@@ -1,0 +1,98 @@
+{
+  "slug": "stoneham-second-floor-bathroom-addition",
+  "job": "stoneham-second-floor-remodel",
+  "status": "draft",
+  "service": "kitchen-bath-remodels",
+  "query": "second floor bathroom addition plumbing stoneham ma",
+  "short": "Second-floor remodel, Stoneham",
+  "h1": "Second-floor bathroom addition plumbing in Stoneham, MA",
+  "metaTitle": "Second-Floor Bathroom Addition in Stoneham | S. Meredith",
+  "description": "A Stoneham second-floor remodel got a new full bathroom and stack from the basement, a new laundry stack, and a repiped kitchen. Shane posted it in June 2025.",
+  "answer": "On a June 2025 second-floor remodel in Stoneham, the plumbing for a new full bathroom came up from the basement. The bathroom and its stack were added to the front of the house. A new laundry stack from the basement also fed a washer and dryer in the second-floor apartment.",
+  "sections": [
+    {
+      "h": "What the plumbing included",
+      "list": [
+        "A new full bathroom and its stack, added to the front of the house from the basement.",
+        "A new laundry stack from the basement, for a washer and dryer in the second-floor apartment.",
+        "The kitchen repiped in the same location."
+      ],
+      "p": [
+        "Shane posted this job in June 2025 as a small second-floor remodel in Stoneham, MA. The photos below show the finished work.",
+        "The photos show the new bathroom with a vanity and shower, the added shower stall, a repiped kitchen sink with a garbage disposal, and a stacked washer and dryer on the new laundry hookup."
+      ]
+    },
+    {
+      "h": "What a stack does",
+      "p": [
+        "A stack is the vertical drain pipe in a house. Water from upstairs fixtures drains down through it.",
+        "That is why a bathroom or laundry on an upper floor needs a drain path down through the house. On this job, both new stacks started in the basement."
+      ]
+    },
+    {
+      "h": "What stayed in place",
+      "p": [
+        "The existing bathroom, which is not pictured, stayed in the same location.",
+        "The kitchen location stayed the same too. Shane repiped it to keep it updated and up to code."
+      ]
+    },
+    {
+      "h": "If you plan an upstairs bathroom or laundry",
+      "p": [
+        "Ask your plumber early where the new drain will run and how it will reach the basement.",
+        "Ask what happens to the plumbing in the rooms that are staying. On this job, the old bathroom and the kitchen stayed where they were.",
+        "Send photos of the space when you ask for help. It makes the first conversation easier."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a second-floor bathroom be added to a Stoneham house?",
+      "a": "On this Stoneham job, a new full bathroom and stack were added to the front of the house from the basement. Every house is different, so the plan depends on the building."
+    },
+    {
+      "q": "Does a second-floor laundry need its own stack?",
+      "a": "On this job, a new laundry stack ran from the basement to the second-floor apartment. Ask your plumber what your layout needs."
+    },
+    {
+      "q": "Does Shane do kitchen and bath remodel plumbing in Stoneham?",
+      "a": "Yes. Stoneham is one of the 14 towns on Shane's service area list. This job was a remodel there."
+    }
+  ],
+  "source": {
+    "label": "Shane's Instagram post about this job, June 2025",
+    "href": "https://www.instagram.com/p/DLQUuBYvdAw/"
+  },
+  "sources": [],
+  "facts": [
+    {
+      "claim": "Small second-floor remodel in Stoneham, MA",
+      "source": "Instagram DLQUuBYvdAw caption"
+    },
+    {
+      "claim": "Existing bathroom stayed in the same location; a new full bathroom and stack was added to the front of the house from the basement",
+      "source": "Instagram DLQUuBYvdAw caption"
+    },
+    {
+      "claim": "New laundry stack from the basement for a washer and dryer in the second-floor apartment",
+      "source": "Instagram DLQUuBYvdAw caption"
+    },
+    {
+      "claim": "Kitchen location stayed the same and was repiped to keep it updated and up to code",
+      "source": "Instagram DLQUuBYvdAw caption"
+    },
+    {
+      "claim": "Photos show the new bathroom, shower stall, repiped kitchen sink with garbage disposal, and stacked washer and dryer",
+      "source": "src/jobs.json photos alt"
+    },
+    {
+      "claim": "Job posted June 2025 in Stoneham",
+      "source": "src/jobs.json date and town"
+    },
+    {
+      "claim": "A stack is the vertical drain pipe; ask early where new drains will run",
+      "source": "general advice"
+    }
+  ],
+  "ownerAsset": "Shane's own description of the job (caption) and his 4 photos of the new bathroom, shower stall, kitchen sink and laundry hookup"
+}

@@ -1,0 +1,87 @@
+{
+  "slug": "bathroom-ejector-pump-replacement-sewage-leak",
+  "job": "ejector-pump-swap",
+  "status": "draft",
+  "service": "sump-pump-ejector-pumps",
+  "query": "bathroom ejector pump replacement sewage leak",
+  "short": "Bathroom ejector pump replacement",
+  "h1": "Bathroom ejector pump replacement after a sewage leak: a seized motor",
+  "metaTitle": "Bathroom Ejector Pump Replacement | S. Meredith",
+  "description": "A bathroom ejector pump had a seized motor and a leak at the drain, letting sewage back up under the foundation. Shane replaced it with a Liberty Pro 370.",
+  "answer": "An old bathroom ejector pump had a seized motor and a leak where the drain met the basin. Sewage backed up and leaked under the foundation. Shane replaced the pump with a new Liberty Pro 370 in this bathroom ejector pump replacement.",
+  "sections": [
+    {
+      "h": "What was wrong with the old pump",
+      "p": [
+        "Shane posted this job in August 2026. The old bathroom ejector pump had a seized motor.",
+        "There was also a leak where the drain met the basin. That leak let backed up sewage run under the foundation."
+      ]
+    },
+    {
+      "h": "Why a seized motor and a drain leak both matter",
+      "p": [
+        "A seized motor means the pump cannot move waste out of the basin. A leak at the drain connection means waste escapes where it should not.",
+        "On this job Shane swapped the whole pump."
+      ]
+    },
+    {
+      "h": "What Shane did",
+      "list": [
+        "Took out the old bathroom ejector pump with the seized motor.",
+        "Installed a new Liberty Pro 370 pump in its place.",
+        "Shane's photo shows the new pump in its basin with the white discharge pipe."
+      ],
+      "p": []
+    },
+    {
+      "h": "Signs to watch for on your own pump",
+      "p": [
+        "An ejector pump collects waste from a bathroom below the main drain and sends it up. If it stops, the waste has nowhere to go.",
+        "If the pump does not run, or you see water or smell sewage near the basin, call a plumber. Do not keep using the bathroom.",
+        "Fix leaks near a pump early. On this job the leak let sewage run under the foundation."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What happens when a bathroom ejector pump motor seizes?",
+      "a": "The pump cannot move waste out of the basin."
+    },
+    {
+      "q": "Should I repair or replace a leaking ejector pump?",
+      "a": "Shane replaced this one. Whether yours needs a repair or a new pump depends on its condition, so have a plumber look at it."
+    },
+    {
+      "q": "What pump did Shane install?",
+      "a": "A new Liberty Pro 370. It went in to replace the old bathroom ejector pump."
+    }
+  ],
+  "source": {
+    "label": "Shane's Instagram post about this job, August 2026",
+    "href": "https://www.instagram.com/p/DccWoVROvAY/"
+  },
+  "sources": [],
+  "facts": [
+    {
+      "claim": "Old bathroom ejector pump had a seized motor",
+      "source": "Instagram DccWoVROvAY caption"
+    },
+    {
+      "claim": "Leak where the drain met the basin; backed up sewage leaked under the foundation",
+      "source": "Instagram DccWoVROvAY caption"
+    },
+    {
+      "claim": "Replaced with a new Liberty Pro 370 pump",
+      "source": "Instagram DccWoVROvAY caption"
+    },
+    {
+      "claim": "Posted August 2026; photo shows new pump in its basin with white discharge pipe",
+      "source": "src/jobs.json date + photos alt"
+    },
+    {
+      "claim": "An ejector pump sends waste up from a bathroom below the main drain; call if it stops or sewage smells",
+      "source": "general advice"
+    }
+  ],
+  "ownerAsset": "Shane's own account of this job (caption) and Shane's photo of the new pump in its basin"
+}

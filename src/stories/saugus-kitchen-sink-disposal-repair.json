@@ -1,0 +1,98 @@
+{
+  "slug": "saugus-kitchen-sink-disposal-repair",
+  "job": "saugus-kitchen-sink-and-laundry-valves",
+  "status": "draft",
+  "service": "general-plumbing",
+  "query": "kitchen sink strainer and garbage disposal repair saugus ma",
+  "short": "Sink strainer and disposal, Saugus",
+  "h1": "Kitchen sink strainer and garbage disposal repair in Saugus, MA",
+  "metaTitle": "Sink Strainer and Disposal Repair, Saugus | S. Meredith",
+  "description": "Shane replaced a rotted basket strainer and a garbage disposal that was not working like it once did at a Saugus kitchen sink, and tidied the piping.",
+  "answer": "At a Saugus kitchen sink, a rotted basket strainer and a garbage disposal that was not working like it once did were replaced. Shane also cleaned up the piping under the sink to give back storage room.",
+  "sections": [
+    {
+      "h": "What Shane did at the kitchen sink",
+      "list": [
+        "Replaced a rotted basket strainer.",
+        "Replaced a garbage disposal that was not working like it once did.",
+        "Cleaned up the piping under the sink to enhance storage room."
+      ],
+      "p": [
+        "Shane posted this job in August 2025. Shane was back at a repeat customer's house for a couple of small service needs. An earlier visit had been for an emergency water break.",
+        "The photos show the new basket strainer and disposal with tidied drain piping, and the reworked piping under the sink."
+      ]
+    },
+    {
+      "h": "The laundry valves",
+      "p": [
+        "Old gate-style draw-offs for the laundry were replaced with single-handle laundry valves. Shane says the old ones could not be shut off all the way.",
+        "The photos show the single-handle valves on the basement wall."
+      ]
+    },
+    {
+      "h": "Signs to watch for at your own sink",
+      "p": [
+        "The basket strainer is the fitting in the bottom of the kitchen sink. If yours looks rotted, ask a plumber to replace it.",
+        "If a garbage disposal is not working like it once did, as on this job, ask a plumber whether it should be repaired or replaced.",
+        "If a laundry valve will not shut off all the way, get it checked. A valve that cannot shut off fully is not doing its job."
+      ]
+    },
+    {
+      "h": "Getting storage room back",
+      "p": [
+        "Piping under a kitchen sink can take up cabinet space. On this job, Shane cleaned it up to enhance storage room.",
+        "If your sink cabinet feels crowded, ask whether the piping can be tidied. It depends on your layout."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the piping under a kitchen sink be tidied to free up storage?",
+      "a": "On this job it was. Shane cleaned up the piping under the kitchen sink to enhance storage room. Whether it works for your sink depends on the layout."
+    },
+    {
+      "q": "Why replace gate-style laundry valves?",
+      "a": "On this job the customer could not shut the old gate-style draw-offs all the way. Shane replaced them with single-handle laundry valves."
+    },
+    {
+      "q": "Does Shane repair kitchen sinks and disposals in Saugus?",
+      "a": "Yes. This was a Saugus job, and Saugus is where S. Meredith Plumbing & Heating is based."
+    }
+  ],
+  "source": {
+    "label": "Shane's Instagram post about this job, August 2025",
+    "href": "https://www.instagram.com/p/DNJp2C-Pemy/"
+  },
+  "sources": [],
+  "facts": [
+    {
+      "claim": "Rotted basket strainer and a garbage disposal that was not working like it once did, at a loyal customer's house",
+      "source": "Instagram DNJp2C-Pemy caption"
+    },
+    {
+      "claim": "Piping under the kitchen sink cleaned up to enhance storage room",
+      "source": "Instagram DNJp2C-Pemy caption"
+    },
+    {
+      "claim": "Old gate-style draw-offs replaced with single-handle laundry valves because they could not be shut off all the way",
+      "source": "Instagram DNJp2C-Pemy caption"
+    },
+    {
+      "claim": "Visit followed an earlier emergency water break at the same customer's house",
+      "source": "Instagram DNJp2C-Pemy caption"
+    },
+    {
+      "claim": "Photos show the new strainer and disposal, reworked piping and single-handle valves on the basement wall",
+      "source": "src/jobs.json photos alt"
+    },
+    {
+      "claim": "Job posted August 2025 in Saugus",
+      "source": "src/jobs.json date and town; Instagram location tag Saugus"
+    },
+    {
+      "claim": "Have a rotted strainer, a disposal that is not working or a valve that will not shut off looked at",
+      "source": "general advice"
+    }
+  ],
+  "ownerAsset": "Shane's own description of the job (caption) and his 3 photos of the sink piping and laundry valves"
+}

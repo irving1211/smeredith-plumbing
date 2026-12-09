@@ -1,0 +1,96 @@
+{
+  "slug": "saugus-half-bath-water-main-upgrade",
+  "job": "saugus-half-bath-and-water-main",
+  "status": "draft",
+  "service": "kitchen-bath-remodels",
+  "query": "add half bathroom first floor saugus ma",
+  "short": "Half bath and water main, Saugus",
+  "h1": "Adding a half bathroom on the first floor in Saugus, MA",
+  "metaTitle": "Add a Half Bath, First Floor, Saugus | S. Meredith",
+  "description": "Shane added a small half bathroom to the first floor of a Saugus home, upsized the house main to 3/4 inch and ran fixture groups to a manifold.",
+  "answer": "Shane added a small half bathroom to the first floor of a Saugus home. Shane also addressed an illegally vented and piped laundry and kitchen. Shane upsized the house main to 3/4 inch.",
+  "sections": [
+    {
+      "h": "What the job covered",
+      "list": [
+        "A small half bathroom added to the first floor.",
+        "An illegally vented and piped laundry and kitchen addressed at the same time.",
+        "The water meter raised out of the pit.",
+        "The house main upsized to 3/4 inch.",
+        "Fixture and bathroom groups separated, each run back to a manifold at the owner's request."
+      ],
+      "p": [
+        "Shane posted this job in August 2025, as another remodel in Saugus."
+      ]
+    },
+    {
+      "h": "The half bath and the venting problem",
+      "p": [
+        "Shane added the half bathroom while addressing a laundry and kitchen that were illegally vented and piped.",
+        "The photos show new PVC drain and vent piping above the manifold, and a new water heater with a drain line in a narrow basement run."
+      ]
+    },
+    {
+      "h": "The water meter, the main and the manifold",
+      "p": [
+        "The meter was raised out of its pit with new copper. The house main was upsized to 3/4 inch. At the owner's request, each fixture group runs back to a manifold.",
+        "Fixture and bathroom groups were separated. The photos show the manifold with separate supply lines.",
+        "A manifold is a central point where separate supply lines to different fixture groups begin."
+      ]
+    },
+    {
+      "h": "If you want to add a half bath",
+      "p": [
+        "Ask your plumber to look at the existing drains and vents before you plan a new bathroom. This job also involved fixing venting and piping that was not legal.",
+        "Ask whether the water main size suits the added fixtures. Ask how the supply lines will be laid out.",
+        "If you have a preference, such as a manifold, say so at the start. On this job, the owner did."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a half bathroom be added on the first floor of a house?",
+      "a": "On this Saugus job, Shane added a small half bathroom to the first floor. An illegally vented and piped laundry and kitchen were addressed in the same job."
+    },
+    {
+      "q": "What is a manifold in house plumbing?",
+      "a": "A manifold is a central point where separate supply lines to different fixture groups begin. On this job, the owner asked for each group to run back to one."
+    },
+    {
+      "q": "Does Shane do remodel plumbing in Saugus?",
+      "a": "Yes. This job was in Saugus, where S. Meredith Plumbing & Heating is based."
+    }
+  ],
+  "source": {
+    "label": "Shane's Instagram post about this job, August 2025",
+    "href": "https://www.instagram.com/p/DNBfhIpvqzO/"
+  },
+  "sources": [],
+  "facts": [
+    {
+      "claim": "Small half bathroom added to the 1st floor while addressing an illegally vented and piped laundry and kitchen",
+      "source": "Instagram DNBfhIpvqzO caption"
+    },
+    {
+      "claim": "Water meter raised out of the pit and house main upsized to 3/4 inch",
+      "source": "Instagram DNBfhIpvqzO caption"
+    },
+    {
+      "claim": "Fixture and bathroom groups separated and run back to a manifold at the owner's request",
+      "source": "Instagram DNBfhIpvqzO caption"
+    },
+    {
+      "claim": "Photos show raised meter with new copper, manifold with separate supply lines, new PVC drain and vent piping, and a new water heater in a narrow basement run",
+      "source": "src/jobs.json photos alt"
+    },
+    {
+      "claim": "Job posted August 2025 in Saugus",
+      "source": "src/jobs.json date and town; Instagram location tag Saugus"
+    },
+    {
+      "claim": "A manifold is a central point where separate supply lines begin; ask about drains, vents and main size before adding a bath",
+      "source": "general advice"
+    }
+  ],
+  "ownerAsset": "Shane's own description of the job (caption) and his 4 photos of the meter, manifold, drain and vent piping, and water heater"
+}

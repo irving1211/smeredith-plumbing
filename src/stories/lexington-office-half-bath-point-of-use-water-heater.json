@@ -1,0 +1,93 @@
+{
+  "slug": "lexington-office-half-bath-point-of-use-water-heater",
+  "job": "lexington-therapy-office-half-bath",
+  "status": "draft",
+  "service": "kitchen-bath-remodels",
+  "query": "half bathroom remodel point of use water heater lexington ma",
+  "short": "Half bath remodel, Lexington",
+  "h1": "Half bathroom remodel with point-of-use water heaters in Lexington, MA",
+  "metaTitle": "Point-of-Use Water Heater Half Bath, Lexington | S. Meredith",
+  "description": "Shane remodeled a half bathroom and added a coffee wash-down area in a Lexington therapy office where only point-of-use water heaters were allowed.",
+  "answer": "For a half bathroom remodel in a Lexington therapy office, the building only allowed point-of-use water heaters. Each fixture got a 1.0 GPM flow device fed through a Sloan point-of-use compression mixing valve. That lets the heaters run at their top setting for the most hot water at each fixture.",
+  "sections": [
+    {
+      "h": "The job: a half bath and a coffee wash-down area",
+      "p": [
+        "Shane posted this job in February 2026. Shane called it a little therapy office remodel in Lexington.",
+        "Shane remodeled a half bathroom and added a new coffee wash-down area for the new owner. The photo shows copper hot and cold piping and a trap under a sink."
+      ]
+    },
+    {
+      "h": "The building rule",
+      "p": [
+        "Per building requirements, only point-of-use water heaters were allowed.",
+        "A point-of-use water heater is a small heater placed at or near the fixture it serves. It replaces one central heater for the whole space."
+      ]
+    },
+    {
+      "h": "How the hot water was set up",
+      "list": [
+        "Each fixture got a 1.0 GPM flow device.",
+        "Each flow device was fed through a Sloan point-of-use compression mixing valve.",
+        "The heaters could be set to their maximum temperature."
+      ],
+      "p": [
+        "GPM means gallons per minute. A mixing valve blends hot and cold water to a set temperature.",
+        "With the mixing valve in line, the heaters can run at their top setting. That is how each fixture gets the most hot water."
+      ]
+    },
+    {
+      "h": "If your building limits water heaters",
+      "p": [
+        "Check the building requirements before you plan the fixtures. Some buildings only allow point-of-use water heaters.",
+        "Ask your plumber how hot water volume will be kept up at each fixture. Ask about the flow rate and about a mixing valve."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why use a mixing valve with point-of-use water heaters?",
+      "a": "On this job, the mixing valve let the heaters be set to their maximum temperature. The valve then blends hot and cold water to a set temperature at the fixture."
+    },
+    {
+      "q": "What is a 1.0 GPM flow device?",
+      "a": "GPM is gallons per minute. A 1.0 GPM flow device sets the flow rate at 1.0 gallons per minute. On this job, each fixture got one."
+    },
+    {
+      "q": "Does Shane remodel bathrooms in Lexington?",
+      "a": "Yes. This job was a half bathroom remodel in Lexington. Lexington is one of the 14 towns on Shane's service area list."
+    }
+  ],
+  "source": {
+    "label": "Shane's Instagram post about this job, February 2026",
+    "href": "https://www.instagram.com/p/DU4AJZ4D-6T/"
+  },
+  "sources": [],
+  "facts": [
+    {
+      "claim": "Therapy office remodel in Lexington: half bathroom remodeled and a new coffee wash-down area added for the new owner",
+      "source": "Instagram DU4AJZ4D-6T caption"
+    },
+    {
+      "claim": "Per building requirements, only point-of-use water heaters are allowed",
+      "source": "Instagram DU4AJZ4D-6T caption"
+    },
+    {
+      "claim": "1.0 GPM flow rate devices feeding a Sloan point-of-use compression mixing valve so the heaters can be set to the max temperature, giving maximum hot water volume at each fixture",
+      "source": "Instagram DU4AJZ4D-6T caption"
+    },
+    {
+      "claim": "Photo shows copper hot and cold piping and a trap under a sink",
+      "source": "src/jobs.json photos alt"
+    },
+    {
+      "claim": "Job posted February 2026 in Lexington",
+      "source": "src/jobs.json date and town"
+    },
+    {
+      "claim": "A point-of-use heater serves one fixture; a mixing valve blends hot and cold; GPM is gallons per minute",
+      "source": "general advice"
+    }
+  ],
+  "ownerAsset": "Shane's own explanation of the building rule and the flow device and mixing valve setup (caption) and his photo of the piping under the sink"
+}
