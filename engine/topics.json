@@ -38,12 +38,13 @@
     {
       "kind": "story",
       "job": "indirect-tank-replacement-80-gallon",
-      "status": "passed",
+      "status": "live",
       "query": "boiler pressure relief valve leaking indirect tank coil",
       "why": "caption explains a ruptured coil pushing house water pressure into the boiler. Hashtag says North Reading (outside the 14 towns): name no town.",
       "post": "https://www.instagram.com/p/DZYxgTVkVwx/",
       "slug": "indirect-tank-ruptured-coil-relief-valve",
-      "review": "2026-12-09 os-reviewer, one re-score: PASS 90.5; truth >= 92 on all"
+      "review": "2026-12-09 os-reviewer, one re-score: PASS 90.5; truth >= 92 on all",
+      "liveAt": "2026-12-09"
     },
     {
       "kind": "story",
@@ -70,12 +71,13 @@
     {
       "kind": "story",
       "job": "saugus-saddle-valve-leak",
-      "status": "passed",
+      "status": "live",
       "query": "leak under kitchen sink no shut off valve saugus",
       "why": "home base town; clear problem and fix (saddle valve leak, no shut-offs, new shut-offs + faucet).",
       "post": "https://www.instagram.com/p/DMZGmV7R0zs/",
       "slug": "saugus-saddle-valve-leak-under-sink",
-      "review": "2026-12-09 os-reviewer, one re-score: PASS 90.9; truth >= 92 on all"
+      "review": "2026-12-09 os-reviewer, one re-score: PASS 90.9; truth >= 92 on all",
+      "liveAt": "2026-12-09"
     },
     {
       "kind": "story",
@@ -91,12 +93,13 @@
     {
       "kind": "story",
       "job": "lynn-new-house-maintenance",
-      "status": "passed",
+      "status": "live",
       "query": "new home plumbing inspection lynn ma",
       "why": "Lynn; preventive work for a new homeowner (shut-off with drain on house side, etc.).",
       "post": "see posts.json: 'Preventive maintenance for a customer who just bought a new house in Lynn'",
       "slug": "lynn-new-home-plumbing-upgrades",
-      "review": "2026-12-09 os-reviewer, one re-score: PASS 91.7; truth >= 92 on all"
+      "review": "2026-12-09 os-reviewer, one re-score: PASS 91.7; truth >= 92 on all",
+      "liveAt": "2026-12-09"
     },
     {
       "kind": "story",
