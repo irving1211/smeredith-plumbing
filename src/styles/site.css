@@ -61,3 +61,6 @@
 .faq-list details[open] summary::after { content: '\2212'; }
 .faq-list .faq-body { padding: 0 0 1rem; max-width: 40rem; }
 .faq-list .faq-body p { margin: 0; }
+
+/* Link from a gallery job to its job story page (/work/<slug>/). Block so it sits on its own line in captions. */
+.story-link { display: flex; align-items: center; min-height: 44px; color: var(--black); font-weight: 700; font-size: .92rem; text-decoration: underline; text-underline-offset: .18em; }

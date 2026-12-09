@@ -1,0 +1,26 @@
+{
+  "client": "S. Meredith Plumbing & Heating (Shane Meredith)",
+  "site": "https://smeredithplumbing.com/",
+  "repo": "D:/AgenticHub/projects/smeredith-plumbing",
+  "engineWorktree": "D:/AgenticHub/projects/smeredith-seo-engine",
+  "_pathNote": "Build, test and deploy ONLY from D:/AgenticHub/projects/... (the C:/Users/Irving/projects junction drops the CSS). Runs work in engineWorktree on a branch from productionBranch.",
+  "productionBranch": "main",
+  "pagesProject": "smeredithplumbing",
+  "wrangler": "plain `npx wrangler` = Shane's Cloudflare login on this PC (account 99a17587155637505150874f8668d6d9). Never the ICBS profile.",
+  "previewDeploy": "PUBLIC_STORY_DRAFTS=1 npx astro build && npx wrangler pages deploy dist --project-name smeredithplumbing --branch story-<slug>",
+  "prodDeploy": "npm run test:all && npx wrangler pages deploy dist --project-name smeredithplumbing --branch main",
+  "autoPublish": false,
+  "_autoPublishNote": "false = the weekly run stops at a preview and a Todoist task; Irving says 'ship it' and an attended session deploys. Irving has a standing OK to deploy this site, but unattended runs never deploy (permission prompts freeze them and nobody checks the result).",
+  "gscProperty": "https://smeredithplumbing.com/",
+  "gscBrowser": "Claude in Chrome, Irving's profile, Search Console at /u/2/ (no gsc-cli key on this PC)",
+  "ga4Property": "558444753",
+  "gbp": "Maps CID 1614689343180159048; managed in Irving's Chrome. Drafts only; never posted by a script.",
+  "sources": {
+    "jobs": "src/jobs.json (photos, town, month)",
+    "posts": "vault 50-projects-client/S-Meredith-Plumbing-Shane-Trade/_context/harvest/2026-10-24-instagram/posts.json (Shane's captions = the facts)",
+    "voice": "design/VOICE.md (approved claims and banned words)",
+    "intake": "vault .../_context/job-story-system.md (what to ask Shane for a new job)"
+  },
+  "todoistProject": "Inbox",
+  "runDay": "Tuesday 07:00"
+}

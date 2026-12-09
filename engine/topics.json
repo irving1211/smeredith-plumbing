@@ -1,0 +1,137 @@
+{
+  "_note": "The weekly run's queue. kind: story (a job story at /work/<slug>/ from a job in src/jobs.json), refresh (copy added to an existing page, listed in engine/baseline/allowed-changes.json), new-job (photos + facts from a new Shane post, added to jobs.json first). status: ready | waiting-on-shane | live | parked. Order = priority: heating first in Nov-Mar, towns with the most Search Console impressions first. A story is ready only when the job's own post states the problem, what Shane found or did, and the town (or the story names no town).",
+  "updated": "2026-12-09",
+  "items": [
+    {
+      "kind": "story",
+      "job": "lynn-navien-combi-repair",
+      "slug": "lynn-navien-combi-boiler-repair",
+      "status": "draft",
+      "review": "3 rounds 2026-12-09: 82.7 -> 88 -> 87.2 (truth 93/90). Last fixes applied, not re-scored. Irving decides from the preview."
+    },
+    {
+      "kind": "story",
+      "job": "revere-emergency-water-heater",
+      "slug": "revere-emergency-water-heater-replacement",
+      "status": "draft",
+      "review": "3 rounds: 78 -> 85 -> 85.5 (truth 90 then 80 on wording: homeowner/family vs customer). Last fixes applied, not re-scored."
+    },
+    {
+      "kind": "story",
+      "job": "somerville-two-family-remodel-rough-in",
+      "slug": "somerville-two-family-remodel-plumbing",
+      "status": "waiting-on-shane",
+      "review": "3 rounds: 78.3 -> 82.5 -> 80.1 (truth 92/93). Thin: needs Shane on why the main was upsized and the vent layout.",
+      "ask": "Shane: why did the Somerville main need upsizing (old size, new size)? In one sentence each, what is a wet vent and why did you use it here?"
+    },
+    {
+      "kind": "story",
+      "job": "boiler-circulator-and-indirect-zone",
+      "status": "ready",
+      "query": "indirect water heater not hot enough circulator pump",
+      "why": "heating season; caption gives cause (purge draw-off drip) and effect (circulator burned out, no hot water). No town in the post: the story names none.",
+      "post": "https://www.instagram.com/p/DNRaP0uxpC1/"
+    },
+    {
+      "kind": "story",
+      "job": "indirect-tank-replacement-80-gallon",
+      "status": "ready",
+      "query": "boiler pressure relief valve leaking indirect tank coil",
+      "why": "caption explains a ruptured coil pushing house water pressure into the boiler. Hashtag says North Reading (outside the 14 towns): name no town.",
+      "post": "https://www.instagram.com/p/DZYxgTVkVwx/"
+    },
+    {
+      "kind": "story",
+      "job": "saturday-emergency-boiler-replacement",
+      "status": "ready",
+      "query": "emergency boiler replacement weekend",
+      "why": "no-heat season. Caption: piped and wired in one shot, heat by end of day. Do not copy 'guaranteed'. No town.",
+      "post": "see posts.json: 'Emergency Saturday boiler replacement'"
+    },
+    {
+      "kind": "story",
+      "job": "stoneham-second-floor-remodel",
+      "status": "ready",
+      "query": "second floor bathroom addition plumbing stoneham ma",
+      "why": "rich caption (new stack from basement, laundry stack, kitchen repipe); Stoneham town page has impressions.",
+      "post": "https://www.instagram.com/p/DLQUuBYvdAw/"
+    },
+    {
+      "kind": "story",
+      "job": "saugus-saddle-valve-leak",
+      "status": "ready",
+      "query": "leak under kitchen sink no shut off valve saugus",
+      "why": "home base town; clear problem and fix (saddle valve leak, no shut-offs, new shut-offs + faucet).",
+      "post": "https://www.instagram.com/p/DMZGmV7R0zs/"
+    },
+    {
+      "kind": "story",
+      "job": "ejector-pump-swap",
+      "status": "ready",
+      "query": "bathroom ejector pump replacement sewage backup",
+      "why": "caption: seized motor + leak where the drain met the basin, backed up sewer. No town.",
+      "post": "see posts.json: 'Swapped out this old bathroom ejector pump'"
+    },
+    {
+      "kind": "story",
+      "job": "lynn-new-house-maintenance",
+      "status": "ready",
+      "query": "new home plumbing inspection lynn ma",
+      "why": "Lynn; preventive work for a new homeowner (shut-off with drain on house side, etc.).",
+      "post": "see posts.json: 'Preventive maintenance for a customer who just bought a new house in Lynn'"
+    },
+    {
+      "kind": "story",
+      "job": "heat-pump-and-50-gallon-water-heaters",
+      "status": "ready",
+      "query": "gas water heater to heat pump water heater conversion",
+      "why": "caption: natural gas heater converted to a hybrid heat pump water heater. Check Mass Save facts before any rebate line; cite or drop.",
+      "post": "see posts.json: 'A few jobs from a busy week'"
+    },
+    {
+      "kind": "story",
+      "job": "lexington-therapy-office-half-bath",
+      "status": "ready",
+      "query": "half bathroom remodel lexington ma",
+      "why": "Lexington town page sits at position 34; small commercial half bath + coffee wash-down area.",
+      "post": "see posts.json: 'A little therapy office remodel in Lexington'"
+    },
+    {
+      "kind": "story",
+      "job": "ejector-pump-basement-laundry",
+      "status": "ready",
+      "query": "basement laundry ejector pump liberty 404",
+      "why": "caption explains why: laundry in the basement below the main drain.",
+      "post": "see posts.json: 'Sick of walking up 2 flights of stairs'"
+    },
+    {
+      "kind": "story",
+      "job": "frost-free-hose-bib-swap",
+      "status": "parked",
+      "why": "thin caption; seasonal (fall). Revisit in October with a homeowner checklist."
+    },
+    {
+      "kind": "story",
+      "job": "haverhill-five-zone-boiler",
+      "status": "waiting-on-shane",
+      "why": "Haverhill has the most town impressions, but the post is one line and names another company's remodel. Needs Shane: what the old system was, why 5 zones, what boiler."
+    },
+    {
+      "kind": "story",
+      "job": "peabody-vanity-swap",
+      "status": "waiting-on-shane",
+      "why": "Peabody impressions high; post is one line. Needs Shane: what was wrong, what went in."
+    },
+    {
+      "kind": "refresh",
+      "target": "areas.json job_answers",
+      "status": "waiting-on-data",
+      "why": "Answer-first blocks went live on Peabody, Haverhill, Somerville, Malden on 2026-12-09. Recheck ~2027-01-06; if those four move toward 15, add the same blocks to the other 10 towns, one or two per week."
+    },
+    {
+      "kind": "new-job",
+      "status": "ready",
+      "why": "Each month: pull Shane's new Instagram posts (Irving runs the harvest, or Shane texts photos + the intake checklist in _context/job-story-system.md). New jobs go into src/jobs.json with photos, then into this queue."
+    }
+  ]
+}

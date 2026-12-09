@@ -1,0 +1,24 @@
+# Engine log (smeredithplumbing.com)
+
+One block per run, newest last.
+
+## 2026-12-09 — setup (attended session)
+
+**Measured**
+- Search Console, 28 days (read earlier today, `seo/2026-12-long-question-check.md`): 27 clicks, 4.1K impressions, average position 21.5. Town pages ~27, service pages ~29, 0 clicks each.
+- Page indexing (Irving's Chrome, /u/2/): 34 indexed; not indexed 15 = 8 alternate with canonical (the Business Profile `utm` copies), 1 404, 1 redirect, 4 Discovered - not indexed, 1 Crawled - not indexed. Indexing is not the bottleneck; ranking is.
+- Cloudflare Web Analytics, 28 days (sampled): 200 page loads / 130 visits (before 220 / 140). Top: /, /contact/thanks/, /contact/.
+- Research: `seo/2026-12-ranking-research.md`. Weekly levers ranked: reviews every week, Google profile basics, the hidden-address decision, one real job page, improve existing pages, one local link, review replies + photos.
+
+**Built**
+- Job story page type: `src/pages/work/[slug].astro`, `src/lib/stories.js`, one JSON per story in `src/stories/`. Live stories link from `/work/`, the town page and the service page, and join the sitemap. Drafts build only with `PUBLIC_STORY_DRAFTS=1`, noindex.
+- Engine: `check-story.mjs` (gates), `baseline.mjs` (39 pages saved from main 4ccb8fc), `measure-cloudflare.mjs`, `topics.json` (12 ready stories, 2 waiting on Shane, 1 refresh waiting on data), `config.json`, this log. Test `seo-build` now counts live stories as indexable pages.
+- First 3 stories written from Shane's Instagram captions: Lynn Navien combi repair, Revere emergency water heater, Somerville two-family remodel.
+
+**Gates**: story gates pass; baseline check passes (no drift); `npm test` 173/173 with the stories live in an earlier build.
+
+**Review (gate 14, os-reviewer, 3 rounds)**: first drafts 78-83, failing truth (steps and timings the posts never state). After two rounds of fixes, truth passed on all three (90-93) but totals stayed 80-88. The third reviewer was a fresh agent and found new wording issues. Per the rule, stop after the re-score: all three set to `draft`; the last no-new-fact fixes applied but not re-scored. Somerville is `waiting-on-shane` (thin without his reasons).
+
+**Lesson for the skill**: the first draft must be built from the caption sentence by sentence; every added explanation becomes a truth deduction. Reviewers drift between rounds: give a re-score the prior round's scores and ask only whether the listed fixes landed.
+
+**Decision needed (Irving)**: read the Lynn and Revere previews; ship them or not.

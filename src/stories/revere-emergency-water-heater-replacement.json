@@ -1,0 +1,97 @@
+{
+  "slug": "revere-emergency-water-heater-replacement",
+  "job": "revere-emergency-water-heater",
+  "status": "draft",
+  "service": "water-heater-replacement",
+  "query": "emergency water heater replacement revere ma",
+  "short": "Emergency water heater, Revere",
+  "h1": "Emergency water heater replacement in Revere: water in the basement",
+  "metaTitle": "Emergency Water Heater Replacement, Revere MA | S. Meredith",
+  "description": "A cold shower in Revere led to 2 inches of water in the basement and a shut-off valve that would not close. How Shane replaced the gas water heater.",
+  "answer": "In Revere, a shower ran cold and the customer found about 2 inches of water in the basement. The emergency shut-off valve on the water heater did not work, so the water to the whole house had to be turned off. Shane replaced the gas water heater, and with a fast response the customer could go back to enjoying their weekend.",
+  "sections": [
+    {
+      "h": "What the homeowner found",
+      "p": [
+        "The first sign was a shower that turned cold. In the basement, the customer found about 2 inches of water.",
+        "Most tank water heaters have a shut-off valve on the cold water line, so you can stop the water at the heater. On this heater the emergency shut-off did not work, so the customer had to shut the water off to the house."
+      ]
+    },
+    {
+      "h": "What Shane did",
+      "list": [
+        "Responded fast.",
+        "Replaced the water heater with a new gas water heater."
+      ],
+      "p": [
+        "Shane posted this job in August 2025. With a fast response, the customer could go back to enjoying their weekend."
+      ]
+    },
+    {
+      "h": "Two checks to do before you need them",
+      "p": [
+        "Find your main water shut-off now, not during a leak, and make sure it turns. On this Revere job it was the only valve that could stop the water.",
+        "Look at the shut-off valve on your water heater. A valve that is never turned may not close when you need it. On this job the heater's valve did not work. If yours is stuck or crusted, ask your plumber to replace it at your next visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What should I do first if my water heater is leaking?",
+      "a": "Turn off the gas to the heater, or the breaker for an electric one. Then close the shut-off valve on the cold water line. A. O. Smith, a water heater maker, gives the same steps. If that valve will not close, shut off the main water valve for the house and call a plumber."
+    },
+    {
+      "q": "Can a water heater shut-off valve stop working?",
+      "a": "Yes. On this Revere job the heater's emergency shut-off did not work, so the main valve was the only way to stop the water."
+    },
+    {
+      "q": "Does Shane replace water heaters in Revere on weekends?",
+      "a": "This Revere water heater was replaced on a weekend. Shane takes emergency calls 24/7; call and he will tell you when he can be there."
+    }
+  ],
+  "source": {
+    "label": "Shane's Instagram post about this job, August 2025",
+    "href": "https://www.instagram.com/p/DNeC3_uvq1x/"
+  },
+  "sources": [
+    {
+      "name": "A. O. Smith: what to do when a water heater is leaking",
+      "href": "https://www.hotwater.com/info-center/water-heater-leaking.html"
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Shower turned cold; about 2 inches of water in the basement",
+      "source": "Instagram DNeC3_uvq1x caption"
+    },
+    {
+      "claim": "Emergency shut-off valve on the heater non-operational; water to the house had to be shut off",
+      "source": "Instagram DNeC3_uvq1x caption"
+    },
+    {
+      "claim": "Fast response; customer back to enjoying their weekend",
+      "source": "Instagram DNeC3_uvq1x caption ('With a fast response time this customer could go back to enjoying their weekend')"
+    },
+    {
+      "claim": "Gas water heater",
+      "source": "src/jobs.json photo alt 'New gas water heater in a Revere basement' + photo of gas connection"
+    },
+    {
+      "claim": "Revere, August 2025",
+      "source": "Instagram location tag Revere, Massachusetts; post date 2025-08-17"
+    },
+    {
+      "claim": "24/7 emergency calls",
+      "source": "design/VOICE.md approved claims; src/lib/site-facts.js hours"
+    },
+    {
+      "claim": "Old valves may not close; replace a stuck one",
+      "source": "inferred from this job: the heater's emergency shut-off was non-operational (caption)"
+    },
+    {
+      "claim": "If leaking: turn off gas (or breaker), then the shut-off valve on the cold water line",
+      "source": "https://www.hotwater.com/info-center/water-heater-leaking.html"
+    }
+  ],
+  "ownerAsset": "Shane's account of this job (caption) and his photos of the new heater and gas connection"
+}

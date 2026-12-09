@@ -1,0 +1,97 @@
+{
+  "slug": "lynn-navien-combi-boiler-repair",
+  "job": "lynn-navien-combi-repair",
+  "status": "draft",
+  "service": "boiler-service",
+  "query": "navien combi boiler repair lynn ma",
+  "short": "Navien combi boiler repair, Lynn",
+  "h1": "Navien combi boiler repair in Lynn, MA: a failed diverter valve",
+  "metaTitle": "Navien Combi Boiler Repair in Lynn, MA | S. Meredith",
+  "description": "A Navien combi boiler in Lynn could not send heat to the house. Shane found a failed diverter valve and a burned-out circulator and replaced both.",
+  "answer": "A Navien combi boiler in Lynn could not send heat to the house because its three-way diverter valve had failed. The failed valve also overworked the boiler's internal circulator pump until it burned out. Shane replaced both parts, and heat and hot water came back for a family of five.",
+  "sections": [
+    {
+      "h": "What was wrong with the boiler",
+      "p": [
+        "A combi boiler gives you both heat and hot water from one boiler. A three-way diverter valve inside it decides where the hot boiler water goes: to the heating pipes or to the hot water heat exchanger.",
+        "On this Navien the diverter valve failed and could not switch over to space heat. The call for heat kept circulating through the hot water heat exchanger."
+      ]
+    },
+    {
+      "h": "Why one failed part took out a second",
+      "p": [
+        "With the call for heat stuck on, the internal circulator pump was overworked and burned out.",
+        "So this boiler needed two parts, not one: the diverter valve that caused the problem and the pump it wore out."
+      ]
+    },
+    {
+      "h": "What Shane did",
+      "list": [
+        "Diagnosed the failed three-way diverter valve.",
+        "Found the internal circulator pump burned out.",
+        "Replaced the diverter valve and the circulator pump."
+      ],
+      "p": [
+        "Shane posted this job in November 2025. The family's heat and hot water were running properly again, ready for the cold nights ahead."
+      ]
+    },
+    {
+      "h": "A sign to watch for on your own combi",
+      "p": [
+        "If a combi boiler gives you hot water at the tap but the radiators or baseboard stay cold, the diverter valve is one of the parts worth checking. Viessmann, a boiler maker, describes the diverter valve as the part that decides when water goes to the taps and when it goes to the radiators.",
+        "Rule out the simple causes first: the thermostat is set to heat, and the boiler is not set to hot water only. If both are right and the heat still does not come on, call. On this Lynn boiler, the failed valve had already cost a second part."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a stuck diverter valve damage other boiler parts?",
+      "a": "It did on this job. The call for heat kept circulating through the hot water heat exchanger and overworked the internal circulator pump."
+    },
+    {
+      "q": "My combi boiler makes hot water but no heat. Is it the diverter valve?",
+      "a": "It can be. On this Lynn job the valve could not switch to space heat. A thermostat or settings problem can look the same, so check those first, then have the boiler looked at."
+    },
+    {
+      "q": "Does Shane repair Navien boilers in Lynn?",
+      "a": "Yes. This job was a Navien combi boiler repair in Lynn. Lynn is one of the 14 towns on Shane's service area list."
+    }
+  ],
+  "source": {
+    "label": "Shane's Instagram post about this job, November 2025",
+    "href": "https://www.instagram.com/p/DQnjjSKEW7D/"
+  },
+  "sources": [
+    {
+      "name": "Viessmann: what a diverter valve does and how to fix a stuck one",
+      "href": "https://www.viessmann.co.uk/heating-advice/fix-a-diverter-valve"
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Navien combi boiler, failed three-way diverter valve, could not divert to space heat",
+      "source": "Instagram DQnjjSKEW7D caption"
+    },
+    {
+      "claim": "Call for heat kept circulating through the DHW heat exchanger; internal circulator overworked and burned out",
+      "source": "Instagram DQnjjSKEW7D caption"
+    },
+    {
+      "claim": "Both parts replaced; heat and hot water working for a family of 5 before cold fall nights",
+      "source": "Instagram DQnjjSKEW7D caption"
+    },
+    {
+      "claim": "Job in Lynn, November 2025",
+      "source": "Instagram location tag Lynn, Massachusetts; post date 2025-11-04; src/jobs.json town + date"
+    },
+    {
+      "claim": "Diverter valve decides when water goes to taps vs radiators",
+      "source": "https://www.viessmann.co.uk/heating-advice/fix-a-diverter-valve"
+    },
+    {
+      "claim": "Rule out thermostat / hot-water-only setting first",
+      "source": "general safe advice; Viessmann page lists checks before calling an engineer"
+    }
+  ],
+  "ownerAsset": "Shane's own diagnosis of this job (caption) and his 3 photos of the parts and the boiler"
+}

@@ -2,6 +2,7 @@ import type { APIRoute } from 'astro';
 import services from '../services.json';
 import areas from '../areas.json';
 import { isPrivacyPublished } from '../lib/privacy.js';
+import { liveStories } from '../lib/stories.js';
 
 // Indexable pages only. Utility pages (thank-you, 404) are excluded. No <lastmod>:
 // a build date is not a content-change date, and a fabricated lastmod gets ignored.
@@ -25,6 +26,8 @@ export const GET: APIRoute = ({ site }) => {
     })),
     { loc: `${origin}${base}/service-area/`, priority: '0.8', changefreq: 'monthly' },
     { loc: `${origin}${base}/work/`, priority: '0.7', changefreq: 'monthly' },
+    // Live job stories only (drafts are preview-only and noindex).
+    ...liveStories().map((s) => ({ loc: `${origin}${base}/work/${s.slug}/`, priority: '0.7', changefreq: 'yearly' })),
     { loc: `${origin}${base}/about/`, priority: '0.7', changefreq: 'monthly' },
     { loc: `${origin}${base}/contact/`, priority: '0.7', changefreq: 'monthly' },
     // The privacy notice is in the sitemap while it is published (the default; PUBLIC_PRIVACY_PUBLISHED=0 withdraws it).

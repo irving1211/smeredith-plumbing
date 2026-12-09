@@ -6,6 +6,7 @@ import services from '../services.json';
 import serviceOptions from '../service-options.json';
 import { townBySlug } from '../lib/service-area.js';
 import { monthLabel } from '../lib/job-dates.js';
+import { storyForJob } from '../lib/stories.js';
 
 const base = import.meta.env.BASE_URL;
 const phone = '781-820-4592';
@@ -78,6 +79,7 @@ const breadcrumb = {
                   <strong>{job.title}</strong>
                   {where(job) && <span class="where-when">{where(job)}</span>}
                   <span>{job.desc}</span>
+                  {storyForJob(job.slug) && <a class="story-link" href={`${base}work/${storyForJob(job.slug)}/`}>Read the job story →</a>}
                 </figcaption>
               </figure>
             ))}

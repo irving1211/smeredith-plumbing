@@ -24,6 +24,12 @@ const INDEXABLE = [
   '/about/',
   '/contact/',
   '/privacy/', // published by default since 2026-10-24 (src/lib/privacy.js)
+  // Live job stories (src/stories/*.json, status "live"), added one at a time by the weekly SEO run (engine/README.md).
+  ...readdirSync(join(root, 'src/stories'))
+    .filter((f) => f.endsWith('.json'))
+    .map((f) => JSON.parse(readFileSync(join(root, 'src/stories', f), 'utf8')))
+    .filter((s) => s.status === 'live')
+    .map((s) => `/work/${s.slug}/`),
 ];
 const NOINDEX = ['/contact/thanks/', '/404.html'];
 

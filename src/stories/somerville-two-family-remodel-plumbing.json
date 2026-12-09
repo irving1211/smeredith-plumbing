@@ -1,0 +1,85 @@
+{
+  "slug": "somerville-two-family-remodel-plumbing",
+  "job": "somerville-two-family-remodel-rough-in",
+  "status": "draft",
+  "service": "kitchen-bath-remodels",
+  "query": "remodel plumbing somerville ma two family",
+  "short": "Two-family remodel plumbing, Somerville",
+  "h1": "Remodel plumbing in a Somerville two-family: 2 baths, kitchen and laundry",
+  "metaTitle": "Two-Family Remodel Plumbing in Somerville, MA | S. Meredith",
+  "description": "First-floor remodel of a Somerville double decker: 2 bathrooms, a kitchen and laundry plumbed, a larger water main and a new water heater for the unit.",
+  "answer": "On the first floor of a Somerville double decker, Shane plumbed 2 full bathrooms, a kitchen and a laundry for a full remodel. He also upsized the water main to supply both units, added a separate water heater for the first floor and moved an outdoor faucet line.",
+  "sections": [
+    {
+      "h": "The job",
+      "p": [
+        "The house is a two-family double decker in Somerville. This remodel was on the first floor, and here is the plumbing Shane did for it."
+      ],
+      "list": [
+        "2 full bathrooms, wet vented.",
+        "1 kitchen, individually vented.",
+        "1 laundry, individually vented.",
+        "Water main upsized to supply both units.",
+        "A new, separate water heater for the first-floor unit.",
+        "A 1/2-inch outdoor faucet line moved."
+      ]
+    },
+    {
+      "h": "Why the water main was upsized",
+      "p": [
+        "Shane upsized the water main to accommodate both units. If your remodel adds several fixtures to one unit of a two-family, ask the plumber whether the existing main is big enough for both units."
+      ]
+    },
+    {
+      "h": "Working around the framing",
+      "p": [
+        "The general contractor did not want any studs drilled. So Shane ran the vent pipes in front of the studs, and the contractor said he would soffit around them.",
+        "If you are planning a remodel, ask your contractor and plumber to settle this before rough-in: drilled studs, or pipes in front of the framing and boxed in later."
+      ]
+    },
+    {
+      "h": "A water heater of its own for the first floor",
+      "p": [
+        "Shane added a new, individual water heater for the first floor. In a two-family remodel, ask whether the remodeled unit should get its own heater instead of sharing one."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can you plumb a remodel without drilling the studs?",
+      "a": "Yes. On this Somerville job the contractor asked for no drilled studs, so the vents ran in front of the studs. The contractor said he would soffit around them."
+    },
+    {
+      "q": "Does a two-family remodel need a bigger water main?",
+      "a": "It can. Here Shane upsized the main to accommodate both units. Ask your plumber to size it for every fixture you are adding."
+    },
+    {
+      "q": "Does Shane do remodel plumbing in Somerville?",
+      "a": "Yes. This first-floor remodel and another remodel turned over in October 2025 were both in Somerville."
+    }
+  ],
+  "source": {
+    "label": "Shane's Instagram post about this job, July 2025",
+    "href": "https://www.instagram.com/p/DMQ7Y_OPr6L/"
+  },
+  "sources": [],
+  "facts": [
+    {
+      "claim": "1st floor of a double decker 2 family in Somerville; 2 wet-vented full baths, individually vented kitchen and laundry",
+      "source": "Instagram DMQ7Y_OPr6L caption"
+    },
+    {
+      "claim": "Upsized the water main to accommodate both units; new individual water heater for 1st floor; moved a 1/2in outdoor silcock line",
+      "source": "Instagram DMQ7Y_OPr6L caption"
+    },
+    {
+      "claim": "Vents run in front of the studs because the contractor did not want studs drilled and will soffit around them",
+      "source": "Instagram DMQ7Y_OPr6L caption"
+    },
+    {
+      "claim": "Another remodel turned over in Somerville, October 2025",
+      "source": "src/jobs.json somerville-remodel-turned-over (date 2025-10); Instagram DPhtTDOEtK2"
+    }
+  ],
+  "ownerAsset": "Shane's own scope list for this job (caption) and his 4 rough-in photos"
+}

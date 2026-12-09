@@ -6,6 +6,7 @@ import areas from '../../areas.json';
 import jobs from '../../jobs.json';
 import ServiceAreaChecker from '../../components/ServiceAreaChecker.astro';
 import { TOWNS } from '../../lib/service-area.js';
+import { storyForJob } from '../../lib/stories.js';
 
 export function getStaticPaths() {
   return services.map((s) => ({ params: { slug: s.slug }, props: { service: s } }));
@@ -183,7 +184,7 @@ const breadcrumb = {
             {relatedJobs.map((job) => (
               <figure class="job-thumb">
                 <img src={`${base}${job.photos[0].src.replace(/^\//, '')}`} srcset={`${base}${job.photos[0].src.replace(/^\//, '').replace(/-900\.webp$/, '-480.webp')} 480w, ${base}${job.photos[0].src.replace(/^\//, '')} 900w`} sizes="(min-width: 768px) 236px, 45vw" alt={`${job.title} by S. Meredith Plumbing & Heating`} width={job.photos[0].width} height={job.photos[0].height} loading="lazy" decoding="async" />
-                <figcaption>{job.title}</figcaption>
+                <figcaption>{job.title}{storyForJob(job.slug) && <a class="story-link" href={`${base}work/${storyForJob(job.slug)}/`}>Read the job story →</a>}</figcaption>
               </figure>
             ))}
           </div>
