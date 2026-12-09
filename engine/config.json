@@ -28,7 +28,15 @@
     "maxStoriesPerWeek": 3,
     "questionsPerRun": 6,
     "reaskDays": 14,
-    "_note": "Raised from 1 to 3 stories a week on 2026-12-09 (Irving: more volume, more chances to rank). Every story still passes all gates; the limit is Shane's facts, so each run drafts a text of questions for Irving to send. engine/pick.mjs reads these values."
+    "_note": "Raised from 1 to 3 stories a week on 2026-12-09 (Irving: more volume, more chances to rank). Every story still passes all gates; the limit is Shane's facts, so each run drafts a text of questions for Irving to send. engine/pick.mjs reads these values. Picker: shared ~/.agents/skills/local-seo-growth-loop/scripts/pick.mjs (engine/pick.mjs is a wrapper).",
+    "queue": "engine/topics.json",
+    "waitingStatus": "waiting-on-shane",
+    "labels": "src/jobs.json",
+    "message": {
+      "intro": "Hey Shane, a few quick questions so I can put more of your jobs on the site. One line each is plenty, or send a voice note:",
+      "line": "{n}. {label}: {ask}",
+      "outro": "And for any job this week: 2 or 3 photos plus the town, what was wrong and what you did."
+    }
   },
   "indexing": {
     "host": "smeredithplumbing.com",
