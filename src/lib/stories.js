@@ -1,5 +1,5 @@
 // Job stories: one page per real job at /work/<slug>/, written from Shane's own words about that job
-// (his Instagram caption, or his answers to the intake checklist). One JSON file per story in src/stories/.
+// (the Instagram caption, or Shane's answers to the intake checklist). One JSON file per story in src/stories/.
 // The weekly SEO run (engine/README.md) adds one story at a time; nothing here is generated at build time.
 //
 // status: "live"  -> built, in the sitemap, linked from the gallery, the town page and the service page

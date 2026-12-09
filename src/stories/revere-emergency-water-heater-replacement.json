@@ -46,7 +46,7 @@
     },
     {
       "q": "Does Shane replace water heaters in Revere on weekends?",
-      "a": "This Revere water heater was replaced on a weekend. Shane takes emergency calls 24/7; call and he will tell you when he can be there."
+      "a": "This Revere water heater was replaced on a weekend. Shane takes emergency calls 24/7; call and Shane will tell you when he can be there."
     }
   ],
   "source": {
@@ -93,5 +93,5 @@
       "source": "https://www.hotwater.com/info-center/water-heater-leaking.html"
     }
   ],
-  "ownerAsset": "Shane's account of this job (caption) and his photos of the new heater and gas connection"
+  "ownerAsset": "Shane's account of this job (caption) and Shane's photos of the new heater and gas connection"
 }

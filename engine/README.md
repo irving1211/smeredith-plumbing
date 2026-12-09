@@ -1,6 +1,6 @@
 # Weekly SEO engine (smeredithplumbing.com)
 
-A once-a-week, approval-gated loop that grows Shane's search clicks and calls with pages only he could publish: real job stories written from his own posts about each job, plus small refreshes of town and service pages that already get impressions. It is the trade-site port of the `local-seo-growth-loop` skill (reference implementation: Mía's engine in `D:/AgenticHub/projects/mia-live-refresh/engine/`).
+A once-a-week, approval-gated loop that grows Shane's search clicks and calls with pages only Shane could publish: real job stories written from his own posts about each job, plus small refreshes of town and service pages that already get impressions. It is the trade-site port of the `local-seo-growth-loop` skill (reference implementation: Mía's engine in `D:/AgenticHub/projects/mia-live-refresh/engine/`).
 
 Research behind it: vault `50-projects-client/S-Meredith-Plumbing-Shane-Trade/seo/2026-12-ranking-research.md` and `seo/2026-12-long-question-check.md`. Short version: the site is indexed (34 pages) but ranks around position 21-29. More pages alone will not fix that. What moves a one-truck plumber is reviews every week, the Google profile, local links, and pages with first-hand proof. Job stories are the first-hand proof. Town pages cloned per town are doorway pages: never.
 
