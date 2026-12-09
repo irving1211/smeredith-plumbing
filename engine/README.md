@@ -38,7 +38,7 @@ Gates 1, 4, 6-13 are scripted in `check-story.mjs`; 2 and 3 are scripts; 14 and 
 
 ## Run (every Tuesday, 07:00, scheduled task `smeredith-seo-weekly`)
 
-1. Measure: Search Console 28 days (clicks, impressions, average position; town and service pages at positions 8-20; Page indexing counts), `node engine/measure-cloudflare.mjs 7`, GA4 contact events if reachable. Write the numbers into `log.md`.
+1. Measure: `node ~/.agents/skills/local-seo-growth-loop/scripts/index-status.mjs engine/config.json` (is each announced page on Google yet; flags pages 14+ days old and not indexed), Search Console 28 days (clicks, impressions, average position; town and service pages at positions 8-20; Page indexing counts), `node engine/measure-cloudflare.mjs 7`, GA4 contact events if reachable. Write the numbers into `log.md`.
 2. Pause rule: if "Crawled - currently not indexed" grew since the last log, build no new story this week; do a refresh instead.
 3. Pick ONE item: the top `ready` story in `topics.json`; else a refresh with evidence; else the Google profile item (step 6) alone.
 4. Write the story as `status: draft`, from the job's post only. Gate, build with drafts on, review (gate 14). Below 90: apply the fixes that need no new fact and re-score once; if a missing fact is the gap, set the item to `waiting-on-shane` with the question.
@@ -50,10 +50,10 @@ Gates 1, 4, 6-13 are scripted in `check-story.mjs`; 2 and 3 are scripts; 14 and 
 ## Ship (after Irving's yes, in an attended session)
 
 1. Set `status: live`; merge the branch into `main`; push (standing OK for this repo).
-2. `npm run test:all`, then deploy (config `prodDeploy`). Note the deployment id.
+2. `node engine/ship.mjs` (tests, production deploy, then announce: IndexNow for Bing and the AI tools that read it, plus proof the new URL is in the live sitemap Google reads). Add paths of other pages that changed, e.g. `node engine/ship.mjs work/ areas/lynn/`. Never deploy production any other way. Note the deployment id.
 3. Open the live page; check title, canonical, the links from `/work/`, the town page and the service page.
 4. `node engine/baseline.mjs save` on the new build; commit `engine/baseline/pages.json`.
-5. Request indexing for the new URL in Search Console (Irving's Chrome, /u/2/), set the item `live` in `topics.json`, log it.
+5. Request indexing for the new URL in Search Console (Irving's Chrome, account irvingcarrion.17, URL Inspection > Request indexing; the only Google step with no API), set the item `live` in `topics.json`, log it.
 6. Hand the Google post draft to Irving to post from the profile.
 
 ## Prune

@@ -29,7 +29,8 @@
     "sitemapPath": "dist/sitemap.xml",
     "log": "engine/indexing.json",
     "gscProperty": "https://smeredithplumbing.com/",
-    "gscBrowser": "Claude in Chrome, Irving browser d6e67d17-2cda-409d-a540-b43587d973e6 (Search Console)",
-    "_note": "announce.mjs runs inside ship.mjs after every production deploy; index-status.mjs runs in the weekly job. Scripts: ~/.agents/skills/local-seo-growth-loop/scripts/."
+    "gscBrowser": "Claude in Chrome, Irving browser d6e67d17 (account irvingcarrion.17; magics.1211 has no access)",
+    "_note": "announce.mjs runs inside ship.mjs after every production deploy; index-status.mjs runs in the weekly job. Scripts: ~/.agents/skills/local-seo-growth-loop/scripts/.",
+    "gscAuthUser": "irvingcarrion.17@gmail.com"
   }
 }
