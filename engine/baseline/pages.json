@@ -268,7 +268,8 @@
    "/services/sump-pump-ejector-pumps/",
    "/services/water-heater-repair/",
    "/services/water-heater-replacement/",
-   "/work/"
+   "/work/",
+   "/work/lynn-new-home-plumbing-upgrades/"
   ],
   "jsonld": [
    "BreadcrumbList",
@@ -370,7 +371,8 @@
    "/services/sump-pump-ejector-pumps/",
    "/services/water-heater-repair/",
    "/services/water-heater-replacement/",
-   "/work/"
+   "/work/",
+   "/work/indirect-tank-ruptured-coil-relief-valve/"
   ],
   "jsonld": [
    "BreadcrumbList",
@@ -523,7 +525,8 @@
    "/services/sump-pump-ejector-pumps/",
    "/services/water-heater-repair/",
    "/services/water-heater-replacement/",
-   "/work/"
+   "/work/",
+   "/work/saugus-saddle-valve-leak-under-sink/"
   ],
   "jsonld": [
    "BreadcrumbList",
@@ -727,7 +730,8 @@
    "/services/sump-pump-ejector-pumps/",
    "/services/water-heater-repair/",
    "/services/water-heater-replacement/",
-   "/work/"
+   "/work/",
+   "/work/indirect-tank-ruptured-coil-relief-valve/"
   ],
   "jsonld": [
    "BreadcrumbList",
@@ -1025,7 +1029,8 @@
    "/services/sump-pump-ejector-pumps/",
    "/services/water-heater-repair/",
    "/services/water-heater-replacement/",
-   "/work/"
+   "/work/",
+   "/work/indirect-tank-ruptured-coil-relief-valve/"
   ],
   "jsonld": [
    "BreadcrumbList",
@@ -1184,7 +1189,8 @@
    "/services/sump-pump-ejector-pumps/",
    "/services/water-heater-repair/",
    "/services/water-heater-replacement/",
-   "/work/"
+   "/work/",
+   "/work/lynn-new-home-plumbing-upgrades/"
   ],
   "jsonld": [
    "BreadcrumbList",
@@ -1290,7 +1296,8 @@
    "/services/sump-pump-ejector-pumps/",
    "/services/water-heater-repair/",
    "/services/water-heater-replacement/",
-   "/work/"
+   "/work/",
+   "/work/indirect-tank-ruptured-coil-relief-valve/"
   ],
   "jsonld": [
    "BreadcrumbList",
@@ -1396,7 +1403,8 @@
    "/services/sump-pump-ejector-pumps/",
    "/services/water-heater-repair/",
    "/services/water-heater-replacement/",
-   "/work/"
+   "/work/",
+   "/work/lynn-new-home-plumbing-upgrades/"
   ],
   "jsonld": [
    "BreadcrumbList",
@@ -1555,7 +1563,8 @@
    "/services/sump-pump-ejector-pumps/",
    "/services/water-heater-repair/",
    "/services/water-heater-replacement/",
-   "/work/"
+   "/work/",
+   "/work/indirect-tank-ruptured-coil-relief-valve/"
   ],
   "jsonld": [
    "BreadcrumbList",
@@ -1714,7 +1723,8 @@
    "/services/steam-boiler-heating/",
    "/services/water-heater-repair/",
    "/services/water-heater-replacement/",
-   "/work/"
+   "/work/",
+   "/work/lynn-new-home-plumbing-upgrades/"
   ],
   "jsonld": [
    "BreadcrumbList",
@@ -1934,10 +1944,101 @@
    "/services/general-plumbing/",
    "/services/kitchen-bath-remodels/",
    "/services/water-heater-replacement/",
-   "/work/"
+   "/work/",
+   "/work/indirect-tank-ruptured-coil-relief-valve/",
+   "/work/lynn-new-home-plumbing-upgrades/",
+   "/work/saugus-saddle-valve-leak-under-sink/"
   ],
   "jsonld": [
    "BreadcrumbList",
+   "Plumber",
+   "WebPage"
+  ]
+ },
+ "work/indirect-tank-ruptured-coil-relief-valve/": {
+  "title": "Leaking Boiler Relief Valve, Indirect Tank | S. Meredith",
+  "description": "A boiler's pressure relief valve discharged water because a ruptured coil in the indirect tank let domestic water pressure in. Shane replaced the tank.",
+  "canonical": "https://smeredithplumbing.com/work/indirect-tank-ruptured-coil-relief-valve/",
+  "robots": null,
+  "h1": "Boiler pressure relief valve leaking: a ruptured coil in an indirect tank",
+  "links": [
+   "/",
+   "/about/",
+   "/contact/",
+   "/heating/",
+   "/images/jobs/indirect-tank-replacement-80-gallon/shot-1-900.webp",
+   "/images/jobs/indirect-tank-replacement-80-gallon/shot-2-900.webp",
+   "/privacy/",
+   "/service-area/",
+   "/services/",
+   "/services/indirect-water-heaters/",
+   "/work/",
+   "/work/lynn-new-home-plumbing-upgrades/",
+   "/work/saugus-saddle-valve-leak-under-sink/"
+  ],
+  "jsonld": [
+   "BreadcrumbList",
+   "FAQPage",
+   "Plumber",
+   "WebPage"
+  ]
+ },
+ "work/lynn-new-home-plumbing-upgrades/": {
+  "title": "New House Plumbing Upgrades in Lynn, MA | S. Meredith",
+  "description": "A customer who just bought a house in Lynn had a shut-off with drain added at the water meter and corroding SharkBite fittings repiped.",
+  "canonical": "https://smeredithplumbing.com/work/lynn-new-home-plumbing-upgrades/",
+  "robots": null,
+  "h1": "New house plumbing upgrades in Lynn, MA: a water main shut-off with drain",
+  "links": [
+   "/",
+   "/about/",
+   "/areas/lynn/",
+   "/contact/",
+   "/heating/",
+   "/images/jobs/lynn-new-house-maintenance/shot-1-900.webp",
+   "/images/jobs/lynn-new-house-maintenance/shot-2-900.webp",
+   "/images/jobs/lynn-new-house-maintenance/shot-3-900.webp",
+   "/images/jobs/lynn-new-house-maintenance/shot-4-900.webp",
+   "/privacy/",
+   "/service-area/",
+   "/services/",
+   "/services/general-plumbing/",
+   "/work/",
+   "/work/indirect-tank-ruptured-coil-relief-valve/",
+   "/work/saugus-saddle-valve-leak-under-sink/"
+  ],
+  "jsonld": [
+   "BreadcrumbList",
+   "FAQPage",
+   "Plumber",
+   "WebPage"
+  ]
+ },
+ "work/saugus-saddle-valve-leak-under-sink/": {
+  "title": "Leak Under the Sink in Saugus, MA | S. Meredith",
+  "description": "An unused saddle valve leaked in a Saugus home with no shut-off valves under the sink. The water to the whole house had to be shut off.",
+  "canonical": "https://smeredithplumbing.com/work/saugus-saddle-valve-leak-under-sink/",
+  "robots": null,
+  "h1": "Leak under the sink with no shut-off valve in Saugus, MA: an old saddle valve",
+  "links": [
+   "/",
+   "/about/",
+   "/areas/saugus/",
+   "/contact/",
+   "/heating/",
+   "/images/jobs/saugus-saddle-valve-leak/shot-1-900.webp",
+   "/images/jobs/saugus-saddle-valve-leak/shot-2-900.webp",
+   "/privacy/",
+   "/service-area/",
+   "/services/",
+   "/services/leak-and-pipe-repair/",
+   "/work/",
+   "/work/indirect-tank-ruptured-coil-relief-valve/",
+   "/work/lynn-new-home-plumbing-upgrades/"
+  ],
+  "jsonld": [
+   "BreadcrumbList",
+   "FAQPage",
    "Plumber",
    "WebPage"
   ]

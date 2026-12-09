@@ -13,7 +13,7 @@
     "https://smeredithplumbing.com/services/": {
       "firstAnnounced": "2026-12-09",
       "lastAnnounced": "2026-12-09",
-      "indexnow": 202
+      "indexnow": 200
     },
     "https://smeredithplumbing.com/services/emergency-plumbing/": {
       "firstAnnounced": "2026-12-09",
@@ -173,7 +173,7 @@
     "https://smeredithplumbing.com/work/": {
       "firstAnnounced": "2026-12-09",
       "lastAnnounced": "2026-12-09",
-      "indexnow": 202
+      "indexnow": 200
     },
     "https://smeredithplumbing.com/about/": {
       "firstAnnounced": "2026-12-09",
@@ -189,6 +189,21 @@
       "firstAnnounced": "2026-12-09",
       "lastAnnounced": "2026-12-09",
       "indexnow": 202
+    },
+    "https://smeredithplumbing.com/work/indirect-tank-ruptured-coil-relief-valve/": {
+      "firstAnnounced": "2026-12-09",
+      "lastAnnounced": "2026-12-09",
+      "indexnow": 200
+    },
+    "https://smeredithplumbing.com/work/lynn-new-home-plumbing-upgrades/": {
+      "firstAnnounced": "2026-12-09",
+      "lastAnnounced": "2026-12-09",
+      "indexnow": 200
+    },
+    "https://smeredithplumbing.com/work/saugus-saddle-valve-leak-under-sink/": {
+      "firstAnnounced": "2026-12-09",
+      "lastAnnounced": "2026-12-09",
+      "indexnow": 200
     }
   }
 }
