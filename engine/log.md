@@ -34,3 +34,11 @@ One block per run, newest last.
 - New gate: page text may not mention "caption", "the post has" or "this page does not".
 - Preview: https://story-drafts-2026-12-09.smeredithplumbing.pages.dev/work/ (noindex; drafts 404 on the live site).
 - Lesson: writers invent less when the brief says "no added steps, timings, people"; reviewer fixes can create repeats, so re-gate after every fix pass.
+
+## 2026-12-09 (evening): first 3 stories shipped (attended, Irving approved all 3)
+- Live: /work/indirect-tank-ruptured-coil-relief-valve/, /work/saugus-saddle-valve-leak-under-sink/, /work/lynn-new-home-plumbing-upgrades/. Production deployment 677acdd5 (main 8065984). Tests 173 + 115 + 28 pass, 0 fail.
+- Checked live: titles, canonicals, no robots noindex; /work/ links all 3; Saugus and Lynn town pages link their story; sitemap has all 3. Baseline saved (42 pages).
+- Announce: the first try right after deploy saw 404s (Cloudflare had not spread the deploy yet); a rerun 1 minute later: IndexNow 200 for 5 URLs. ship.mjs now retries announce 4 times, 30 s apart.
+- Search Console: "URL is not on Google" for all 3; Request indexing accepted for all 3 (priority crawl queue). Note: the deep links index-status.mjs prints 404 for this account; use the "Inspect any URL" box instead.
+- Cadence raised to 3 stories a week (engine/pick.mjs). Google post drafts for the 3: vault google-posts/2026-12-09/posts-3-stories.md.
+- Next: Lynn Navien and Revere re-score; Shane's answers unlock the rest (runway 0 weeks without them).
