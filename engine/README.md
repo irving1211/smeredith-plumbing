@@ -1,6 +1,6 @@
 # Weekly SEO engine (smeredithplumbing.com)
 
-A once-a-week, approval-gated loop that grows Shane's search clicks and calls with pages only Shane could publish: real job stories written from his own posts about each job, plus small refreshes of town and service pages that already get impressions. It is the trade-site port of the `local-seo-growth-loop` skill (reference implementation: Mía's engine in `D:/AgenticHub/projects/mia-live-refresh/engine/`).
+A weekly, approval-gated loop that ships up to 3 pages a week (raised from 1 on 2026-12-09). It grows Shane's search clicks and calls with pages only Shane could publish: real job stories written from his own posts about each job, plus small refreshes of town and service pages that already get impressions. It is the trade-site port of the `local-seo-growth-loop` skill (reference implementation: Mía's engine in `D:/AgenticHub/projects/mia-live-refresh/engine/`).
 
 Research behind it: vault `50-projects-client/S-Meredith-Plumbing-Shane-Trade/seo/2026-12-ranking-research.md` and `seo/2026-12-long-question-check.md`. Short version: the site is indexed (34 pages) but ranks around position 21-29. More pages alone will not fix that. What moves a one-truck plumber is reviews every week, the Google profile, local links, and pages with first-hand proof. Job stories are the first-hand proof. Town pages cloned per town are doorway pages: never.
 
@@ -40,16 +40,27 @@ Gates 1, 4, 6-13 are scripted in `check-story.mjs`; 2 and 3 are scripts; 14 and 
 
 1. Measure: `node ~/.agents/skills/local-seo-growth-loop/scripts/index-status.mjs engine/config.json` (is each announced page on Google yet; flags pages 14+ days old and not indexed), Search Console 28 days (clicks, impressions, average position; town and service pages at positions 8-20; Page indexing counts), `node engine/measure-cloudflare.mjs 7`, GA4 contact events if reachable. Write the numbers into `log.md`.
 2. Pause rule: if "Crawled - currently not indexed" grew since the last log, build no new story this week; do a refresh instead.
-3. Pick ONE item: the top `ready` story in `topics.json`; else a refresh with evidence; else the Google profile item (step 6) alone.
-4. Write the story as `status: draft`, from the job's post only. Gate, build with drafts on, review (gate 14). Below 90: apply the fixes that need no new fact and re-score once; if a missing fact is the gap, set the item to `waiting-on-shane` with the question.
-5. Commit on branch `story-<slug>`, preview deploy (config `previewDeploy`), check it at phone width.
-6. Draft the week's Google post from the same job (text + which photo) in vault `.../google-posts/<date>/`, and the week's review ask for Shane (one line he can text to this week's customers, with his review link).
-7. One Todoist task for Irving: "Shane SEO: <story> – review preview" with the preview URL, the review score, the Google post draft, the review-ask line, and any question for Shane. Due today.
-8. Append the run to `log.md`; commit.
+3. Answers first: if `engine/inbox/` holds a new file from Irving (Shane's reply, pasted or a transcript), match each answer to its `waiting-on-shane` item, copy it into the item's `answer` field with the date, set the item to `answered`, and move the file to `engine/inbox/done/`.
+4. Pick: `node engine/pick.mjs` fills up to `cadence.storiesPerRun` (3) slots: `answered` (rewrite with the answer) > `draft` (re-score) > `ready` (write). Short of slots: a ready refresh with evidence; else fewer stories. Never lower a gate to fill a slot.
+5. For each slot: write or rewrite the story as `status: draft`, from the job's post and Shane's answer only. Gate, build with drafts on, review (gate 14). At 90+ total and truth: set `passed`. Below 90: apply the fixes that need no new fact and re-score once; if a missing fact is the gap, set the item to `waiting-on-shane` with the question.
+6. Commit all of the run's stories on one branch `stories-<date>`, preview deploy (config `previewDeployBatch`), check each at phone width.
+7. Questions for Shane: `node engine/pick.mjs --mark-asked` writes up to 6 questions as one text; save it to vault `.../google-posts/<date>/shane-questions.md`. Irving sends it (scripts never message Shane). Items asked in the last 14 days are skipped.
+8. Draft the week's Google posts (one per passed story: text + which photo) in vault `.../google-posts/<date>/`, and the week's review ask for Shane (one line he can text to this week's customers, with his review link).
+9. One Todoist task for Irving: "Shane SEO: <n> stories – review preview" with every preview URL, review scores, the Google post drafts, the review-ask line, the questions text for Shane, and the runway line from pick.mjs. Due today.
+10. Append the run to `log.md`; commit.
+
+## Answers from Shane (the volume limit)
+
+Writing is not the limit; Shane's facts are. A story without his detail fails the usefulness score (2026-12-09: 11 of 15 drafts stalled on one missing fact each, and 17 jobs have photos but no caption). So every run drafts one text of questions, and Irving sends it on WhatsApp or text.
+- Irving pastes Shane's reply (or a voice-note transcript) into `engine/inbox/<date>.md`, in any format. The next run matches it to the items.
+- `pick.mjs` prints the runway: weeks of workable stories at 3 a week. Under 2 weeks it warns.
+- New jobs: Shane sends 2 or 3 photos plus town, problem and fix. They go into `src/jobs.json` (with `npm run optimize:images`) and the queue as `ready`.
 
 ## Ship (after Irving's yes, in an attended session)
 
-1. Set `status: live`; merge the branch into `main`; push (standing OK for this repo).
+"Ship the Shane stories" ships every story Irving approved from the latest `stories-<date>` preview in one deploy (at most 3 a week, `cadence.maxStoriesPerWeek`). Set each one `live`, give `ship.mjs` every new `work/<slug>/` path, and do steps 3 to 5 for each URL.
+
+1. Set `status: live` (in the story file and `topics.json`); merge the branch into `main`; push (standing OK for this repo).
 2. `node engine/ship.mjs` (tests, production deploy, then announce: IndexNow for Bing and the AI tools that read it, plus proof the new URL is in the live sitemap Google reads). Add paths of other pages that changed, e.g. `node engine/ship.mjs work/ areas/lynn/`. Never deploy production any other way. Note the deployment id.
 3. Open the live page; check title, canonical, the links from `/work/`, the town page and the service page.
 4. `node engine/baseline.mjs save` on the new build; commit `engine/baseline/pages.json`.

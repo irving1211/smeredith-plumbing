@@ -23,6 +23,13 @@
   },
   "todoistProject": "Inbox",
   "runDay": "Tuesday 07:00",
+  "cadence": {
+    "storiesPerRun": 3,
+    "maxStoriesPerWeek": 3,
+    "questionsPerRun": 6,
+    "reaskDays": 14,
+    "_note": "Raised from 1 to 3 stories a week on 2026-12-09 (Irving: more volume, more chances to rank). Every story still passes all gates; the limit is Shane's facts, so each run drafts a text of questions for Irving to send. engine/pick.mjs reads these values."
+  },
   "indexing": {
     "host": "smeredithplumbing.com",
     "key": "e63f74d86ce1411427cb55b04d962b36",
@@ -32,5 +39,6 @@
     "gscBrowser": "Claude in Chrome, Irving browser d6e67d17 (account irvingcarrion.17; magics.1211 has no access)",
     "_note": "announce.mjs runs inside ship.mjs after every production deploy; index-status.mjs runs in the weekly job. Scripts: ~/.agents/skills/local-seo-growth-loop/scripts/.",
     "gscAuthUser": "irvingcarrion.17@gmail.com"
-  }
+  },
+  "previewDeployBatch": "PUBLIC_STORY_DRAFTS=1 npx astro build && npx wrangler pages deploy dist --project-name smeredithplumbing --branch stories-<YYYY-MM-DD>"
 }

@@ -1,5 +1,5 @@
 {
-  "_note": "The weekly run's queue. kind: story (a job story at /work/<slug>/ from a job in src/jobs.json), refresh (copy added to an existing page, listed in engine/baseline/allowed-changes.json), new-job (photos + facts from a new Shane post, added to jobs.json first). status: ready | waiting-on-shane | live | parked. Order = priority: heating first in Nov-Mar, towns with the most Search Console impressions first. A story is ready only when the job's own post states the problem, what Shane found or did, and the town (or the story names no town).",
+  "_note": "The run queue. kind: story (a job story at /work/<slug>/ from a job in src/jobs.json), refresh (copy added to an existing page, listed in engine/baseline/allowed-changes.json), new-job (photos + facts from a new Shane post, added to jobs.json first). status: ready (facts complete, not written) | answered (Shane answered the ask; rewrite with the answer) | draft (written, needs a re-score) | passed (passed review, waits for Irving to ship) | waiting-on-shane (needs the ask answered; askedAt = date Irving sent it) | live | parked | waiting-on-data. Order = priority: heating first in Nov-Mar, towns with the most Search Console impressions first. engine/pick.mjs chooses each run's items and the questions for Shane.",
   "updated": "2026-12-09",
   "items": [
     {
@@ -27,7 +27,7 @@
     {
       "kind": "story",
       "job": "boiler-circulator-and-indirect-zone",
-      "status": "draft",
+      "status": "waiting-on-shane",
       "query": "indirect water heater not hot enough circulator pump",
       "why": "heating season; caption gives cause (purge draw-off drip) and effect (circulator burned out, no hot water). No town in the post: the story names none.",
       "post": "https://www.instagram.com/p/DNRaP0uxpC1/",
@@ -38,7 +38,7 @@
     {
       "kind": "story",
       "job": "indirect-tank-replacement-80-gallon",
-      "status": "draft",
+      "status": "passed",
       "query": "boiler pressure relief valve leaking indirect tank coil",
       "why": "caption explains a ruptured coil pushing house water pressure into the boiler. Hashtag says North Reading (outside the 14 towns): name no town.",
       "post": "https://www.instagram.com/p/DZYxgTVkVwx/",
@@ -48,7 +48,7 @@
     {
       "kind": "story",
       "job": "saturday-emergency-boiler-replacement",
-      "status": "draft",
+      "status": "waiting-on-shane",
       "query": "emergency boiler replacement weekend",
       "why": "no-heat season. Caption: piped and wired in one shot, heat by end of day. Do not copy 'guaranteed'. No town.",
       "post": "see posts.json: 'Emergency Saturday boiler replacement'",
@@ -59,7 +59,7 @@
     {
       "kind": "story",
       "job": "stoneham-second-floor-remodel",
-      "status": "draft",
+      "status": "waiting-on-shane",
       "query": "second floor bathroom addition plumbing stoneham ma",
       "why": "rich caption (new stack from basement, laundry stack, kitchen repipe); Stoneham town page has impressions.",
       "post": "https://www.instagram.com/p/DLQUuBYvdAw/",
@@ -70,7 +70,7 @@
     {
       "kind": "story",
       "job": "saugus-saddle-valve-leak",
-      "status": "draft",
+      "status": "passed",
       "query": "leak under kitchen sink no shut off valve saugus",
       "why": "home base town; clear problem and fix (saddle valve leak, no shut-offs, new shut-offs + faucet).",
       "post": "https://www.instagram.com/p/DMZGmV7R0zs/",
@@ -80,7 +80,7 @@
     {
       "kind": "story",
       "job": "ejector-pump-swap",
-      "status": "draft",
+      "status": "waiting-on-shane",
       "query": "bathroom ejector pump replacement sewage backup",
       "why": "caption: seized motor + leak where the drain met the basin, backed up sewer. No town.",
       "post": "see posts.json: 'Swapped out this old bathroom ejector pump'",
@@ -91,7 +91,7 @@
     {
       "kind": "story",
       "job": "lynn-new-house-maintenance",
-      "status": "draft",
+      "status": "passed",
       "query": "new home plumbing inspection lynn ma",
       "why": "Lynn; preventive work for a new homeowner (shut-off with drain on house side, etc.).",
       "post": "see posts.json: 'Preventive maintenance for a customer who just bought a new house in Lynn'",
@@ -101,7 +101,7 @@
     {
       "kind": "story",
       "job": "heat-pump-and-50-gallon-water-heaters",
-      "status": "draft",
+      "status": "waiting-on-shane",
       "query": "gas water heater to heat pump water heater conversion",
       "why": "caption: natural gas heater converted to a hybrid heat pump water heater. Check Mass Save facts before any rebate line; cite or drop.",
       "post": "see posts.json: 'A few jobs from a busy week'",
@@ -112,7 +112,7 @@
     {
       "kind": "story",
       "job": "lexington-therapy-office-half-bath",
-      "status": "draft",
+      "status": "waiting-on-shane",
       "query": "half bathroom remodel lexington ma",
       "why": "Lexington town page sits at position 34; small commercial half bath + coffee wash-down area.",
       "post": "see posts.json: 'A little therapy office remodel in Lexington'",
@@ -123,7 +123,7 @@
     {
       "kind": "story",
       "job": "ejector-pump-basement-laundry",
-      "status": "draft",
+      "status": "waiting-on-shane",
       "query": "basement laundry ejector pump liberty 404",
       "why": "caption explains why: laundry in the basement below the main drain.",
       "post": "see posts.json: 'Sick of walking up 2 flights of stairs'",
@@ -135,7 +135,7 @@
       "kind": "story",
       "job": "saugus-half-bath-and-water-main",
       "slug": "saugus-half-bath-water-main-upgrade",
-      "status": "draft",
+      "status": "waiting-on-shane",
       "query": "add half bathroom first floor saugus ma",
       "why": "added 2026-12-09: detailed post (half bath, illegally vented laundry/kitchen fixed, meter raised, main upsized to 3/4in, manifold).",
       "post": "https://www.instagram.com/p/DNBfhIpvqzO/",
@@ -146,7 +146,7 @@
       "kind": "story",
       "job": "saugus-kitchen-sink-and-laundry-valves",
       "slug": "saugus-kitchen-sink-disposal-repair",
-      "status": "draft",
+      "status": "waiting-on-shane",
       "query": "kitchen sink strainer and garbage disposal repair saugus ma",
       "why": "added 2026-12-09: detailed repeat-customer service post.",
       "post": "https://www.instagram.com/p/DNJp2C-Pemy/",
@@ -181,6 +181,125 @@
       "kind": "new-job",
       "status": "ready",
       "why": "Each month: pull Shane's new Instagram posts (Irving runs the harvest, or Shane texts photos + the intake checklist in _context/job-story-system.md). New jobs go into src/jobs.json with photos, then into this queue."
+    },
+    {
+      "kind": "story",
+      "job": "kitchen-bath-remodel",
+      "status": "waiting-on-shane",
+      "why": "Photos in jobs.json, no caption: no facts yet.",
+      "ask": "Shane: for the job in these photos, what was the problem, what did you do, and which town?"
+    },
+    {
+      "kind": "story",
+      "job": "compact-water-heater-cabinet",
+      "status": "waiting-on-shane",
+      "why": "Photos in jobs.json, no caption: no facts yet.",
+      "ask": "Shane: for the job in these photos, what was the problem, what did you do, and which town?"
+    },
+    {
+      "kind": "story",
+      "job": "boiler-manifold-room",
+      "status": "waiting-on-shane",
+      "why": "Photos in jobs.json, no caption: no facts yet.",
+      "ask": "Shane: for the job in these photos, what was the problem, what did you do, and which town?"
+    },
+    {
+      "kind": "story",
+      "job": "boiler-room-upgrades",
+      "status": "waiting-on-shane",
+      "why": "Photos in jobs.json, no caption: no facts yet.",
+      "ask": "Shane: for the job in these photos, what was the problem, what did you do, and which town?"
+    },
+    {
+      "kind": "story",
+      "job": "single-water-heater-open-basement",
+      "status": "waiting-on-shane",
+      "why": "Photos in jobs.json, no caption: no facts yet.",
+      "ask": "Shane: for the job in these photos, what was the problem, what did you do, and which town?"
+    },
+    {
+      "kind": "story",
+      "job": "twin-water-heaters",
+      "status": "waiting-on-shane",
+      "why": "Photos in jobs.json, no caption: no facts yet.",
+      "ask": "Shane: for the job in these photos, what was the problem, what did you do, and which town?"
+    },
+    {
+      "kind": "story",
+      "job": "single-water-heater-brick-cellar",
+      "status": "waiting-on-shane",
+      "why": "Photos in jobs.json, no caption: no facts yet.",
+      "ask": "Shane: for the job in these photos, what was the problem, what did you do, and which town?"
+    },
+    {
+      "kind": "story",
+      "job": "pattern-tile-bath",
+      "status": "waiting-on-shane",
+      "why": "Photos in jobs.json, no caption: no facts yet.",
+      "ask": "Shane: for the job in these photos, what was the problem, what did you do, and which town?"
+    },
+    {
+      "kind": "story",
+      "job": "black-tile-bath",
+      "status": "waiting-on-shane",
+      "why": "Photos in jobs.json, no caption: no facts yet.",
+      "ask": "Shane: for the job in these photos, what was the problem, what did you do, and which town?"
+    },
+    {
+      "kind": "story",
+      "job": "dark-tile-bath",
+      "status": "waiting-on-shane",
+      "why": "Photos in jobs.json, no caption: no facts yet.",
+      "ask": "Shane: for the job in these photos, what was the problem, what did you do, and which town?"
+    },
+    {
+      "kind": "story",
+      "job": "somerville-remodel-turned-over",
+      "status": "waiting-on-shane",
+      "why": "Photos in jobs.json, no caption: no facts yet.",
+      "ask": "Shane: for the job in these photos, what was the problem, what did you do, and which town?"
+    },
+    {
+      "kind": "story",
+      "job": "saugus-bathroom-service-visit",
+      "status": "waiting-on-shane",
+      "why": "Photos in jobs.json, no caption: no facts yet.",
+      "ask": "Shane: for the job in these photos, what was the problem, what did you do, and which town?"
+    },
+    {
+      "kind": "story",
+      "job": "power-vent-water-heater-50-gallon",
+      "status": "waiting-on-shane",
+      "why": "Photos in jobs.json, no caption: no facts yet.",
+      "ask": "Shane: for the job in these photos, what was the problem, what did you do, and which town?"
+    },
+    {
+      "kind": "story",
+      "job": "atmospheric-water-heater-40-gallon",
+      "status": "waiting-on-shane",
+      "why": "Photos in jobs.json, no caption: no facts yet.",
+      "ask": "Shane: for the job in these photos, what was the problem, what did you do, and which town?"
+    },
+    {
+      "kind": "story",
+      "job": "emergency-water-heater-beside-boiler",
+      "status": "waiting-on-shane",
+      "why": "Photos in jobs.json, no caption: no facts yet.",
+      "ask": "Shane: for the job in these photos, what was the problem, what did you do, and which town?"
+    },
+    {
+      "kind": "story",
+      "job": "jacuzzi-tub-to-walk-in-shower",
+      "status": "waiting-on-shane",
+      "why": "Photos in jobs.json, no caption: no facts yet.",
+      "ask": "Shane: for the job in these photos, what was the problem, what did you do, and which town?"
+    },
+    {
+      "kind": "story",
+      "job": "whole-house-water-filter",
+      "status": "waiting-on-shane",
+      "why": "Photos in jobs.json, no caption: no facts yet.",
+      "ask": "Shane: for the job in these photos, what was the problem, what did you do, and which town?"
     }
   ]
 }
