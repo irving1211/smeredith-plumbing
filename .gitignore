@@ -48,3 +48,4 @@ case-study-assets/
 
 # Build with the review-only hero pages (npm run build:review)
 dist-review/
+dist-stories/
