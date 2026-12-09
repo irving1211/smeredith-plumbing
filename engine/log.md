@@ -22,3 +22,7 @@ One block per run, newest last.
 **Lesson for the skill**: the first draft must be built from the caption sentence by sentence; every added explanation becomes a truth deduction. Reviewers drift between rounds: give a re-score the prior round's scores and ask only whether the listed fixes landed.
 
 **Decision needed (Irving)**: read the Lynn and Revere previews; ship them or not.
+
+**Shipped (setup only)**: main fast-forwarded to 060c238 and pushed; production deployment `7ab3c353` (no visible change: 0 live stories, sitemap still 38 URLs, baseline unchanged). Rollback = promote `c49ddd01`. Tests 173 unit + 115 browser + 28 review pass.
+**Preview (drafts on)**: https://story-drafts-2026-12-09.smeredithplumbing.pages.dev/work/lynn-navien-combi-boiler-repair/ (also `/work/revere-emergency-water-heater-replacement/`, `/work/somerville-two-family-remodel-plumbing/`). Checked at 375 px: one h1, noindex, no sideways scroll.
+**Scheduled**: task `smeredith-seo-weekly`, Tuesdays 07:00, first run 2026-12-15.
