@@ -30,6 +30,6 @@ export const BUSINESS = {
 // Content dates. These are EDITORIAL dates, not the build date (a rebuild is not a content change, the same reason
 // sitemap.xml carries no <lastmod>). Bump UPDATED only when the words or facts on the site change.
 export const PUBLISHED = '2026-10-11'; // production go-live of the redesigned site
-export const UPDATED = '2026-11-17';
+export const UPDATED = '2026-12-09';
 
 export const formatDate = (iso) => new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });

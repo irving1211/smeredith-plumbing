@@ -24,6 +24,9 @@ const townJobs = jobsRaw
   .filter((j) => (j as { town?: string }).town === area.slug)
   .map((j) => ({ ...j, photos: j.photos.map((p) => ({ ...p, src: `${base}${p.src.replace(/^\//, '')}` })) }));
 const recent = (area as { recent?: Array<{ when: string; text: string }> }).recent || [];
+// Answer-first blocks for the jobs people search with this town name (added 2026-12-09 from Search Console: service +
+// town searches landed here at position ~27). Each answers in its first sentence and links to the service page.
+const jobAnswers = (area as { job_answers?: Array<{ h: string; b: string; href: string; link: string }> }).job_answers || [];
 // Pages without photos from this town can show Shane's related work from other towns, always labelled with the real
 // town (or none when the post did not name one), never presented as work in this town.
 const townName = (slug?: string) => areas.find((a) => a.slug === slug)?.town;
@@ -72,6 +75,19 @@ const breadcrumb = {
   <section class="page-body">
     <div class="container">
       <p class="intro">{area.intro}</p>
+
+      {jobAnswers.length > 0 && (
+        <section class="job-answers" id="town-job-answers" aria-labelledby="town-job-answers-h">
+          <h2 id="town-job-answers-h">Water heater, boiler or emergency in {area.town}</h2>
+          {jobAnswers.map((j) => (
+            <div class="job-answer">
+              <h3>{j.h}</h3>
+              <p>{j.b}</p>
+              <a href={`${base}${j.href}`}>{j.link} →</a>
+            </div>
+          ))}
+        </section>
+      )}
 
       <h2>What we see in {area.town}</h2>
       <div class="scenario-list">
@@ -197,6 +213,13 @@ const breadcrumb = {
     .scenario:hover { border-color: var(--line-2); }
     .scenario h3 { font-size: 1.1rem; margin-bottom: .55rem; letter-spacing: -0.015em; }
     .scenario p { color: var(--ink-soft); margin: 0; line-height: 1.6; }
+
+    .job-answers { margin: 0 0 3rem; display: grid; gap: 1.1rem; }
+    .job-answers h2 { margin-bottom: .4rem; }
+    .job-answer { border-left: 3px solid var(--color-action); padding: .2rem 0 .2rem 1.2rem; }
+    .job-answer h3 { font-size: 1.1rem; margin-bottom: .4rem; letter-spacing: -0.015em; }
+    .job-answer p { color: var(--ink-soft); margin: 0 0 .3rem; line-height: 1.6; }
+    .job-answer a { display: inline-flex; align-items: center; min-height: 44px; color: var(--black); font-weight: 700; text-decoration: underline; text-underline-offset: .18em; }
 
     .common-calls { list-style: none; padding: 0; margin: 0 0 3rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: .65rem; }
     .common-calls li { background: var(--paper-2); border: 1px solid var(--line); border-radius: 8px; padding: .85rem 1.1rem; color: var(--ink); font-weight: 500; font-size: .95rem; }

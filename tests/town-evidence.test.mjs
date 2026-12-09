@@ -118,3 +118,25 @@ test('new service pages stay inside the owner-approved service list and link to 
   }
   assert.match(services.find((s) => s.slug === 'water-heater-replacement').seo_title, /Repair & Replacement/);
 });
+
+test('job answer blocks answer first, link to a real service page and stay town-specific', () => {
+  // Added 2026-12-09: service + town searches (e.g. "water heater installation peabody ma") landed on town pages at
+  // position ~27 with 0 clicks. Each block names the town, answers in its first sentence and links to its service page.
+  const slugs = new Set(services.map((s) => s.slug));
+  const withAnswers = areas.filter((a) => a.job_answers);
+  assert.deepEqual(withAnswers.map((a) => a.slug).sort(), ['haverhill', 'malden', 'peabody', 'somerville']);
+  const bodies = new Set();
+  for (const a of withAnswers) {
+    assert.equal(a.job_answers.length, 3, `${a.slug} has 3 job answers`);
+    const html = page(`/areas/${a.slug}`);
+    assert.match(html, new RegExp(`Water heater, boiler or emergency in ${a.town}`));
+    for (const j of a.job_answers) {
+      assert.ok(j.h.includes(a.town), `${a.slug}: heading "${j.h}" names the town`);
+      const svc = j.href.match(/^services\/([a-z0-9-]+)\/$/);
+      assert.ok(svc && slugs.has(svc[1]), `${a.slug}: ${j.href} is a real service page`);
+      assert.ok(html.includes(`/${j.href}`), `${a.slug} links to ${j.href}`);
+      assert.ok(!bodies.has(j.b), `${a.slug}: answer text is reused from another town`);
+      bodies.add(j.b);
+    }
+  }
+});

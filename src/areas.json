@@ -111,7 +111,27 @@
       "emergency-water-heater-beside-boiler",
       "somerville-remodel-turned-over"
     ],
-    "related_jobs_title": "Related work by Shane"
+    "related_jobs_title": "Related work by Shane",
+    "job_answers": [
+      {
+        "h": "Water heater repair or replacement in Malden",
+        "b": "Shane repairs or replaces gas, electric, power-vent and tankless water heaters in Malden. A tankless unit may need different venting than the old tank, so he checks the gas line and the venting before he quotes one.",
+        "href": "services/water-heater-replacement/",
+        "link": "Water heater repair & replacement"
+      },
+      {
+        "h": "Boiler repair in Malden",
+        "b": "Shane repairs and replaces boilers in Malden, steam systems included. About half of Malden homes (49%) were built before 1940, when steam heat was standard.",
+        "href": "services/boiler-service/",
+        "link": "Boiler repair & service"
+      },
+      {
+        "h": "Emergency plumber in Malden",
+        "b": "No heat, no hot water or water coming through a ceiling in Malden: shut the main water valve if water is running, then call 781-820-4592, 24/7. Shane, the owner, answers.",
+        "href": "services/emergency-plumbing/",
+        "link": "Emergency plumbing & heating"
+      }
+    ]
   },
   {
     "slug": "melrose",
@@ -211,6 +231,26 @@
       "Water heater replacement",
       "Boiler repair",
       "Bathroom fixtures"
+    ],
+    "job_answers": [
+      {
+        "h": "Water heater repair, replacement or installation in Peabody",
+        "b": "Shane repairs, replaces and installs gas, electric, power-vent and tankless water heaters in Peabody. He diagnoses first: a bad thermocouple, control or element gets repaired, and a tank that is rusted through gets replaced.",
+        "href": "services/water-heater-replacement/",
+        "link": "Water heater repair & replacement"
+      },
+      {
+        "h": "Boiler repair in Peabody",
+        "b": "Shane repairs and replaces boilers in Peabody, from no-heat calls and fault codes to circulators and zone valves. About 25% of Peabody homes still heat with oil, so a worn-out oil boiler is also the moment to look at an oil to gas conversion, which he does too.",
+        "href": "services/boiler-service/",
+        "link": "Boiler repair & service"
+      },
+      {
+        "h": "Emergency plumber in Peabody",
+        "b": "Burst pipe, no heat or no hot water in Peabody: call 781-820-4592, 24/7. Shane, the owner, answers the phone himself.",
+        "href": "services/emergency-plumbing/",
+        "link": "Emergency plumbing & heating"
+      }
     ]
   },
   {
@@ -315,6 +355,26 @@
       "Water heater for a separate unit",
       "Water main upsizing",
       "Kitchen and laundry venting"
+    ],
+    "job_answers": [
+      {
+        "h": "Water heater replacement in Somerville",
+        "b": "Shane repairs or replaces gas, electric, power-vent and tankless water heaters in Somerville. In a two- or three-family house each unit may need its own heater: on the remodel on this page he added a new one for the first floor.",
+        "href": "services/water-heater-replacement/",
+        "link": "Water heater repair & replacement"
+      },
+      {
+        "h": "Boiler and steam heat repair in Somerville",
+        "b": "60% of Somerville homes were built before 1940, when steam heat was standard. Shane repairs and replaces steam and hot-water boilers. If your radiators bang or stay cold, start with the steam heat page.",
+        "href": "services/steam-boiler-heating/",
+        "link": "Steam boiler & steam heat repair"
+      },
+      {
+        "h": "Emergency plumber in Somerville",
+        "b": "In a multi-family house a burst pipe or a dead boiler hits every unit at once. Call 781-820-4592, 24/7; Shane answers his own phone.",
+        "href": "services/emergency-plumbing/",
+        "link": "Emergency plumbing & heating"
+      }
     ]
   },
   {
@@ -450,6 +510,26 @@
       "High-efficiency boiler installation",
       "Multi-zone heating",
       "Indirect hot water tank"
+    ],
+    "job_answers": [
+      {
+        "h": "Heating system repair in Haverhill",
+        "b": "Shane repairs boilers, radiators, baseboard heat and heating zones in Haverhill. He installed the five-zone boiler on this page, so zone valves, circulators and indirect tanks are his everyday work.",
+        "href": "services/boiler-service/",
+        "link": "Boiler repair & service"
+      },
+      {
+        "h": "Water heater repair or replacement in Haverhill",
+        "b": "Shane repairs or replaces gas, electric, power-vent and tankless water heaters in Haverhill. If your boiler makes the hot water through an indirect tank, as on the job above, he services that tank too.",
+        "href": "services/water-heater-replacement/",
+        "link": "Water heater repair & replacement"
+      },
+      {
+        "h": "Emergency heating repair in Haverhill",
+        "b": "No heat in Haverhill? Call 781-820-4592, 24/7, and Shane answers. The no-heat page lists the safe checks to try first and how to keep pipes from freezing while you wait.",
+        "href": "services/no-heat-emergency/",
+        "link": "No heat emergency repair"
+      }
     ]
   }
 ]
