@@ -8,7 +8,7 @@
   "pagesProject": "smeredithplumbing",
   "wrangler": "plain `npx wrangler` = Shane's Cloudflare login on this PC (account 99a17587155637505150874f8668d6d9). Never the ICBS profile.",
   "previewDeploy": "PUBLIC_STORY_DRAFTS=1 npx astro build && npx wrangler pages deploy dist --project-name smeredithplumbing --branch story-<slug>",
-  "prodDeploy": "npm run test:all && npx wrangler pages deploy dist --project-name smeredithplumbing --branch main",
+  "prodDeploy": "node engine/ship.mjs [changed paths]",
   "autoPublish": false,
   "_autoPublishNote": "false = the weekly run stops at a preview and a Todoist task; Irving says 'ship it' and an attended session deploys. Irving has a standing OK to deploy this site, but unattended runs never deploy (permission prompts freeze them and nobody checks the result).",
   "gscProperty": "https://smeredithplumbing.com/",
@@ -22,5 +22,14 @@
     "intake": "vault .../_context/job-story-system.md (what to ask Shane for a new job)"
   },
   "todoistProject": "Inbox",
-  "runDay": "Tuesday 07:00"
+  "runDay": "Tuesday 07:00",
+  "indexing": {
+    "host": "smeredithplumbing.com",
+    "key": "e63f74d86ce1411427cb55b04d962b36",
+    "sitemapPath": "dist/sitemap.xml",
+    "log": "engine/indexing.json",
+    "gscProperty": "https://smeredithplumbing.com/",
+    "gscBrowser": "Claude in Chrome, Irving browser d6e67d17-2cda-409d-a540-b43587d973e6 (Search Console)",
+    "_note": "announce.mjs runs inside ship.mjs after every production deploy; index-status.mjs runs in the weekly job. Scripts: ~/.agents/skills/local-seo-growth-loop/scripts/."
+  }
 }
