@@ -27,8 +27,7 @@
     {
       "h": "What Shane did",
       "list": [
-        "Diagnosed the failed three-way diverter valve.",
-        "Found the internal circulator pump burned out.",
+        "Traced the no-heat problem to a failed three-way diverter valve and a burned-out internal circulator pump.",
         "Replaced the diverter valve and the circulator pump."
       ],
       "p": [
@@ -46,7 +45,7 @@
   "faqs": [
     {
       "q": "Can a stuck diverter valve damage other boiler parts?",
-      "a": "It did on this job. The call for heat kept circulating through the hot water heat exchanger and overworked the internal circulator pump."
+      "a": "Yes. On this job it did: the stuck call for heat overworked the internal circulator pump until it burned out."
     },
     {
       "q": "My combi boiler makes hot water but no heat. Is it the diverter valve?",

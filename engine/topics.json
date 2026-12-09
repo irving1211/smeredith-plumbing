@@ -6,15 +6,16 @@
       "kind": "story",
       "job": "lynn-navien-combi-repair",
       "slug": "lynn-navien-combi-boiler-repair",
-      "status": "draft",
-      "review": "2026-12-09 re-score: 88.8, truth 95. Ask Shane: how the diverter failure showed up for the family."
+      "status": "passed",
+      "review": "2026-12-09 evening re-score: PASS 91, truth 96; no-new-fact fixes applied (warranty line left out: VOICE.md bans it)"
     },
     {
       "kind": "story",
       "job": "revere-emergency-water-heater",
       "slug": "revere-emergency-water-heater-replacement",
-      "status": "draft",
-      "review": "2026-12-09 re-score: 89.1, truth 92; 3 truth nits fixed after."
+      "status": "passed",
+      "review": "2026-12-09 evening re-score: PASS 90, truth 93; reviewer no-new-fact fixes applied (weekend claim removed)",
+      "ask": "Was the heater replaced in the same visit, and about how long from the call to hot water back?"
     },
     {
       "kind": "story",
