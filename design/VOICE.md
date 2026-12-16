@@ -50,6 +50,8 @@ seamless, robust, elevate, leverage, unlock, cutting-edge, game-changer, world-c
 | 24/7 emergency services | Owner-confirmed hours wording (`_context/scope.md`) |
 | Saugus, MA base; service area = the 14-town list in `src/service-area.json` | Owner boundary map approved 2026-05-28 |
 | Services: water heaters, boilers, kitchen and bath remodel plumbing, new construction, general plumbing, gas lines (gas pages keep their wording pending gas-fitter confirmation) | Van lettering; `_context/scope.md` services list |
+| Commercial plumbing: restaurants, laundromats, apartment and multi-family buildings, other businesses; extra hands on big jobs | Irving relaying Shane, 2026-12-15 (no commercial job photos or past-job details yet: do not invent any) |
+| Installs and services electric boilers and electric water heaters | Irving relaying Shane, 2026-12-15 |
 | Customer review excerpts, first name + last initial | Owner's Google review screenshots, verbatim |
 
 **Live claims with no source, not used on the redesigned homepage:** "fully insured" / "licensed & insured" (carrier unverified), "same-day boilers / Saturdays", "free written quotes / estimates", "1-hour callback", "no dispatch fees", "stocked van / parts on the truck", "commercial jobsites", "check, Venmo & cash accepted" (Shane prefers not to publish payment methods), "10+ years" (kept only in the About page text that already exists), "5-star Google reviews" as a rating claim (the page links to the reviews instead). Each is on the owner-input list.

@@ -40,8 +40,13 @@ const extra = service as typeof service & Extra;
 const relatedJobs: Job[] = extra.jobs
   ? extra.jobs.map((slug) => jobs.find((j) => j.slug === slug)).filter((j): j is Job => Boolean(j))
   : jobs.filter((j) => j.service === formId || (j as { tags?: string[] }).tags?.includes(service.slug)).slice(0, 3);
-// Heating pages list the other heating pages first, so the heating cluster links to itself (hub and spokes).
-const inHub = (s: typeof service) => (s as Extra).hub === 'heating';
+// Hub pages (heating, commercial) list the other pages of the same hub first, so each cluster links to itself (hub and spokes).
+const HUBS: Record<string, { label: string; line: string; link: string }> = {
+  heating: { label: 'Heating', line: 'All heating help in one place:', link: 'Heating: oil-to-gas, boilers, no-heat calls →' },
+  commercial: { label: 'Commercial', line: 'Businesses and apartment buildings:', link: 'Commercial plumbing: restaurants, laundromats, apartment buildings →' },
+};
+const hub = extra.hub && HUBS[extra.hub] ? { id: extra.hub, ...HUBS[extra.hub] } : null;
+const inHub = (s: typeof service) => Boolean(hub) && (s as Extra).hub === hub!.id;
 const relatedServices = services.filter((s) => s.slug !== service.slug).sort((a, b) => (extra.hub ? Number(inHub(b)) - Number(inHub(a)) : 0));
 const approvedTowns = TOWNS.map((t) => t.name);
 
@@ -83,13 +88,13 @@ const breadcrumb = {
 };
 ---
 
-<Base title={service.seo_title} description={service.meta_desc} pageType="service" current={extra.hub === 'heating' ? 'heating' : 'services'} pageMeta={{ service_type: service.slug }} faqs={faqs}>
+<Base title={service.seo_title} description={service.meta_desc} pageType="service" current={hub ? hub.id : 'services'} pageMeta={{ service_type: service.slug }} faqs={faqs}>
   <script type="application/ld+json" set:html={jsonLd(serviceJsonLd)} slot="head" />
   <script type="application/ld+json" set:html={jsonLd(breadcrumb)} slot="head" />
 
   <nav class="breadcrumb" aria-label="Breadcrumb">
     <div class="container">
-      <a href={base}>Home</a> <span aria-hidden="true">›</span> {extra.hub === 'heating' ? <a href={`${base}heating/`}>Heating</a> : <a href={`${base}services/`}>Services</a>} <span aria-hidden="true">›</span> <span class="current" aria-current="page">{service.title}</span>
+      <a href={base}>Home</a> <span aria-hidden="true">›</span> {hub ? <a href={`${base}${hub.id}/`}>{hub.label}</a> : <a href={`${base}services/`}>Services</a>} <span aria-hidden="true">›</span> <span class="current" aria-current="page">{service.title}</span>
     </div>
   </nav>
 
@@ -212,7 +217,7 @@ const breadcrumb = {
       </div>
 
       <section class="related-services" id="related-services" aria-labelledby="related-services-h">
-        {extra.hub === 'heating' && <p class="hub-link">All heating help in one place: <a href={`${base}heating/`}>Heating: oil-to-gas, boilers, no-heat calls →</a></p>}
+        {hub && <p class="hub-link">{hub.line} <a href={`${base}${hub.id}/`}>{hub.link}</a></p>}
         <h2 id="related-services-h">Related services</h2>
         <ul class="link-pills">
           {relatedServices.map((s) => <li><a href={`${base}services/${s.slug}/`}>{s.title}</a></li>)}

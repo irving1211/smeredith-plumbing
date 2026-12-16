@@ -1,0 +1,180 @@
+---
+// Commercial hub (Irving relaying Shane, 2026-12-15): restaurants, laundromats, apartment buildings and other
+// businesses; Shane brings in extra hands on big jobs. Every commercial page links back here; this page links to
+// each of them. Same "van list" picker as the heating hub. No job photos yet: add them when Shane sends commercial jobs.
+import { jsonLd } from '../lib/jsonld.js';
+import Base from '../layouts/Base.astro';
+import services from '../services.json';
+import { TOWNS } from '../lib/service-area.js';
+
+const base = import.meta.env.BASE_URL;
+const origin = (Astro.site?.toString() || 'https://smeredithplumbing.com').replace(/\/$/, '');
+const phone = '781-820-4592';
+const phoneTel = '+17818204592';
+const smsHref = `sms:${phoneTel}?body=${encodeURIComponent('Hi Shane — about a job at my business or building: ')}`;
+const contactHref = `${base}contact/?service=commercial-plumbing`;
+const pageUrl = `${origin}${base}commercial/`;
+const svc = (slug: string) => `${base}services/${slug}/`;
+const commercialServices = services.filter((s) => (s as { hub?: string }).hub === 'commercial');
+const has = (slug: string) => services.some((s) => s.slug === slug);
+
+const picker = [
+  { name: 'Restaurant or commercial kitchen', note: 'Grease traps, floor drains, sinks, dishwasher and gas hookups, build-outs', href: svc('restaurant-plumbing-grease-traps'), slug: 'restaurant-plumbing-grease-traps' },
+  { name: 'Laundromat', note: 'Water supply and drains for many machines, hot water, gas to dryers', href: svc('laundromat-plumbing'), slug: 'laundromat-plumbing' },
+  { name: 'Apartment or multi-family building', note: 'For owners, landlords and property managers: water heaters, boilers, repiping', href: svc('apartment-building-plumbing'), slug: 'apartment-building-plumbing' },
+  { name: 'Gas line for equipment', note: 'Ranges, fryers, dryers, water heaters, boilers', href: svc('gas-installation'), slug: 'gas-installation' },
+  { name: 'Building boiler or steam heat', note: 'Replacement, repair and steam systems in older buildings', href: svc('boiler-replacement'), slug: 'boiler-replacement' },
+].filter((r) => has(r.slug));
+
+const breadcrumb = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${origin}${base}` },
+    { '@type': 'ListItem', position: 2, name: 'Commercial', item: pageUrl },
+  ],
+};
+const commercialJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  name: 'Commercial plumbing: restaurants, laundromats, apartment buildings',
+  serviceType: 'Commercial plumbing',
+  url: pageUrl,
+  provider: { '@id': `${origin}/#business` },
+  areaServed: TOWNS.map((t) => ({ '@type': 'City', name: `${t.name}, MA` })),
+  hasOfferCatalog: {
+    '@type': 'OfferCatalog',
+    name: 'Commercial plumbing services',
+    itemListElement: commercialServices.map((s) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: s.title, url: `${origin}${base}services/${s.slug}/` } })),
+  },
+};
+---
+
+<Base
+  title="Commercial Plumber: Restaurants, Laundromats | S. Meredith"
+  description="Commercial plumbing from Saugus to Boston: restaurants and grease traps, laundromats, apartment buildings. Master plumber Shane Meredith. 781-820-4592."
+  pageType="service"
+  current="commercial"
+  pageMeta={{ service_type: 'commercial-plumbing' }}
+>
+  <script type="application/ld+json" set:html={jsonLd(commercialJsonLd)} slot="head" />
+  <script type="application/ld+json" set:html={jsonLd(breadcrumb)} slot="head" />
+
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <div class="container">
+      <a href={base}>Home</a> <span aria-hidden="true">›</span> <span class="current" aria-current="page">Commercial</span>
+    </div>
+  </nav>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <h1>Commercial plumbing: restaurants, laundromats, apartment buildings</h1>
+        <p class="tagline">Your business runs on its plumbing. Shane is a Massachusetts master plumber, and on big jobs he brings in extra hands so the work keeps moving.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href={`tel:${phoneTel}`}>Call {phone}</a>
+          <a class="btn btn-ghost" href={smsHref}>Text Shane photos or plans</a>
+          <a class="btn btn-ghost" href={contactHref}>Request a quote</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-body">
+      <div class="container">
+        <section id="commercial-picker" aria-labelledby="picker-h">
+          <h2 id="picker-h">What kind of property?</h2>
+          <p class="section-note">Tap the line that fits. Each one opens the page for that kind of job; every page has Call at the top.</p>
+          <ul class="vanlist">
+            {picker.map((r) => (
+              <li>
+                <a class="row-main" href={r.href}>
+                  <span class="row-name">{r.name}</span>
+                  <span class="row-note">{r.note}</span>
+                </a>
+              </li>
+            ))}
+            <li>
+              <a class="row-main" href={`tel:${phoneTel}`}>
+                <span class="row-name">Something else? Just call</span>
+                <span class="row-note">{phone}, 24/7 for emergencies</span>
+              </a>
+            </li>
+          </ul>
+        </section>
+
+        <section class="prose-block" id="how-it-goes" aria-labelledby="how-h">
+          <h2 id="how-h">How a commercial job goes</h2>
+          <ol>
+            <li><strong>Send what you have.</strong> Photos of the equipment and its labels, the plans if there are any, the address and your opening hours. Text them or use the request form.</li>
+            <li><strong>Shane looks at the job.</strong> He tells you what the work involves and what moves the price before anything starts.</li>
+            <li><strong>Permit and inspection.</strong> Plumbing and gas work in Massachusetts is done under a permit from your town and checked by its inspector.</li>
+            <li><strong>The work.</strong> Shane runs the job himself. On big jobs he brings in extra hands.</li>
+          </ol>
+        </section>
+
+        <section class="prose-block" id="built-for" aria-labelledby="fit-h">
+          <h2 id="fit-h">Who this is for</h2>
+          <ul>
+            <li>Restaurant, café and food business owners opening, remodeling or fixing a kitchen.</li>
+            <li>Laundromat owners adding machines, changing equipment or fixing hot water.</li>
+            <li>Owners, landlords and property managers of apartment and multi-family buildings.</li>
+            <li>General contractors who need a master plumber on a build-out.</li>
+          </ul>
+        </section>
+
+        {commercialServices.length > 0 && (
+          <section class="all-commercial" id="all-commercial" aria-labelledby="all-commercial-h">
+            <h2 id="all-commercial-h">All commercial pages</h2>
+            <ul class="link-pills">
+              {commercialServices.map((s) => <li><a href={svc(s.slug)}>{s.title}</a></li>)}
+              {has('gas-installation') && <li><a href={svc('gas-installation')}>Gas Line Installation &amp; Repair</a></li>}
+              {has('water-heater-replacement') && <li><a href={svc('water-heater-replacement')}>Water Heater Repair &amp; Replacement</a></li>}
+            </ul>
+          </section>
+        )}
+
+        <div class="page-cta" id="commercial-cta">
+          <h2>Plumbing for your business. One number.</h2>
+          <p>Owner answers. 24/7 emergency service. Master plumber, MA license #9630040-PL-M.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary big" href={`tel:${phoneTel}`}>Call {phone}</a>
+            <a class="btn btn-ghost big" href={smsHref}>Text photos or plans</a>
+            <a class="btn btn-ghost big" href={contactHref}>Request a quote</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <style>
+    .breadcrumb { padding: 1rem 0; background: var(--paper-2); border-bottom: 1px solid var(--line); font-size: .88rem; color: var(--ink-muted); }
+    .breadcrumb a { color: var(--ink-soft); text-decoration: underline; text-underline-offset: .18em; }
+    .breadcrumb span { margin: 0 .35rem; color: var(--ink-muted); }
+    .breadcrumb .current { color: var(--ink); font-weight: 500; }
+    .page-hero { padding: 5rem 0 3rem; background: var(--paper); }
+    .page-hero h1 { font-size: clamp(2rem, 5vw, 3.5rem); margin-bottom: 1rem; max-width: 22ch; }
+    .page-hero .tagline { font-size: 1.15rem; color: var(--ink-soft); margin-bottom: 2rem; max-width: 60ch; }
+    .hero-cta { display: flex; gap: .75rem; flex-wrap: wrap; }
+    .page-body { padding: 2rem 0 7rem; background: var(--paper); }
+    .page-body .container { max-width: 800px; }
+    .page-body h2 { font-size: clamp(1.5rem, 3vw, 2rem); margin: 2.5rem 0 1rem; letter-spacing: -0.02em; }
+    .section-note { color: var(--ink-soft); margin: 0 0 1rem; }
+    .prose-block p, .prose-block li { color: var(--ink-soft); line-height: 1.65; }
+    .prose-block ul, .prose-block ol { padding-left: 1.2rem; display: grid; gap: .45rem; margin: 0 0 1rem; }
+    .prose-block strong { color: var(--ink); }
+    .link-pills { list-style: none; padding: 0; margin: 1rem 0 0; display: flex; flex-wrap: wrap; gap: .6rem; }
+    .link-pills a { display: inline-block; background: var(--paper-2); border: 1px solid var(--line); border-radius: var(--radius-md); padding: .55rem 1rem; font-weight: 600; font-size: .92rem; color: var(--ink); }
+    .link-pills a:hover { border-color: var(--red); color: var(--red); opacity: 1; }
+    .page-cta { background: var(--paper-2); border-radius: var(--radius-md); padding: 3rem 2rem; text-align: center; margin: 4rem 0 2rem; }
+    .page-cta h2 { margin: 0 0 1rem; }
+    .page-cta p { color: var(--ink-soft); margin-bottom: 2rem; }
+    .page-cta .hero-cta { justify-content: center; }
+    .btn.big { font-size: 1.05rem; padding: 1.15rem 2.1rem; }
+    @media (max-width: 900px) {
+      .page-hero { padding: 3rem 0 2rem; }
+      .hero-cta { flex-direction: column; gap: .65rem; }
+      .hero-cta .btn { justify-content: center; width: 100%; }
+      .page-cta { padding: 2.5rem 1.5rem; }
+    }
+  </style>
+</Base>

@@ -2,7 +2,7 @@
 // One header for every page. Call and request actions stay in the header; on phones the page links
 // live behind a native <details> menu (works without JavaScript; a few lines below add Escape/outside-click closing).
 interface Props {
-  /** Which nav item is the current section: heating | services | work | about | service-area */
+  /** Which nav item is the current section: heating | commercial | services | work | about | service-area */
   current?: string;
 }
 const { current = '' } = Astro.props;
@@ -11,6 +11,7 @@ const phone = '781-820-4592';
 const phoneTel = '+17818204592';
 const links = [
   { id: 'heating', href: `${base}heating/`, label: 'Heating' },
+  { id: 'commercial', href: `${base}commercial/`, label: 'Commercial' },
   { id: 'services', href: `${base}services/`, label: 'Services' },
   { id: 'work', href: `${base}work/`, label: 'Our work' },
   { id: 'about', href: `${base}about/`, label: 'About' },

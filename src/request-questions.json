@@ -263,6 +263,69 @@
           ]
         }
       ]
+    },
+    "commercial-plumbing": {
+      "announce": "Questions about a business or building are shown below.",
+      "placeholder": "e.g. new grease trap for a restaurant in Revere, or water heaters for a 6-unit building",
+      "questions": [
+        {
+          "id": "cm_type",
+          "label": "What kind of property?",
+          "options": [
+            {
+              "id": "restaurant",
+              "label": "Restaurant or food business"
+            },
+            {
+              "id": "laundromat",
+              "label": "Laundromat"
+            },
+            {
+              "id": "apartment-building",
+              "label": "Apartment or multi-family building"
+            },
+            {
+              "id": "office-or-store",
+              "label": "Office, store or other business"
+            },
+            {
+              "id": "other",
+              "label": "Something else"
+            },
+            {
+              "id": "unknown",
+              "label": "Not sure"
+            }
+          ]
+        },
+        {
+          "id": "cm_issue",
+          "label": "What do you need?",
+          "issue": true,
+          "options": [
+            {
+              "id": "build-out",
+              "label": "Build-out, remodel or new equipment"
+            },
+            {
+              "id": "replacement-quote",
+              "label": "Replacement quote (water heater, boiler, grease trap)"
+            },
+            {
+              "id": "repair",
+              "label": "Repair"
+            },
+            {
+              "id": "ongoing-service",
+              "label": "Ongoing service for one or more buildings"
+            },
+            {
+              "id": "unknown",
+              "label": "Not sure"
+            }
+          ]
+        }
+      ]
     }
   },
   "defaultPlaceholder": "e.g. what is happening, where it is, and anything Shane should know before he calls"

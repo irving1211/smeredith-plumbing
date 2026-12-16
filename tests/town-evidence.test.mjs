@@ -16,7 +16,8 @@ const page = (path) => readFileSync(join(dist, path, 'index.html'), 'utf8');
 const text = (html) => html.replace(/<script[\s\S]*?<\/script>/g, ' ').replace(/<style[\s\S]*?<\/style>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ');
 
 // Claims that were removed from the site because nothing in the client records supports them.
-const UNSOURCED = [/\binsured\b/i, /same[- ]day/i, /free (?:written )?(?:quote|estimate)/i, /marine-grade/i, /2[–-]3x/i, /\bguarantee(?:d)?\b/i, /\bcommercial\b/i, /hard water/i, /salt[- ]air/i, /tenant turnover/i, /inspect(?:ed)? annually/i, /service[sd]? (?:them )?annually/i];
+// "commercial" left this list 2026-12-15: Shane confirmed commercial work (design/VOICE.md, approved claims).
+const UNSOURCED = [/\binsured\b/i, /same[- ]day/i, /free (?:written )?(?:quote|estimate)/i, /marine-grade/i, /2[–-]3x/i, /\bguarantee(?:d)?\b/i, /hard water/i, /salt[- ]air/i, /tenant turnover/i, /inspect(?:ed)? annually/i, /service[sd]? (?:them )?annually/i];
 // Towns Shane's photos mention that are not on the confirmed 14-town list. They must not be named as places he works.
 const OUT_OF_AREA = ['Georgetown', 'Weston', 'Billerica', 'North Reading'];
 

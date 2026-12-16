@@ -24,6 +24,7 @@ const heatingServices = services.filter((s) => (s as { hub?: string }).hub === '
 const picker = [
   { name: 'No heat at all', note: 'Safe checks to try, keeping pipes from freezing, 24/7 calls', href: svc('no-heat-emergency') },
   { name: 'Still on oil', note: 'Switching from oil to gas: steps, costs, 2026 rules', href: svc('oil-to-gas-conversion') },
+  { name: 'No gas line, or want electric heat', note: 'Electric boilers: install, repair and service', href: svc('electric-boilers') },
   { name: 'Old boiler, time to replace', note: 'High-efficiency, combi, boiler with an indirect tank', href: svc('boiler-replacement') },
   { name: 'Boiler leaking, banging or showing a code', note: 'Repair and yearly service', href: svc('boiler-service') },
   { name: 'Hot water but no heat, or the reverse', note: 'Indirect tanks, combi diverter valves, zones', href: svc('indirect-water-heaters') },

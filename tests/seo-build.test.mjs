@@ -16,6 +16,7 @@ const areas = JSON.parse(readFileSync(join(root, 'src/areas.json'), 'utf8'));
 const INDEXABLE = [
   '/',
   '/heating/',
+  '/commercial/',
   '/services/',
   ...services.map((s) => `/services/${s.slug}/`),
   ...areas.map((a) => `/areas/${a.slug}/`),

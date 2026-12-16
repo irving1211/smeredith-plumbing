@@ -4,6 +4,7 @@
   { "id": "boiler-service", "label": "Boiler service, repair or replacement", "short": "Boiler" },
   { "id": "kitchen-bath-remodels", "label": "Kitchen or bath remodel plumbing", "short": "Kitchen / bath remodel" },
   { "id": "new-construction-plumbing", "label": "New construction or addition", "short": "New construction" },
+  { "id": "commercial-plumbing", "label": "Restaurant, laundromat, apartment building or other business", "short": "Commercial and apartment buildings" },
   { "id": "gas-installation", "label": "Gas line installation or repair", "short": "Gas line" },
   { "id": "general-plumbing", "label": "General plumbing repair", "short": "General plumbing" },
   { "id": "not-sure", "label": "Not sure", "short": "Not sure", "default": true },
