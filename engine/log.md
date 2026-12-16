@@ -59,3 +59,11 @@ One block per run, newest last.
 **Questions for Shane**: 6 stamped askedAt 2026-12-15; text in vault google-posts/2026-12-15/shane-questions.md.
 **Drafts**: google-posts/2026-12-15/posts-2-stories.md (post after shipping), review-ask.md.
 **Decision needed (Irving)**: send Shane the questions; ship Lynn + Revere or not (an attended session runs a fresh preview first).
+
+## 2026-12-16: Lynn and Revere stories shipped (attended, Irving approved)
+- Live: /work/lynn-navien-combi-boiler-repair/, /work/revere-emergency-water-heater-replacement/. Production deployment f25dbbe5. Tests unit + 115 browser + 28 review pass, 0 fail.
+- Merged stories-2026-12-15 (weekly run log); engine/indexing.json conflict resolved field by field (newer announce dates + the run's Google check notes).
+- Checked live: 200, titles, canonicals, no noindex; linked from /work/, /areas/lynn/ and /areas/revere/, /services/boiler-service/ (Lynn) and /services/emergency-plumbing/ (Revere); both in the sitemap. Baseline saved (50 pages).
+- IndexNow 200 for 7 URLs. Search Console: "URL is not on Google" for both; Request indexing accepted for both.
+- Why now: "plumber revere ma" is at position 12.1, the closest town to page 1 (vault seo/2026-12-5x-search-plan.md).
+- Google post drafts: vault google-posts/2026-12-15/posts-2-stories.md (post Lynn first, Revere 2 or 3 days later).
