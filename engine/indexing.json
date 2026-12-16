@@ -142,15 +142,15 @@
     },
     "https://smeredithplumbing.com/areas/lynn/": {
       "firstAnnounced": "2026-12-09",
-      "lastAnnounced": "2026-12-09",
-      "indexnow": 202,
+      "lastAnnounced": "2026-12-16",
+      "indexnow": 200,
       "google": "not inspected one by one; site report 37 indexed, none flagged (all 6 days old)",
       "googleChecked": "2026-12-15"
     },
     "https://smeredithplumbing.com/areas/revere/": {
       "firstAnnounced": "2026-12-09",
-      "lastAnnounced": "2026-12-09",
-      "indexnow": 202,
+      "lastAnnounced": "2026-12-16",
+      "indexnow": 200,
       "google": "not inspected one by one; site report 37 indexed, none flagged (all 6 days old)",
       "googleChecked": "2026-12-15"
     },
@@ -240,7 +240,7 @@
     },
     "https://smeredithplumbing.com/work/": {
       "firstAnnounced": "2026-12-09",
-      "lastAnnounced": "2026-12-09",
+      "lastAnnounced": "2026-12-16",
       "indexnow": 200,
       "google": "not inspected one by one; site report 37 indexed, none flagged (all 6 days old)",
       "googleChecked": "2026-12-15"
@@ -313,6 +313,16 @@
       "indexnow": 200
     },
     "https://smeredithplumbing.com/services/electric-water-heaters/": {
+      "firstAnnounced": "2026-12-16",
+      "lastAnnounced": "2026-12-16",
+      "indexnow": 200
+    },
+    "https://smeredithplumbing.com/work/lynn-navien-combi-boiler-repair/": {
+      "firstAnnounced": "2026-12-16",
+      "lastAnnounced": "2026-12-16",
+      "indexnow": 200
+    },
+    "https://smeredithplumbing.com/work/revere-emergency-water-heater-replacement/": {
       "firstAnnounced": "2026-12-16",
       "lastAnnounced": "2026-12-16",
       "indexnow": 200
