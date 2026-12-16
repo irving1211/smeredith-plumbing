@@ -1,7 +1,7 @@
 {
   "/": {
-    "hash": "a3aaee17b3b7418f",
-    "date": null
+    "hash": "cb49dc2eb04c8b5f",
+    "date": "2026-12-16"
   },
   "/heating/": {
     "hash": "9d54b7400a09fa74",
@@ -24,7 +24,7 @@
     "date": "2026-12-16"
   },
   "/services/boiler-service/": {
-    "hash": "9251d1026180134b",
+    "hash": "cec30fad6855ce4d",
     "date": "2026-12-16"
   },
   "/services/oil-to-gas-conversion/": {
@@ -32,7 +32,7 @@
     "date": null
   },
   "/services/no-heat-emergency/": {
-    "hash": "ac9af2857019e6ac",
+    "hash": "4729ad3cd8d95bab",
     "date": "2026-12-16"
   },
   "/services/boiler-replacement/": {
@@ -40,15 +40,15 @@
     "date": "2026-12-16"
   },
   "/services/indirect-water-heaters/": {
-    "hash": "43e89d8159cabbbf",
-    "date": null
+    "hash": "726e07db6c5b05a6",
+    "date": "2026-12-16"
   },
   "/services/radiators-baseboard-heat/": {
-    "hash": "1fa672502fa71c1a",
-    "date": null
+    "hash": "29bc3a81486ff290",
+    "date": "2026-12-16"
   },
   "/services/steam-boiler-heating/": {
-    "hash": "38301a4a6ba4eb7d",
+    "hash": "14ceb741bf16cc18",
     "date": "2026-12-16"
   },
   "/services/gas-installation/": {
@@ -60,7 +60,7 @@
     "date": "2026-12-16"
   },
   "/services/new-construction-plumbing/": {
-    "hash": "20985aa3b4eb6e84",
+    "hash": "64fb84eae8e3cd6b",
     "date": "2026-12-16"
   },
   "/services/water-heater-repair/": {
@@ -100,88 +100,100 @@
     "date": "2026-12-16"
   },
   "/areas/saugus/": {
-    "hash": "86477f1624dd8c0b",
-    "date": null
+    "hash": "8ff65c5f7088796c",
+    "date": "2026-12-16"
   },
   "/areas/lynn/": {
-    "hash": "ce3423dbf268b465",
+    "hash": "8662b99dca261602",
     "date": "2026-12-16"
   },
   "/areas/revere/": {
-    "hash": "5ba758efc3738ed1",
+    "hash": "f944335c939eb2a8",
     "date": "2026-12-16"
   },
   "/areas/malden/": {
-    "hash": "dd83de487f031e96",
-    "date": null
+    "hash": "99e1800b549779ee",
+    "date": "2026-12-16"
   },
   "/areas/melrose/": {
-    "hash": "dca2adb952584336",
-    "date": null
+    "hash": "98d12038f6a77ffa",
+    "date": "2026-12-16"
   },
   "/areas/wakefield/": {
-    "hash": "8cc800a969b76f31",
-    "date": null
+    "hash": "21f7aef96a54caac",
+    "date": "2026-12-16"
   },
   "/areas/peabody/": {
-    "hash": "de42b5f189a75d4b",
-    "date": null
+    "hash": "4a9e91263e4b91d6",
+    "date": "2026-12-16"
   },
   "/areas/stoneham/": {
-    "hash": "4e1ea2c8f1e6da53",
-    "date": null
+    "hash": "ce421e887c194d29",
+    "date": "2026-12-16"
   },
   "/areas/everett/": {
-    "hash": "c4db9ef387b31eab",
-    "date": null
+    "hash": "cba988698c25ef58",
+    "date": "2026-12-16"
   },
   "/areas/somerville/": {
-    "hash": "b010ff576356f5be",
-    "date": null
+    "hash": "f693182eb4cce8fa",
+    "date": "2026-12-16"
   },
   "/areas/boston/": {
-    "hash": "dfd0a578fed9e2d5",
-    "date": null
+    "hash": "6bf36a05e32b7727",
+    "date": "2026-12-16"
   },
   "/areas/lexington/": {
-    "hash": "80f4f56ddbc744b4",
-    "date": null
+    "hash": "cec4d4eebaaaae82",
+    "date": "2026-12-16"
   },
   "/areas/tewksbury/": {
-    "hash": "89adda9d9f765cf2",
-    "date": null
+    "hash": "28390164ea9eef4b",
+    "date": "2026-12-16"
   },
   "/areas/haverhill/": {
-    "hash": "854588c82444df03",
-    "date": null
+    "hash": "a77c2ac045e31e8b",
+    "date": "2026-12-16"
   },
   "/service-area/": {
     "hash": "880d80b73e30a354",
     "date": null
   },
   "/work/": {
-    "hash": "18b7b270fe7b10c3",
+    "hash": "ea6e05ab206a1bd9",
     "date": "2026-12-16"
   },
   "/work/indirect-tank-ruptured-coil-relief-valve/": {
-    "hash": "9d736f46038abe9b",
-    "date": "2026-12-09"
+    "hash": "b115441573b74bee",
+    "date": "2026-12-16"
   },
   "/work/lynn-new-home-plumbing-upgrades/": {
-    "hash": "908a429f928ab015",
-    "date": "2026-12-09"
+    "hash": "c3a1d097b3533a87",
+    "date": "2026-12-16"
   },
   "/work/lynn-navien-combi-boiler-repair/": {
-    "hash": "b84f39351dddb1da",
+    "hash": "991efc0ff4896ebd",
+    "date": "2026-12-16"
+  },
+  "/work/indirect-water-heater-circulator-burned-out/": {
+    "hash": "e812f924faef07f3",
     "date": "2026-12-16"
   },
   "/work/revere-emergency-water-heater-replacement/": {
-    "hash": "0deddd401bcb19ec",
+    "hash": "3e711be7879f200e",
     "date": "2026-12-16"
   },
   "/work/saugus-saddle-valve-leak-under-sink/": {
-    "hash": "cfbaccc495bc6d38",
-    "date": "2026-12-09"
+    "hash": "f6850d9053292a38",
+    "date": "2026-12-16"
+  },
+  "/work/somerville-two-family-remodel-plumbing/": {
+    "hash": "0f1b6998661e30d8",
+    "date": "2026-12-16"
+  },
+  "/work/stoneham-second-floor-bathroom-addition/": {
+    "hash": "88f3292ade1ce83e",
+    "date": "2026-12-16"
   },
   "/about/": {
     "hash": "8be25859fb2cc69e",

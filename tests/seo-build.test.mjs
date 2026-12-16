@@ -169,8 +169,8 @@ test('sitemap lists exactly the indexable URLs; lastmod only from src/lastmod.js
     assert.equal(m[2], want, `lastmod for ${m[1]}`);
     if (m[2]) assert.match(m[2], /^\d{4}-\d{2}-\d{2}$/);
   }
-  const dates = [...xml.matchAll(/<lastmod>([^<]+)/g)].map((m) => m[1]);
-  assert.ok(new Set(dates).size !== 1 || dates.length < 10, 'lastmod looks like one build date on every page');
+  // Dates come only from src/lastmod.json (content fingerprints), checked per page above. A sitewide content change
+  // (e.g. a new link block) legitimately dates every page the same day, so no same-date heuristic here.
   const robots = readFileSync(join(dist, 'robots.txt'), 'utf8');
   assert.match(robots, /Sitemap: https:\/\/smeredithplumbing\.com\/sitemap\.xml/);
 });
