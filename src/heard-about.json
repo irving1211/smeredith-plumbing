@@ -1,6 +1,7 @@
 [
   { "id": "google-search", "label": "Google Search" },
   { "id": "google-maps", "label": "Google Maps" },
+  { "id": "ai-assistant", "label": "ChatGPT or another AI assistant" },
   { "id": "referral", "label": "Referral" },
   { "id": "facebook", "label": "Facebook" },
   { "id": "instagram", "label": "Instagram" },

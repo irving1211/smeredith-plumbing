@@ -65,3 +65,15 @@ test('tokens are trimmed, de-controlled and length-limited', () => {
   assert.equal(cleanToken('x'.repeat(500), 100).length, 100);
   assert.equal(cleanToken(undefined, 10), '');
 });
+
+test('visits from AI answer engines are their own source, by tag or by referrer', () => {
+  const tagged = classifySource({ utmSource: 'chatgpt.com', referrer: '' });
+  assert.equal(tagged.id, 'ai_assistant');
+  assert.match(tagged.label, /chatgpt\.com/);
+  for (const ref of ['https://chatgpt.com/', 'https://www.perplexity.ai/search', 'https://copilot.microsoft.com/', 'https://gemini.google.com/app', 'https://claude.ai/chat']) {
+    assert.equal(classifySource({ referrer: ref }).id, 'ai_assistant', ref);
+  }
+  assert.equal(classifySource({ referrer: 'https://www.google.com/' }).id, 'google_referral', 'plain Google stays Google');
+  assert.equal(classifySource({ referrer: 'https://chatgpt.com.evil.example/' }).id, 'site_referral', 'look-alike is not AI');
+  assert.equal(classifySource({ utmSource: 'facebook' }).id, 'tagged_campaign', 'other tags unchanged');
+});
