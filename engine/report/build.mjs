@@ -7,6 +7,7 @@ import { readFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { esc, rich, numbered, foot, logo, render } from './look.mjs';
+import { sheetPages, sheetCss } from './sheet.mjs';
 
 const file = (p) => pathToFileURL(p).href;
 
@@ -124,5 +125,7 @@ ${d.leads.note ? `<div class="note">${rich(d.leads.note)}</div>` : ''}
 ${foot('Your weekly texts, logged by Irving')}</section>`;
 }
 
-const pages = [p1, p2, whoPage, reachPage, p3, p4, p5].filter(Boolean);
-await render(pages, { outDir, title: `${d.month} report, S. Meredith Plumbing & Heating`, pdfName: `S-Meredith-Monthly-Check-Up-${d.month.replace(/\s+/g, '-')}.pdf` });
+// Optional: append another document's pages (the 2027 plan sheet) so Shane gets one PDF.
+const plan = d.plan ? sheetPages(JSON.parse(readFileSync(resolve(dirname(dataPath), d.plan), 'utf8'))) : [];
+const pages = [p1, p2, whoPage, reachPage, p3, p4, p5, ...plan].filter(Boolean);
+await render(pages, { outDir, title: `${d.month} report, S. Meredith Plumbing & Heating`, pdfName: d.pdfName || `S-Meredith-Monthly-Check-Up-${d.month.replace(/\s+/g, '-')}.pdf`, extraCss: plan.length ? sheetCss : '' });
