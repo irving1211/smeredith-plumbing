@@ -42,3 +42,20 @@ One block per run, newest last.
 - Search Console: "URL is not on Google" for all 3; Request indexing accepted for all 3 (priority crawl queue). Note: the deep links index-status.mjs prints 404 for this account; use the "Inspect any URL" box instead.
 - Cadence raised to 3 stories a week (engine/pick.mjs). Google post drafts for the 3: vault google-posts/2026-12-09/posts-3-stories.md.
 - Next: Lynn Navien and Revere re-score; Shane's answers unlock the rest (runway 0 weeks without them).
+
+## 2026-12-15 — weekly run (scheduled, unattended)
+
+**Measured**
+- Search Console, 28 days (Nov 16 – Dec 13): 13 clicks, 4.14K impressions, CTR 0.3%, average position 25.9 (Dec 9 note: 27 clicks, 4.1K, 21.5; different window, so read as flat to slightly down). Top: home 6 clicks (pos 19.4), home via Business Profile link 4 (pos 9.2), /about/ 2, water heater replacement 1. Biggest impressions with 0 clicks: steam boiler heating 607 (pos 28.0), Haverhill 394 (29.5), Somerville 300, Malden 297, Peabody 272, Revere 263.
+- Pages at positions 8-20: /areas/tewksbury/ 18.7 (64 impr.), /heating/ 17.0 (28), /services/oil-to-gas-conversion/ 19.2 (18), /privacy/ 18.5. All 3 live job stories already show impressions: indirect tank 12 (pos 10.9), Lynn new home 3 (10.0), Saugus saddle valve 1 (6.0).
+- Page indexing: 37 indexed (was 34); not indexed 15 = 8 alternate with canonical, 1 404, 1 redirect, 4 Discovered - not indexed, 1 Crawled - not indexed (unchanged, so no pause).
+- URL Inspection: all 3 stories shipped 2026-12-09 are "URL is on Google". index-status.mjs flagged nothing (every page announced 6 days ago); no Request indexing pressed. Other 38 URLs not inspected one by one. Recorded in indexing.json.
+- Cloudflare, 7 days: 74 page loads / 60 visits (before 50 / 30). Referrers: direct 51, google.com 6, m.facebook.com 2, chatgpt.com 1. Top: / 27, /contact/ 15, /contact/thanks/ 13. No job story page in the top 20 yet. (The wrangler token had expired; `npx wrangler whoami` refreshed it.)
+
+**Built**: nothing new. pick.mjs filled 0 of 3 slots: every story candidate is waiting on Shane (29 items), no refresh is ready, inbox empty. Runway 0 weeks.
+**Gates (on main + drafts)**: check-story 15/15 pass; drafts build 55 pages; baseline check 42 existing pages unchanged.
+**Passed, not shipped**: Lynn Navien (91/96) and Revere (90/93), passed 2026-12-09.
+**Preview**: not deployed. `wrangler pages deploy` needs a permission prompt, and nobody answers prompts in a scheduled run. The old preview https://story-drafts-2026-12-09.smeredithplumbing.pages.dev/ shows the PRE-fix text of Lynn and Revere (checked by text diff), so it is stale for review.
+**Questions for Shane**: 6 stamped askedAt 2026-12-15; text in vault google-posts/2026-12-15/shane-questions.md.
+**Drafts**: google-posts/2026-12-15/posts-2-stories.md (post after shipping), review-ask.md.
+**Decision needed (Irving)**: send Shane the questions; ship Lynn + Revere or not (an attended session runs a fresh preview first).

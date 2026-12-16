@@ -23,7 +23,8 @@
       "slug": "somerville-two-family-remodel-plumbing",
       "status": "waiting-on-shane",
       "review": "3 rounds: 78.3 -> 82.5 -> 80.1 (truth 92/93). Thin: needs Shane on why the main was upsized and the vent layout.",
-      "ask": "Shane: why did the Somerville main need upsizing (old size, new size)? In one sentence each, what is a wet vent and why did you use it here?"
+      "ask": "Shane: why did the Somerville main need upsizing (old size, new size)? In one sentence each, what is a wet vent and why did you use it here?",
+      "askedAt": "2026-12-15"
     },
     {
       "kind": "story",
@@ -34,7 +35,8 @@
       "post": "https://www.instagram.com/p/DNRaP0uxpC1/",
       "slug": "indirect-water-heater-circulator-burned-out",
       "review": "2026-12-09 os-reviewer, one re-score: 88.2; truth >= 92 on all",
-      "ask": "Ask Shane: how long the drip went on, and what the purge draw-off fix was."
+      "ask": "Ask Shane: how long the drip went on, and what the purge draw-off fix was.",
+      "askedAt": "2026-12-15"
     },
     {
       "kind": "story",
@@ -56,7 +58,8 @@
       "post": "see posts.json: 'Emergency Saturday boiler replacement'",
       "slug": "emergency-saturday-boiler-replacement",
       "review": "2026-12-09 os-reviewer, one re-score: 82.9; truth >= 92 on all",
-      "ask": "Ask Shane: boiler brand/size, the old boiler, and how long the install took."
+      "ask": "Ask Shane: boiler brand/size, the old boiler, and how long the install took.",
+      "askedAt": "2026-12-15"
     },
     {
       "kind": "story",
@@ -67,7 +70,8 @@
       "post": "https://www.instagram.com/p/DLQUuBYvdAw/",
       "slug": "stoneham-second-floor-bathroom-addition",
       "review": "2026-12-09 os-reviewer, one re-score: 86.4; truth >= 92 on all",
-      "ask": "Ask Shane: what made the new stack route work, and how long the rough-in took."
+      "ask": "Ask Shane: what made the new stack route work, and how long the rough-in took.",
+      "askedAt": "2026-12-15"
     },
     {
       "kind": "story",
@@ -89,7 +93,8 @@
       "post": "see posts.json: 'Swapped out this old bathroom ejector pump'",
       "slug": "bathroom-ejector-pump-replacement-sewage-leak",
       "review": "2026-12-09 os-reviewer, one re-score: 88.8; truth >= 92 on all",
-      "ask": "Ask Shane: how the customer noticed the problem, and how old the old pump was."
+      "ask": "Ask Shane: how the customer noticed the problem, and how old the old pump was.",
+      "askedAt": "2026-12-15"
     },
     {
       "kind": "story",
@@ -111,7 +116,8 @@
       "post": "see posts.json: 'A few jobs from a busy week'",
       "slug": "gas-to-heat-pump-water-heater-conversion",
       "review": "2026-12-09 os-reviewer, one re-score: 77.9; truth >= 92 on all",
-      "ask": "Thin: the post gives no conversion detail. Ask Shane: why the customer switched, tank size, venting/drain changes. Otherwise park."
+      "ask": "Thin: the post gives no conversion detail. Ask Shane: why the customer switched, tank size, venting/drain changes. Otherwise park.",
+      "askedAt": "2026-12-15"
     },
     {
       "kind": "story",
