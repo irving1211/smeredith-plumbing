@@ -73,6 +73,10 @@ tr.p1 td{background:#FAF9F6;font-weight:700}tr.p1 td.n:nth-child(2){color:#D32B2
 .opt h3 span{font-size:14.67px;color:#D32B2C;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
 .opt p{font-size:16.5px;line-height:1.38;color:#3d3d3d;margin-top:3px}
 .done div{font-size:16.5px;line-height:1.38;padding:7px 0 7px 22px;border-bottom:1px solid #ECE9E2;position:relative}
+.chg{font-size:15px;font-weight:700;margin-top:6px}.chg.up{color:#1f7a3a}.chg.down{color:#D32B2C}.chg.same{color:#6b6b6b}
+.goals{display:grid;grid-template-columns:1fr 1fr;gap:12px 24px;margin-top:22px}
+.goal .gl{display:flex;justify-content:space-between;gap:10px;font-size:16px}.goal .gl span{color:#6b6b6b}
+.bar{height:10px;border-radius:6px;background:#F0EEE8;margin-top:6px;overflow:hidden}.bar i{display:block;height:100%;background:#D32B2C;border-radius:6px}
 .done div::before{content:"";position:absolute;left:2px;top:14px;width:9px;height:9px;border-radius:50%;background:#D32B2C}
 `;
 
