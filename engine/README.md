@@ -22,6 +22,7 @@ Any other file in the diff fails gate 1. Layout, components, tests and business 
 - `baseline.mjs`: `save` snapshots every built page (title, description, canonical, robots, h1, internal links, JSON-LD types); `check` fails on any drift not allowed.
 - `measure-cloudflare.mjs`: real-browser visits, referrers and top pages from Cloudflare Web Analytics (bots excluded). `node engine/measure-cloudflare.mjs 7`.
 - `log.md`: one block per run.
+- `scripts/lastmod.mjs` + `src/lastmod.json`: sitemap <lastmod> = the date a page's own content (main text, links, JSON-LD) last changed. ship.mjs runs it before the tested build; never hand-edit a date.
 - `config.json`: paths, branches, accounts, deploy commands, `autoPublish`.
 
 ## How a story is built
