@@ -2,8 +2,9 @@
 
 One PDF a month that shows Shane where his calls come from and what changed. Irving sends it; no script ever messages Shane.
 
-- Builder: `node engine/report/build.mjs <data.json>` writes `report.html`, `page-N.png` and `S-Meredith-Monthly-Check-Up-<Month>.pdf` next to the data file. It fails if any text is under 11 pt, anything runs into a footer, or the two fonts did not load.
+- Builder: `node engine/report/build.mjs <data.json>` writes `report.html`, `page-N.png` and `S-Meredith-Monthly-Check-Up-<Month>.pdf` next to the data file. It fails if any text is under 11 pt, anything runs into a footer, or Inter or an image did not load. Look (Irving 2026-12-15): clean and white in Shane's brand, one big number on the cover, then number tiles and the to-dos; not the newspaper look. When a page fails the footer check, cut words, never shrink type.
 - Data and output: vault `50-projects-client/S-Meredith-Plumbing-Shane-Trade/reports/<YYYY-MM>/` (`data.json`, `ai-answers-<date>.md`, the PDF).
+- Optional `reach` section (added 2026-12-15) prints one more page after the ChatGPT page: a cropped map screenshot (`reach.map.file`, relative to data.json, with `crop` [x, y, w, h] in screenshot pixels), short points, and a table of where to claim the business. Leave `reach` out and the report has 5 pages. Each month, re-take the same ChatGPT map ("plumber in Saugus MA for a boiler replacement") until the pin sits in Saugus.
 - Start each month by copying last month's `data.json`. Keep the same questions and searches so the numbers compare. Put last month's value in the `note` when it helps ("was 32").
 - Cadence: monthly, run on the 2nd, covering the previous calendar month. Google Business Profile reports by month and the volumes are small, so two weeks is mostly noise.
 
