@@ -8,13 +8,13 @@
   "h1": "Half bathroom remodel with point-of-use water heaters in Lexington, MA",
   "metaTitle": "Point-of-Use Water Heater Half Bath, Lexington | S. Meredith",
   "description": "Shane remodeled a half bathroom and added a coffee wash-down area in a Lexington therapy office where only point-of-use water heaters were allowed.",
-  "answer": "For a half bathroom remodel in a Lexington therapy office, the building only allowed point-of-use water heaters. Each fixture got a 1.0 GPM flow device fed through a Sloan point-of-use compression mixing valve. That lets the heaters run at their top setting for the most hot water at each fixture.",
+  "answer": "A point-of-use water heater serves one fixture. In this Lexington office, each fixture got a 1.0 GPM flow device and a Sloan point-of-use mixing valve, so the heaters can run at their top setting.",
   "sections": [
     {
       "h": "The job: a half bath and a coffee wash-down area",
       "p": [
-        "Shane posted this job in February 2026. Shane called it a little therapy office remodel in Lexington.",
-        "Shane remodeled a half bathroom and added a new coffee wash-down area for the new owner. The photo shows copper hot and cold piping and a trap under a sink."
+        "Shane did this job in February 2026, at a therapy office in Lexington.",
+        "Shane remodeled a half bathroom and added a new coffee wash-down area. The photo shows copper hot and cold piping and a trap under a sink."
       ]
     },
     {
@@ -37,17 +37,41 @@
       ]
     },
     {
+      "h": "Why a mixing valve lets the heater run hot",
+      "p": [
+        "A mixing valve blends hot and cold water to a set outlet temperature. That lets a heater store water hotter than you would want at the tap.",
+        "ENERGY STAR makes the same point for tank water heaters: a mixing valve lets the tank run above 125°F while limiting scald risk at the fixture.",
+        "Shane says the valve lets the heaters run at their top setting, for the most hot water at each fixture."
+      ]
+    },
+    {
+      "h": "What goes into installing a point-of-use mixing valve",
+      "p": [
+        "These steps come from a Watts mixing-valve manual. They are general. Follow the manual for the valve you install.",
+        "Flush the entire system first. Watts says improper flushing is the most common cause of valve trouble."
+      ],
+      "list": [
+        "Locate the valve where you can reach it to service and adjust it.",
+        "Use the connection type the valve maker specifies; many point-of-use valves use compression fittings.",
+        "Keep tube insertion within the maker's limit.",
+        "Do not use thread sealant on compression fittings.",
+        "Open the supplies and check for leaks.",
+        "Set the outlet temperature with a thermometer at the faucet."
+      ]
+    },
+    {
       "h": "If your building limits water heaters",
       "p": [
         "Check the building requirements before you plan the fixtures. Some buildings only allow point-of-use water heaters.",
-        "Ask your plumber how hot water volume will be kept up at each fixture. Ask about the flow rate and about a mixing valve."
+        "Ask your plumber how hot water volume will be kept up at each fixture. Ask about the flow rate and the mixing valve.",
+        "Ask who can reach the valve later. A valve under a sink needs room for a hand and a wrench."
       ]
     }
   ],
   "faqs": [
     {
       "q": "Why use a mixing valve with point-of-use water heaters?",
-      "a": "On this job, the mixing valve let the heaters be set to their maximum temperature. The valve then blends hot and cold water to a set temperature at the fixture."
+      "a": "It blends hot and cold water to a set temperature at the fixture. On this job it let the heaters run at their top setting, so each fixture gets the most hot water."
     },
     {
       "q": "What is a 1.0 GPM flow device?",
@@ -56,16 +80,29 @@
     {
       "q": "Does Shane remodel bathrooms in Lexington?",
       "a": "Yes. This job was a half bathroom remodel in Lexington. Lexington is one of the 14 towns on Shane's service area list."
+    },
+    {
+      "q": "Why flush the lines before a mixing valve goes in?",
+      "a": "Watts says improper flushing is the most common cause of valve problems. Debris can clog the strainers and internals."
     }
   ],
   "source": {
     "label": "Shane's Instagram post about this job, February 2026",
     "href": "https://www.instagram.com/p/DU4AJZ4D-6T/"
   },
-  "sources": [],
+  "sources": [
+    {
+      "name": "Watts: point-of-use thermostatic mixing valve installation manual",
+      "href": "https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/662450-source/639198034860000000/rp-is-lfusg-cs-2625.pdf"
+    },
+    {
+      "name": "ENERGY STAR: heat pump water heater guide, part 3, installation best practices",
+      "href": "https://www.energystar.gov/partner-resources/residential_new/educational_resources/sup_program_guidance/heat_pump_water_heater_guide/installation_best_practices"
+    }
+  ],
   "facts": [
     {
-      "claim": "Therapy office remodel in Lexington: half bathroom remodeled and a new coffee wash-down area added for the new owner",
+      "claim": "Therapy office remodel in Lexington: half bathroom remodeled and a new coffee wash-down area added",
       "source": "Instagram DU4AJZ4D-6T caption"
     },
     {
@@ -86,6 +123,18 @@
     },
     {
       "claim": "A point-of-use heater serves one fixture; a mixing valve blends hot and cold; GPM is gallons per minute",
+      "source": "general advice"
+    },
+    {
+      "claim": "For tank water heaters, a mixing valve lets the tank run above 125°F while limiting scald risk at the fixture",
+      "source": "https://www.energystar.gov/partner-resources/residential_new/educational_resources/sup_program_guidance/heat_pump_water_heater_guide/installation_best_practices"
+    },
+    {
+      "claim": "General install steps from one maker's manual: flush the system; accessible location; compression fittings, no thread sealant; check leaks; set temperature with a thermometer",
+      "source": "https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/662450-source/639198034860000000/rp-is-lfusg-cs-2625.pdf"
+    },
+    {
+      "claim": "Sloan's manual for the exact model controls; Watts is a general example of the same kind of valve",
       "source": "general advice"
     }
   ],

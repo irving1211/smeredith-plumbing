@@ -8,7 +8,7 @@
   "h1": "Adding a half bathroom on the first floor in Saugus, MA",
   "metaTitle": "Add a Half Bath, First Floor, Saugus | S. Meredith",
   "description": "Shane added a small half bathroom to the first floor of a Saugus home, upsized the house main to 3/4 inch and ran fixture groups to a manifold.",
-  "answer": "Shane added a small half bathroom to the first floor of a Saugus home. Shane also addressed an illegally vented and piped laundry and kitchen. Shane upsized the house main to 3/4 inch.",
+  "answer": "A half bath adds 5 drain fixture units. On this Saugus job Shane added a first-floor half bath, fixed the illegally vented and piped laundry and kitchen, and upsized the house main to 3/4 inch.",
   "sections": [
     {
       "h": "What the job covered",
@@ -20,30 +20,54 @@
         "Fixture and bathroom groups separated, each run back to a manifold at the owner's request."
       ],
       "p": [
-        "Shane posted this job in August 2025, as another remodel in Saugus."
+        "Shane posted this job in August 2025."
       ]
     },
     {
       "h": "The half bath and the venting problem",
       "p": [
-        "Shane added the half bathroom while addressing a laundry and kitchen that were illegally vented and piped.",
-        "The photos show new PVC drain and vent piping above the manifold, and a new water heater with a drain line in a narrow basement run."
+        "Shane added the half bathroom while addressing a laundry and kitchen that were illegally vented and piped."
       ]
     },
     {
       "h": "The water meter, the main and the manifold",
       "p": [
-        "The meter was raised out of its pit with new copper. The house main was upsized to 3/4 inch. At the owner's request, each fixture group runs back to a manifold.",
-        "Fixture and bathroom groups were separated. The photos show the manifold with separate supply lines.",
+        "The meter was raised out of its pit. The house main was upsized to 3/4 inch. At the owner's request, each fixture group runs back to a manifold.",
+        "Fixture and bathroom groups were separated.",
         "A manifold is a central point where separate supply lines to different fixture groups begin."
       ]
     },
     {
-      "h": "If you want to add a half bath",
+      "h": "What a half bath adds to the drains",
       "p": [
-        "Ask your plumber to look at the existing drains and vents before you plan a new bathroom. This job also involved fixing venting and piping that was not legal.",
-        "Ask whether the water main size suits the added fixtures. Ask how the supply lines will be laid out.",
-        "If you have a preference, such as a manifold, say so at the start. On this job, the owner did."
+        "In general, the Massachusetts plumbing code counts drain load in fixture units. A tank toilet is 4 and a lavatory is 1. A half bath adds 5 fixture units.",
+        "For comparison, a kitchen sink is 2 and a residential laundry connection is 3. A 3-inch horizontal branch carries up to 34 fixture units.",
+        "Under the code, wet vent piping may not serve a kitchen sink or washing machine, so those fixtures need their own venting."
+      ]
+    },
+    {
+      "h": "What a half bath adds to the water main",
+      "p": [
+        "In general, the code sizes a main from fixture factor values. A tank toilet is 1 and a lavatory is 1. Add every fixture on the main, then multiply by 0.50 for a one- or two-family house.",
+        "Pipe size depends on the full fixture count. A small house with few fixtures lands in the 3/4-inch band (4.1 to 9). A result of 9.1 to 16.5 takes a 1-inch pipe."
+      ]
+    },
+    {
+      "h": "What to check around the meter",
+      "list": [
+        "The code requires a full-port main control valve on the house side of the water meter.",
+        "That valve must be at least as large as the water service pipe.",
+        "A draw-off valve goes upstream of the main control valve, on the meter's discharge side.",
+        "Water pressure over 80 psi at any fixture needs a pressure reducing valve."
+      ]
+    },
+    {
+      "h": "Steps to add a half bath",
+      "list": [
+        "Have the plumber check the existing drains and vents first. Fix any venting that is not legal.",
+        "Count the fixtures the main must feed, and read the pipe size from the code table.",
+        "Choose the supply layout early, such as a manifold.",
+        "Plan the drain and vent path to the new room before framing."
       ]
     }
   ],
@@ -51,6 +75,10 @@
     {
       "q": "Can a half bathroom be added on the first floor of a house?",
       "a": "On this Saugus job, Shane added a small half bathroom to the first floor. An illegally vented and piped laundry and kitchen were addressed in the same job."
+    },
+    {
+      "q": "How many fixture units is a half bath?",
+      "a": "A tank toilet is 4 and a lavatory is 1 in the Massachusetts code table. That makes 5 fixture units on the drain side."
     },
     {
       "q": "What is a manifold in house plumbing?",
@@ -65,7 +93,16 @@
     "label": "Shane's Instagram post about this job, August 2025",
     "href": "https://www.instagram.com/p/DNBfhIpvqzO/"
   },
-  "sources": [],
+  "sources": [
+    {
+      "name": "248 CMR 10.00, Massachusetts Uniform State Plumbing Code (full text, fixture units, water main sizing, main control valve)",
+      "href": "https://www.mass.gov/doc/248-cmr-10-uniform-state-plumbing-code/download"
+    },
+    {
+      "name": "Mass.gov: 248 CMR 10.00 Uniform State Plumbing Code",
+      "href": "https://www.mass.gov/regulations/248-CMR-1000-uniform-state-plumbing-code"
+    }
+  ],
   "facts": [
     {
       "claim": "Small half bathroom added to the 1st floor while addressing an illegally vented and piped laundry and kitchen",
@@ -80,16 +117,28 @@
       "source": "Instagram DNBfhIpvqzO caption"
     },
     {
-      "claim": "Photos show raised meter with new copper, manifold with separate supply lines, new PVC drain and vent piping, and a new water heater in a narrow basement run",
-      "source": "src/jobs.json photos alt"
-    },
-    {
       "claim": "Job posted August 2025 in Saugus",
       "source": "src/jobs.json date and town; Instagram location tag Saugus"
     },
     {
       "claim": "A manifold is a central point where separate supply lines begin; ask about drains, vents and main size before adding a bath",
       "source": "general advice"
+    },
+    {
+      "claim": "Drainage fixture units: tank toilet 4, lavatory 1, residential kitchen sink 2, residential laundry connection 3; 3-inch horizontal branch carries up to 34 (248 CMR 10.15(7) Tables 1-2)",
+      "source": "https://www.mass.gov/doc/248-cmr-10-uniform-state-plumbing-code/download"
+    },
+    {
+      "claim": "Piping serving a kitchen sink, garbage disposal, dishwasher or washing machine may not serve as a wet vent (248 CMR 10.16(5)(b))",
+      "source": "https://www.mass.gov/doc/248-cmr-10-uniform-state-plumbing-code/download"
+    },
+    {
+      "claim": "Water main sizing: tank toilet and lavatory factor value 1 each; demand factor 0.50 for one or two family dwelling; capacity 4.1-9 takes 3/4 inch, 9.1-16.5 takes 1 inch (248 CMR 10.14(4) Tables 1-3)",
+      "source": "https://www.mass.gov/doc/248-cmr-10-uniform-state-plumbing-code/download"
+    },
+    {
+      "claim": "Full-port main control valve on the discharge side of each water meter, not smaller than the water service pipe; draw-off valve upstream of it on the meter's discharge side; pressure reducing valve when pressure over 80 psig (248 CMR 10.14(2)(e) and 10.14(3)(b))",
+      "source": "https://www.mass.gov/doc/248-cmr-10-uniform-state-plumbing-code/download"
     }
   ],
   "ownerAsset": "Shane's own description of the job (caption) and his 4 photos of the meter, manifold, drain and vent piping, and water heater"

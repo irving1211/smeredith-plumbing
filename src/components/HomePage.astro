@@ -10,6 +10,7 @@ import serviceOptions from '../service-options.json';
 import reviewData from '../reviews.json';
 import ServiceAreaChecker from './ServiceAreaChecker.astro';
 import { homeFaqs } from '../lib/faqs.js';
+import { liveStories } from '../lib/stories.js';
 
 interface Props {
   /** Review label: which option this copy of the page shows (review pages only). */
@@ -146,6 +147,7 @@ const faqs = homeFaqs();
             <a class="btn btn-primary" href={request('water-heater-replacement')}>Request a water heater estimate</a>
             <a class="btn btn-secondary" href={`${base}work/`}>See more work</a>
           </div>
+          {liveStories().length > 0 && <p class="more-link">Job stories: {liveStories().slice(0, 3).map((s, i) => <>{i > 0 && ' · '}<a href={`${base}work/${s.slug}/`}>{s.short}</a></>)}</p>}
         </div>
       </div>
     </section>

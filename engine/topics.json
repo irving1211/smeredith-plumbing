@@ -1,6 +1,6 @@
 {
   "_note": "The run queue. kind: story (a job story at /work/<slug>/ from a job in src/jobs.json), refresh (copy added to an existing page, listed in engine/baseline/allowed-changes.json), new-job (photos + facts from a new Shane post, added to jobs.json first). status: ready (facts complete, not written) | answered (Shane answered the ask; rewrite with the answer) | draft (written, needs a re-score) | passed (passed review, waits for Irving to ship) | waiting-on-shane (needs the ask answered; askedAt = date Irving sent it) | live | parked | waiting-on-data. Order = priority: heating first in Nov-Mar, towns with the most Search Console impressions first. engine/pick.mjs chooses each run's items and the questions for Shane.",
-  "updated": "2026-12-09",
+  "updated": "2026-12-16",
   "items": [
     {
       "kind": "story",
@@ -23,22 +23,24 @@
       "kind": "story",
       "job": "somerville-two-family-remodel-rough-in",
       "slug": "somerville-two-family-remodel-plumbing",
-      "status": "waiting-on-shane",
-      "review": "3 rounds: 78.3 -> 82.5 -> 80.1 (truth 92/93). Thin: needs Shane on why the main was upsized and the vent layout.",
+      "status": "live",
+      "review": "2026-12-16 rewrite with sourced general sections (Irving: write without waiting on Shane, no invented job facts); os-reviewer 2 rounds: 90.5 PASS (truth 95)",
       "ask": "Shane: why did the Somerville main need upsizing (old size, new size)? In one sentence each, what is a wet vent and why did you use it here?",
-      "askedAt": "2026-12-15"
+      "askedAt": "2026-12-15",
+      "liveAt": "2026-12-16"
     },
     {
       "kind": "story",
       "job": "boiler-circulator-and-indirect-zone",
-      "status": "waiting-on-shane",
+      "status": "live",
       "query": "indirect water heater not hot enough circulator pump",
       "why": "heating season; caption gives cause (purge draw-off drip) and effect (circulator burned out, no hot water). No town in the post: the story names none.",
       "post": "https://www.instagram.com/p/DNRaP0uxpC1/",
       "slug": "indirect-water-heater-circulator-burned-out",
-      "review": "2026-12-09 os-reviewer, one re-score: 88.2; truth >= 92 on all",
+      "review": "2026-12-16 rewrite with sourced general sections (Irving: write without waiting on Shane, no invented job facts); os-reviewer 2 rounds: 90.5 PASS (truth 93)",
       "ask": "Ask Shane: how long the drip went on, and what the purge draw-off fix was.",
-      "askedAt": "2026-12-15"
+      "askedAt": "2026-12-15",
+      "liveAt": "2026-12-16"
     },
     {
       "kind": "story",
@@ -54,26 +56,27 @@
     {
       "kind": "story",
       "job": "saturday-emergency-boiler-replacement",
-      "status": "waiting-on-shane",
+      "status": "draft",
       "query": "emergency boiler replacement weekend",
       "why": "no-heat season. Caption: piped and wired in one shot, heat by end of day. Do not copy 'guaranteed'. No town.",
       "post": "see posts.json: 'Emergency Saturday boiler replacement'",
       "slug": "emergency-saturday-boiler-replacement",
-      "review": "2026-12-09 os-reviewer, one re-score: 82.9; truth >= 92 on all",
-      "ask": "Ask Shane: boiler brand/size, the old boiler, and how long the install took.",
+      "review": "2026-12-16 rewrite with sourced general sections (Irving: write without waiting on Shane, no invented job facts); os-reviewer 2 rounds: 83.8 (truth 85; loose-ends fix applied after)",
+      "ask": "Ask Shane: boiler brand/size, the old boiler, and how long the install took. (optional now: page is a draft at 82-87; an answer would lift it past 90)",
       "askedAt": "2026-12-15"
     },
     {
       "kind": "story",
       "job": "stoneham-second-floor-remodel",
-      "status": "waiting-on-shane",
+      "status": "live",
       "query": "second floor bathroom addition plumbing stoneham ma",
       "why": "rich caption (new stack from basement, laundry stack, kitchen repipe); Stoneham town page has impressions.",
       "post": "https://www.instagram.com/p/DLQUuBYvdAw/",
       "slug": "stoneham-second-floor-bathroom-addition",
-      "review": "2026-12-09 os-reviewer, one re-score: 86.4; truth >= 92 on all",
+      "review": "2026-12-16 rewrite with sourced general sections (Irving: write without waiting on Shane, no invented job facts); os-reviewer 2 rounds: 91.6 PASS (truth 95)",
       "ask": "Ask Shane: what made the new stack route work, and how long the rough-in took.",
-      "askedAt": "2026-12-15"
+      "askedAt": "2026-12-15",
+      "liveAt": "2026-12-16"
     },
     {
       "kind": "story",
@@ -89,13 +92,13 @@
     {
       "kind": "story",
       "job": "ejector-pump-swap",
-      "status": "waiting-on-shane",
+      "status": "draft",
       "query": "bathroom ejector pump replacement sewage backup",
       "why": "caption: seized motor + leak where the drain met the basin, backed up sewer. No town.",
       "post": "see posts.json: 'Swapped out this old bathroom ejector pump'",
       "slug": "bathroom-ejector-pump-replacement-sewage-leak",
-      "review": "2026-12-09 os-reviewer, one re-score: 88.8; truth >= 92 on all",
-      "ask": "Ask Shane: how the customer noticed the problem, and how old the old pump was.",
+      "review": "2026-12-16 rewrite with sourced general sections (Irving: write without waiting on Shane, no invented job facts); os-reviewer 2 rounds: 85",
+      "ask": "Ask Shane: how the customer noticed the problem, and how old the old pump was. (optional now: page is a draft at 82-87; an answer would lift it past 90)",
       "askedAt": "2026-12-15"
     },
     {
@@ -112,58 +115,58 @@
     {
       "kind": "story",
       "job": "heat-pump-and-50-gallon-water-heaters",
-      "status": "waiting-on-shane",
+      "status": "draft",
       "query": "gas water heater to heat pump water heater conversion",
       "why": "caption: natural gas heater converted to a hybrid heat pump water heater. Check Mass Save facts before any rebate line; cite or drop.",
       "post": "see posts.json: 'A few jobs from a busy week'",
       "slug": "gas-to-heat-pump-water-heater-conversion",
-      "review": "2026-12-09 os-reviewer, one re-score: 77.9; truth >= 92 on all",
-      "ask": "Thin: the post gives no conversion detail. Ask Shane: why the customer switched, tank size, venting/drain changes. Otherwise park.",
+      "review": "2026-12-16 rewrite with sourced general sections (Irving: write without waiting on Shane, no invented job facts); os-reviewer 2 rounds: 85",
+      "ask": "Thin: the post gives no conversion detail. Ask Shane: why the customer switched, tank size, venting/drain changes. Otherwise park. (optional now: page is a draft at 82-87; an answer would lift it past 90)",
       "askedAt": "2026-12-15"
     },
     {
       "kind": "story",
       "job": "lexington-therapy-office-half-bath",
-      "status": "waiting-on-shane",
+      "status": "draft",
       "query": "half bathroom remodel lexington ma",
       "why": "Lexington town page sits at position 34; small commercial half bath + coffee wash-down area.",
       "post": "see posts.json: 'A little therapy office remodel in Lexington'",
       "slug": "lexington-office-half-bath-point-of-use-water-heater",
-      "review": "2026-12-09 os-reviewer, one re-score: 89.6; truth >= 92 on all",
-      "ask": "Ask Shane: which heater model, and why the building allowed only point-of-use heaters."
+      "review": "2026-12-16 rewrite with sourced general sections (Irving: write without waiting on Shane, no invented job facts); os-reviewer 2 rounds: 82 (truth 88: ENERGY STAR heat pump guide cited for point-of-use)",
+      "ask": "Ask Shane: which heater model, and why the building allowed only point-of-use heaters. (optional now: page is a draft at 82-87; an answer would lift it past 90)"
     },
     {
       "kind": "story",
       "job": "ejector-pump-basement-laundry",
-      "status": "waiting-on-shane",
+      "status": "draft",
       "query": "basement laundry ejector pump liberty 404",
       "why": "caption explains why: laundry in the basement below the main drain.",
       "post": "see posts.json: 'Sick of walking up 2 flights of stairs'",
       "slug": "basement-laundry-ejector-pump",
-      "review": "2026-12-09 os-reviewer, one re-score: 88.8 (one FAQ fixed after re-score); truth >= 92 on all",
-      "ask": "Ask Shane: how far the pump lifts to the main drain."
+      "review": "2026-12-16 rewrite with sourced general sections (Irving: write without waiting on Shane, no invented job facts); os-reviewer 2 rounds: 86",
+      "ask": "Ask Shane: how far the pump lifts to the main drain. (optional now: page is a draft at 82-87; an answer would lift it past 90)"
     },
     {
       "kind": "story",
       "job": "saugus-half-bath-and-water-main",
       "slug": "saugus-half-bath-water-main-upgrade",
-      "status": "waiting-on-shane",
+      "status": "draft",
       "query": "add half bathroom first floor saugus ma",
       "why": "added 2026-12-09: detailed post (half bath, illegally vented laundry/kitchen fixed, meter raised, main upsized to 3/4in, manifold).",
       "post": "https://www.instagram.com/p/DNBfhIpvqzO/",
-      "review": "2026-12-09 os-reviewer, one re-score: 86.0; truth >= 92 on all",
-      "ask": "Ask Shane: what was illegal about the old laundry and kitchen venting."
+      "review": "2026-12-16 rewrite with sourced general sections (Irving: write without waiting on Shane, no invented job facts); os-reviewer 2 rounds: 86.8 (truth 88; answer fix applied after)",
+      "ask": "Ask Shane: what was illegal about the old laundry and kitchen venting. (optional now: page is a draft at 82-87; an answer would lift it past 90)"
     },
     {
       "kind": "story",
       "job": "saugus-kitchen-sink-and-laundry-valves",
       "slug": "saugus-kitchen-sink-disposal-repair",
-      "status": "waiting-on-shane",
+      "status": "draft",
       "query": "kitchen sink strainer and garbage disposal repair saugus ma",
       "why": "added 2026-12-09: detailed repeat-customer service post.",
       "post": "https://www.instagram.com/p/DNJp2C-Pemy/",
-      "review": "2026-12-09 os-reviewer, one re-score: 85.7; truth >= 92 on all",
-      "ask": "Ask Shane: what was wrong with the disposal, and repair or replace."
+      "review": "2026-12-16 rewrite with sourced general sections (Irving: write without waiting on Shane, no invented job facts); os-reviewer 2 rounds: 83",
+      "ask": "Ask Shane: what was wrong with the disposal, and repair or replace. (optional now: page is a draft at 82-87; an answer would lift it past 90)"
     },
     {
       "kind": "story",

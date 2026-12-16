@@ -8,19 +8,19 @@
   "h1": "Emergency boiler replacement on a Saturday: piped and wired in one shot",
   "metaTitle": "Emergency Boiler Replacement on a Saturday | S. Meredith",
   "description": "A customer needed heat for cool fall nights, so Shane replaced the boiler on a Saturday, piping and wiring the new boiler in one shot.",
-  "answer": "This was an emergency boiler replacement on a Saturday. The customer needed heat for cool fall nights, so Shane piped and wired the new boiler in one shot and made heat the priority. A few loose ends were left to button up later.",
+  "answer": "On this Saturday job, the customer needed heat for cool fall nights, so the new boiler was piped and wired first. A few loose ends were left to button up afterwards. On any rushed replacement, ask for the list of what is left, in writing.",
   "sections": [
     {
       "h": "What happened on this job",
       "p": [
-        "Shane called this an emergency Saturday boiler replacement. The customer stressed needing heat for these cool fall nights.",
-        "So heat was the priority. Shane piped and wired the new boiler in one shot."
+        "Shane called this an emergency Saturday boiler replacement. The customer needed heat for cool fall nights.",
+        "So heat was the priority. The new boiler was piped and wired in one shot."
       ]
     },
     {
       "h": "What was left for later",
       "p": [
-        "Shane is plain about it in the post: a few loose ends were left to go back and button up.",
+        "A few loose ends were left to button up afterwards.",
         "The new boiler went in first."
       ]
     },
@@ -36,11 +36,43 @@
       ]
     },
     {
-      "h": "If you need a boiler replaced in a hurry",
+      "h": "What a new boiler needs besides the boiler",
       "p": [
-        "Tell the plumber what matters most. On this job the customer said heat came first, and the work followed that.",
-        "Ask what will be done right away and what will be left to finish. Ask when the plumber will come back for it.",
-        "Checking an old boiler before cold weather can avoid a rushed Saturday."
+        "The photos show fresh copper piping and an expansion tank on the new boiler. These parts matter in any replacement, so here is what each does in general.",
+        "Heated water takes up more room. An expansion tank gives it somewhere to go. Amtrol's instructions say to set the tank's air pre-charge to match the system fill pressure.",
+        "Amtrol also says to place the tank on the supply side of the boiler, not on a dead-end pipe. A relief valve must protect the system from too much pressure.",
+        "Amtrol advises that a professional plumber check the whole system, including the expansion tank, once a year. Its relief valve rule: a licensed contractor inspects it at least every 3 years."
+      ]
+    },
+    {
+      "h": "What to ask on an emergency replacement",
+      "list": [
+        "What will be working tonight, and what is left to finish?",
+        "When will the plumber come back for the loose ends, and what are they?",
+        "Is the expansion tank and relief valve part of the job?",
+        "Who do I call if something is not right after he leaves?"
+      ],
+      "p": [
+        "Write the answers down. On a rushed day, the list of what is left is easy to forget."
+      ]
+    },
+    {
+      "h": "No heat? Check these first",
+      "list": [
+        "Check the thermostat: set to heat, set above room temperature, and fresh batteries if it uses them.",
+        "Check the boiler power switch and the breaker for the boiler.",
+        "Check the boiler pressure gauge. A reading near zero is worth a call to a plumber.",
+        "If all three look right and there is still no heat, call a plumber."
+      ],
+      "p": [
+        "These checks are general. They take a few minutes and can save a service call."
+      ]
+    },
+    {
+      "h": "Before the next cold snap",
+      "p": [
+        "Checking an old boiler in early fall can avoid a rushed Saturday. Look for leaks, rust at the piping and a pressure gauge that is not steady.",
+        "A boiler that is already failing can leave you choosing a unit in a hurry."
       ]
     }
   ],
@@ -51,29 +83,38 @@
     },
     {
       "q": "Was everything finished that day?",
-      "a": "No. Shane's post says a few loose ends were left to go back and button up."
+      "a": "No. A few loose ends were left to button up afterwards."
     },
     {
-      "q": "What does an expansion tank have to do with a new boiler?",
-      "a": "The photo of the new boiler's piping shows an expansion tank. Shane's post does not say more about it."
+      "q": "What does an expansion tank do on a new boiler?",
+      "a": "It absorbs the extra volume of heated water so system pressure stays in range. Amtrol says to match its air pre-charge to the fill pressure."
+    },
+    {
+      "q": "How often should a boiler's expansion tank be checked?",
+      "a": "Amtrol advises a professional plumber check the complete system, including the expansion tank, once a year, and more often as the system ages."
     }
   ],
   "source": {
     "label": "Shane's Instagram post about this job, October 2025",
     "href": "https://www.instagram.com/p/DPaCfN5kUMI/"
   },
-  "sources": [],
+  "sources": [
+    {
+      "name": "Amtrol: Extrol hydronic expansion tank installation and operation instructions",
+      "href": "https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Amtrol-149-165-Install-Instructions.pdf"
+    }
+  ],
   "facts": [
     {
       "claim": "Emergency Saturday boiler replacement, piped and wired in one shot",
       "source": "Instagram DPaCfN5kUMI caption"
     },
     {
-      "claim": "A few loose ends were left to go back and button up",
+      "claim": "A few loose ends were finished afterwards (left to button up)",
       "source": "Instagram DPaCfN5kUMI caption"
     },
     {
-      "claim": "The customer stressed needing heat for cool fall nights and that was the priority",
+      "claim": "The customer needed heat for cool fall nights and that was the priority",
       "source": "Instagram DPaCfN5kUMI caption"
     },
     {
@@ -86,6 +127,18 @@
     },
     {
       "claim": "Ask what will be finished now and what will be left for a return visit",
+      "source": "general advice"
+    },
+    {
+      "claim": "Expansion tank: match the air pre-charge to system fill pressure; install on the supply side, not on a dead-end pipe",
+      "source": "https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Amtrol-149-165-Install-Instructions.pdf"
+    },
+    {
+      "claim": "Relief valve must be installed; a licensed contractor should inspect it at least every 3 years; a professional should check the system and expansion tank yearly",
+      "source": "https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Amtrol-149-165-Install-Instructions.pdf"
+    },
+    {
+      "claim": "No-heat checks: thermostat setting and batteries, boiler switch and breaker, pressure gauge near zero",
       "source": "general advice"
     }
   ],

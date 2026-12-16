@@ -7,58 +7,85 @@
   "short": "Gas to heat pump water heater",
   "h1": "Gas water heater converted to a heat pump water heater",
   "metaTitle": "Gas Water Heater to Heat Pump Water Heater | S. Meredith",
-  "description": "Shane converted a natural gas water heater to a hybrid heat pump water heater, in a week that also had a 50 gallon replacement and an ejector pump.",
-  "answer": "A natural gas water heater can be converted to a hybrid heat pump water heater, and Shane did that conversion on this job. Shane's post covers a busy week of 3 jobs, including a 50 gallon water heater replacement and a Liberty ejector pump.",
+  "description": "Shane converted a natural gas water heater to a hybrid heat pump water heater. What the new unit needs: room air, a drain and a 240-volt circuit.",
+  "answer": "Yes, a natural gas water heater can be converted to a hybrid heat pump water heater, and Shane did it on this job. The new unit needs room air, a condensate drain and a 240-volt circuit. The 240-volt circuit is electrical work, so ask who will wire it.",
   "sections": [
     {
-      "h": "The conversion",
+      "h": "The conversion on this job",
       "p": [
-        "Shane's post lists a natural gas water heater converted to a hybrid heat pump water heater.",
-        "Shane's photo shows the hybrid heat pump water heater with copper piping."
+        "Shane converted a natural gas water heater to a hybrid heat pump water heater in August 2026. The photo shows the unit with copper piping."
       ]
     },
     {
-      "h": "Two other jobs from the same week",
+      "h": "What a heat pump water heater needs that gas does not",
       "p": [
-        "Shane called it a few jobs from a busy week. The same week also had 2 other jobs.",
-        "One was a 50 gallon water heater replacement. Shane's photo shows the new 50 gallon gas water heater against a brick wall.",
-        "The other was a Liberty ejector pump, finished for an outdoor pool bar sink."
+        "These points are general and come from ENERGY STAR's installation guide. Your manual for the exact model controls.",
+        "Air. The unit pulls heat from room air. Manufacturers typically require 450 or 700 cubic feet of free air space. An 8-foot by 12-foot room with an 8-foot ceiling is big enough.",
+        "Cold. Intake air below about 40°F triggers the electric elements and cuts efficiency. A garage or laundry room can work if it stays above 40°F.",
+        "Power. A new home needs a 208/240-volt circuit and 30-amp panel service. Some 240-volt models run on a 15-amp breaker and have a smaller backup element.",
+        "Drain. The unit makes condensate that must drain away."
       ]
     },
     {
-      "h": "When the post went up",
+      "h": "The condensate drain, step by step",
+      "list": [
+        "Pick a drain: floor drain, laundry sink, standpipe or utility sink.",
+        "Run the line so gravity carries water down. No section sits higher than the unit's discharge port.",
+        "Do not connect the line straight to drain-waste-vent piping.",
+        "If no gravity drain is possible, use a condensate pump."
+      ],
       "p": [
-        "Shane posted this job in August 2026."
+        "The condensate is plain water. Unlike a condensing gas heater, there is no acid to treat."
       ]
     },
     {
-      "h": "If you are thinking about a switch from gas",
+      "h": "What changes in daily use",
       "p": [
-        "A heat pump water heater is a different type of unit from a gas water heater. A conversion is not a like-for-like swap.",
-        "Ask the plumber what the change involves in your house and what else it touches.",
-        "Ask for the work to be explained in plain terms before it starts."
+        "The unit blows out cooled air, so avoid a spot next to bedrooms. It runs a fan and compressor, and ENERGY STAR sets 55 dBA as its sound limit for units in living space.",
+        "Clean the air filter every 6 to 12 months. Clean the condensate line once a year. Standing water in the pan can mean a clogged line.",
+        "Hybrid mode uses the heat pump first and electric elements when demand is high. Heat pump only mode saves more but recovers slowly.",
+        "Ask your plumber what happens to the old gas line and flue, and who handles each step."
+      ]
+    },
+    {
+      "h": "Other jobs that week",
+      "p": [
+        "The same week also had a 50 gallon water heater replacement and a Liberty ejector pump for an outdoor pool bar sink."
       ]
     }
   ],
   "faqs": [
     {
       "q": "Can a natural gas water heater be converted to a heat pump water heater?",
-      "a": "Shane did it on this job. Shane's post describes a natural gas water heater converted to a hybrid heat pump water heater."
+      "a": "Yes. Shane's post describes a natural gas water heater converted to a hybrid heat pump water heater. The new unit needs an electric circuit and a condensate drain."
     },
     {
-      "q": "Were the other jobs in the post part of the same conversion?",
-      "a": "No. They were separate jobs from the same week: a 50 gallon water heater replacement and a Liberty ejector pump."
+      "q": "Can a heat pump water heater go in a small closet?",
+      "a": "Only with airflow. ENERGY STAR advises a louvered door or high and low grilles with at least 240 square inches of open area, or ducting. Check the model's manual."
+    },
+    {
+      "q": "Will it work in a cold basement?",
+      "a": "Below about 40°F intake air, the unit falls back on electric elements and loses efficiency. Pick a space that stays warmer."
     },
     {
       "q": "What does a heat pump water heater conversion cost?",
-      "a": "Shane's post does not say, so this page cannot. Ask for an estimate for your house."
+      "a": "Cost depends on the house: the electric circuit, the drain and the room all change it. Request an estimate for your house."
     }
   ],
   "source": {
     "label": "Shane's Instagram post about this job, August 2026",
     "href": "https://www.instagram.com/p/DcCly9FIBPX/"
   },
-  "sources": [],
+  "sources": [
+    {
+      "name": "ENERGY STAR: heat pump water heater guide, part 2, design considerations",
+      "href": "https://www.energystar.gov/partner-resources/residential_new/educational_resources/sup_program_guidance/heat_pump_water_heater_guide/design_considerations"
+    },
+    {
+      "name": "ENERGY STAR: heat pump water heater guide, part 3, installation best practices",
+      "href": "https://www.energystar.gov/partner-resources/residential_new/educational_resources/sup_program_guidance/heat_pump_water_heater_guide/installation_best_practices"
+    }
+  ],
   "facts": [
     {
       "claim": "Natural gas water heater converted to a hybrid heat pump water heater",
@@ -83,6 +110,34 @@
     {
       "claim": "A heat pump water heater is a different type of unit, so a conversion is not like-for-like",
       "source": "general advice"
+    },
+    {
+      "claim": "Manufacturers typically require 450 or 700 cubic feet of free air space; an 8 by 12 ft room with 8 ft ceiling is sufficient",
+      "source": "https://www.energystar.gov/partner-resources/residential_new/educational_resources/sup_program_guidance/heat_pump_water_heater_guide/design_considerations"
+    },
+    {
+      "claim": "Intake air below about 40°F triggers electric resistance elements and reduces efficiency",
+      "source": "https://www.energystar.gov/partner-resources/residential_new/educational_resources/sup_program_guidance/heat_pump_water_heater_guide/design_considerations"
+    },
+    {
+      "claim": "208/240-volt circuit and 30-amp service for new construction; some 15-amp models have a smaller element",
+      "source": "https://www.energystar.gov/partner-resources/residential_new/educational_resources/sup_program_guidance/heat_pump_water_heater_guide/design_considerations"
+    },
+    {
+      "claim": "Condensate: gravity drain, no section above the discharge port, not straight to DWV, condensate pump if needed; no acid, no treatment",
+      "source": "https://www.energystar.gov/partner-resources/residential_new/educational_resources/sup_program_guidance/heat_pump_water_heater_guide/design_considerations"
+    },
+    {
+      "claim": "Closet venting: 240 square inches net free area with high and low openings",
+      "source": "https://www.energystar.gov/partner-resources/residential_new/educational_resources/sup_program_guidance/heat_pump_water_heater_guide/design_considerations"
+    },
+    {
+      "claim": "Air filter every 6 to 12 months; condensate lines yearly; hybrid and heat pump only modes",
+      "source": "https://www.energystar.gov/partner-resources/residential_new/educational_resources/sup_program_guidance/heat_pump_water_heater_guide/installation_best_practices"
+    },
+    {
+      "claim": "ENERGY STAR sets 55 dBA as the sound limit for units in occupiable space",
+      "source": "https://www.energystar.gov/partner-resources/residential_new/educational_resources/sup_program_guidance/heat_pump_water_heater_guide/design_considerations"
     }
   ],
   "ownerAsset": "Shane's own photos of the heat pump water heater, the 50 gallon water heater and the pool bar sink from that week"

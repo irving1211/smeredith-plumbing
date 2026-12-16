@@ -8,13 +8,13 @@
   "h1": "Bathroom ejector pump replacement after a sewage leak: a seized motor",
   "metaTitle": "Bathroom Ejector Pump Replacement | S. Meredith",
   "description": "A bathroom ejector pump had a seized motor and a leak at the drain, letting sewage back up under the foundation. Shane replaced it with a Liberty Pro 370.",
-  "answer": "An old bathroom ejector pump had a seized motor and a leak where the drain met the basin. Sewage backed up and leaked under the foundation. Shane replaced the pump with a new Liberty Pro 370 in this bathroom ejector pump replacement.",
+  "answer": "A bathroom ejector pump replacement was needed when the old pump's motor seized and a leak at the drain let sewage back up under the foundation. Shane replaced the pump with a new Liberty Pro 370. When you replace one, check the vent, the check valve and the shut-off valve too.",
   "sections": [
     {
       "h": "What was wrong with the old pump",
       "p": [
         "Shane posted this job in August 2026. The old bathroom ejector pump had a seized motor.",
-        "There was also a leak where the drain met the basin. That leak let backed up sewage run under the foundation."
+        "Sewage backed up through that leak and ran under the foundation."
       ]
     },
     {
@@ -28,10 +28,27 @@
       "h": "What Shane did",
       "list": [
         "Took out the old bathroom ejector pump with the seized motor.",
-        "Installed a new Liberty Pro 370 pump in its place.",
-        "Shane's photo shows the new pump in its basin with the white discharge pipe."
+        "Installed a new Liberty Pro 370 pump in its place."
       ],
-      "p": []
+      "p": [
+        "The new pump sits in its basin with a white discharge pipe."
+      ]
+    },
+    {
+      "h": "What a Liberty Pro370 system is",
+      "p": [
+        "Liberty Pumps, the maker, lists the Pro370-Series as a simplex sewage system. Simplex means one pump in one basin. The maker's manual lists it as a 41 gallon system.",
+        "The cover has a 2\" or 3\" threaded port for the discharge and the same size port for the vent. A float switch on a removable QuickTree frame lets a plumber check the floats without pulling the pump.",
+        "The Pro370 can be bought with an alarm float. Liberty's manual refers to the Uniform Plumbing Code for a high-water alarm. Ask your plumber what Massachusetts requires."
+      ]
+    },
+    {
+      "h": "What a sound ejector setup has",
+      "p": [
+        "Massachusetts plumbing code (248 CMR 10.15) says a drain that cannot flow to the sewer by gravity goes into a tightly covered, vented sump. In a one-family home the sewage pump needs a full-size discharge and a capacity of at least 20 gallons per minute.",
+        "The discharge line needs an accessible check valve. It also needs an accessible full-port shut-off valve after the check valve. The check valve stops the pumped waste from running back into the basin.",
+        "Liberty's manual adds two details. Put a union just above the cover so the pump can come out. Size the vent no smaller than the discharge pipe."
+      ]
     },
     {
       "h": "Signs to watch for on your own pump",
@@ -45,7 +62,7 @@
   "faqs": [
     {
       "q": "What happens when a bathroom ejector pump motor seizes?",
-      "a": "The pump cannot move waste out of the basin."
+      "a": "The pump cannot move waste out of the basin. Waste backs up toward the bathroom, or leaks where the drain meets the basin, as it did here."
     },
     {
       "q": "Should I repair or replace a leaking ejector pump?",
@@ -54,13 +71,38 @@
     {
       "q": "What pump did Shane install?",
       "a": "A new Liberty Pro 370. It went in to replace the old bathroom ejector pump."
+    },
+    {
+      "q": "How much water per minute must a home ejector pump move in Massachusetts?",
+      "a": "Code sets a floor of 20 gallons per minute for a sewage-ejector pump in a one-family home. The pump also needs a full-size discharge."
+    },
+    {
+      "q": "Can I flush wipes into a bathroom with an ejector pump?",
+      "a": "No. Liberty Pumps says only toilet paper may go into a non-grinder sewage pump. Wipes, floss, swabs and pads strain the pump and can block the discharge line."
+    },
+    {
+      "q": "What should I ask a plumber about my ejector setup?",
+      "a": "Ask four things. Is the basin vented? Is there a check valve on the discharge? Is there a shut-off valve after it? Is there a high-water alarm?"
     }
   ],
   "source": {
     "label": "Shane's Instagram post about this job, August 2026",
     "href": "https://www.instagram.com/p/DccWoVROvAY/"
   },
-  "sources": [],
+  "sources": [
+    {
+      "name": "Liberty Pumps: Pro370-Series simplex sewage system",
+      "href": "https://www.libertypumps.com/wholesale/product/pro370-series/"
+    },
+    {
+      "name": "Liberty Pumps: installation manual for Pro370-Series sewage systems",
+      "href": "https://www.libertypumps.com/wholesale/wp-content/uploads/sites/3/7225000_EN.pdf"
+    },
+    {
+      "name": "Massachusetts 248 CMR 10.00: Uniform state plumbing code",
+      "href": "https://www.mass.gov/regulations/248-CMR-1000-uniform-state-plumbing-code"
+    }
+  ],
   "facts": [
     {
       "claim": "Old bathroom ejector pump had a seized motor",
@@ -79,7 +121,19 @@
       "source": "src/jobs.json date + photos alt"
     },
     {
-      "claim": "An ejector pump sends waste up from a bathroom below the main drain; call if it stops or sewage smells",
+      "claim": "Pro370-Series is a simplex sewage system, 41 gallon, 2\" or 3\" threaded discharge and vent ports, QuickTree floats removable without pulling the pump, alarm float available",
+      "source": "https://www.libertypumps.com/wholesale/product/pro370-series/ and https://www.libertypumps.com/wholesale/wp-content/uploads/sites/3/7225000_EN.pdf"
+    },
+    {
+      "claim": "Liberty manual: a union above the cover, a check valve after the union, a gate or ball valve after the check valve; vent no smaller than the discharge; only toilet paper into a non-grinder sewage pump; manual refers to the UPC for an alarm on sewage systems",
+      "source": "https://www.libertypumps.com/wholesale/wp-content/uploads/sites/3/7225000_EN.pdf"
+    },
+    {
+      "claim": "248 CMR 10.15(9): below-sewer drains go to a tightly covered, vented sump; single-family sewage-ejector pump has a full-size discharge and at least 20 gpm; discharge has an accessible check valve and an accessible full-port shut-off valve",
+      "source": "https://www.mass.gov/regulations/248-CMR-1000-uniform-state-plumbing-code"
+    },
+    {
+      "claim": "An ejector pump sends waste up from a bathroom below the main drain; call a plumber if the pump does not run or sewage smells near the basin; fix leaks near a pump early",
       "source": "general advice"
     }
   ],

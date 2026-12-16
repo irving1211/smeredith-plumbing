@@ -35,7 +35,11 @@ const phoneTel = BUSINESS.phoneE164.replace(/-/g, '');
 const contactHref = `${base}contact/?service=${formId}${job.town ? `&town=${job.town}` : ''}`;
 const photos = job.photos.map((p) => ({ ...p, src: `${base}${p.src.replace(/^\//, '')}` }));
 const faqs = story.faqs || [];
-const others = stories().filter((s) => s.slug !== story.slug && s.status === 'live').slice(0, 3);
+// Other live stories, most related first: same town, then same service or a shared tag. Up to 4.
+const relScore = (o: Story) => (job.town && o.jobData.town === job.town ? 2 : 0) + (o.service === story.service || (job as { tags?: string[] }).tags?.includes(o.service) ? 1 : 0);
+const others = stories().filter((s) => s.slug !== story.slug && s.status === 'live').map((o) => ({ o, r: relScore(o) })).sort((a, b) => b.r - a.r).slice(0, 4).map((x) => x.o);
+// Services the job also touched (its tags in jobs.json), linked beside the main service.
+const tagServices = ((job as { tags?: string[] }).tags || []).filter((t) => t !== service.slug).map((t) => services.find((s) => s.slug === t)).filter(Boolean) as typeof services;
 const pageUrl = `${origin}${base}work/${story.slug}/`;
 
 const breadcrumb = {
@@ -107,7 +111,9 @@ const breadcrumb = {
           <h2 id="story-links-h">More on this kind of job</h2>
           <ul class="link-pills">
             <li><a href={`${base}services/${service.slug}/`}>{service.title}</a></li>
+            {tagServices.map((t) => <li><a href={`${base}services/${t.slug}/`}>{t.title}</a></li>)}
             {townPage && <li><a href={townPage}>Plumber in {town?.name}</a></li>}
+            <li><a href={`${base}service-area/`}>All towns Shane serves</a></li>
             <li><a href={`${base}work/`}>All recent jobs</a></li>
           </ul>
           {others.length > 0 && (

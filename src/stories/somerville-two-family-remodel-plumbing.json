@@ -1,57 +1,85 @@
 {
   "slug": "somerville-two-family-remodel-plumbing",
   "job": "somerville-two-family-remodel-rough-in",
-  "status": "draft",
+  "status": "live",
   "service": "kitchen-bath-remodels",
   "query": "remodel plumbing somerville ma two family",
   "short": "Two-family remodel plumbing, Somerville",
   "h1": "Remodel plumbing in a Somerville two-family: 2 baths, kitchen and laundry",
   "metaTitle": "Two-Family Remodel Plumbing in Somerville, MA | S. Meredith",
-  "description": "First-floor remodel of a Somerville double decker: 2 bathrooms, a kitchen and laundry plumbed, a larger water main and a new water heater for the unit.",
-  "answer": "On the first floor of a Somerville double decker, Shane plumbed 2 full bathrooms, a kitchen and a laundry for a full remodel. Shane also upsized the water main to supply both units, added a separate water heater for the first floor and moved an outdoor faucet line.",
+  "description": "First-floor remodel of a Somerville two-family: 2 wet-vented baths, an individually vented kitchen and laundry, an upsized water main, a new water heater.",
+  "answer": "On the first floor of a Somerville two-family, Shane plumbed 2 wet-vented bathrooms, plus an individually vented kitchen and laundry, for a remodel. He also upsized the water main and added a new water heater for that unit. The vents run in front of the studs, so none were drilled.",
   "sections": [
     {
       "h": "The job",
       "p": [
-        "The house is a two-family double decker in Somerville. This remodel was on the first floor, and here is the plumbing Shane did for it."
+        "The house is a two-family in Somerville. This remodel was on the first floor. Here is the plumbing Shane did for it."
       ],
       "list": [
-        "2 full bathrooms, wet vented.",
+        "2 bathrooms, wet vented.",
         "1 kitchen, individually vented.",
         "1 laundry, individually vented.",
-        "Water main upsized to supply both units.",
-        "A new, separate water heater for the first-floor unit.",
-        "A 1/2-inch outdoor faucet line moved."
+        "Water main upsized.",
+        "A new water heater for the first-floor unit.",
+        "Vents run in front of the studs, so none were drilled."
       ]
     },
     {
-      "h": "Why the water main was upsized",
+      "h": "Wet vent and individual vent: what the words mean",
       "p": [
-        "Shane upsized the water main to accommodate both units. If your remodel adds several fixtures to one unit of a two-family, ask the plumber whether the existing main is big enough for both units."
+        "In general, a wet vent is a waste pipe that also serves as a vent, on the same floor level. That is the Massachusetts plumbing code definition.",
+        "The code lets a 2-inch extension of a bathroom drain, the one that connects to the lavatory, serve as the wet vent for the fixtures it serves. It says this also applies to double or back-to-back bathrooms.",
+        "The code does not let wet vent piping serve a kitchen sink, garbage disposal, dishwasher or washing machine. Those fixtures get an individual vent: a pipe that vents one fixture drain and joins the vent system above."
+      ]
+    },
+    {
+      "h": "When a water main gets upsized",
+      "p": [
+        "In general, a main is upsized when a remodel adds fixtures and the old pipe can no longer carry the load. The Massachusetts code sizes the main with a short calculation."
+      ],
+      "list": [
+        "Give each fixture a factor value from the code table. A tank toilet and a lavatory are 1 each. A bathtub, shower stall, kitchen sink, dishwasher and laundry valve are 2 each.",
+        "Add the values for every fixture the main must feed.",
+        "Multiply by the demand factor. For a one- or two-family house it is 0.50.",
+        "Match the result to the pipe table. A result of 4.1 to 9 takes a 3/4-inch pipe. 9.1 to 16.5 takes 1 inch. 16.6 to 28 takes 1-1/4 inch."
       ]
     },
     {
       "h": "Working around the framing",
       "p": [
-        "The general contractor did not want any studs drilled. So Shane ran the vent pipes in front of the studs, and the contractor planned to soffit around them.",
-        "If you are planning a remodel, ask your contractor and plumber to settle this before rough-in: drilled studs, or pipes in front of the framing and boxed in later."
+        "On this job the vents run in front of the studs, so none were drilled.",
+        "The code backs the caution. It says no structural member may be weakened by cutting, drilling or notching. Any cutting must follow the local building inspector or the Massachusetts building code.",
+        "Pipe in front of the framing takes wall depth or a boxed-in corner. Decide which before rough-in."
       ]
     },
     {
       "h": "A water heater of its own for the first floor",
       "p": [
-        "Shane added a new, individual water heater for the first floor. In a two-family remodel, ask whether the remodeled unit should get its own heater instead of sharing one."
+        "Shane added a new water heater for the first-floor unit.",
+        "In general, a storage water heater is sized by its first hour rating. ENERGY STAR defines it as the most hot water, in gallons, the heater can supply in one hour that starts with a full tank of hot water. Compare it with the busiest hour in the unit.",
+        "The code has setup rules too. A check valve may not go on the cold supply to a water heater. A properly sized expansion tank may be added."
+      ]
+    },
+    {
+      "h": "Before the walls close",
+      "p": [
+        "In general, rough plumbing is tested before the walls close. The code lets the plumber pick a test method. A water test fills the drain and vent piping to the overflow point with at least a 10-foot head of water. The water stays in for 15 minutes before the inspection.",
+        "The water supply piping is tested tight at not less than 125 pounds per square inch."
       ]
     }
   ],
   "faqs": [
     {
-      "q": "Can you plumb a remodel without drilling the studs?",
-      "a": "Yes. On this Somerville job the contractor asked for no drilled studs, so the vents ran in front of the studs. The contractor planned to soffit around them."
+      "q": "Can a kitchen sink or washer be wet vented?",
+      "a": "Not in Massachusetts. The code says waste and vent piping for a kitchen sink, garbage disposal, dishwasher or washing machine cannot serve as a wet vent. On this job the kitchen and laundry were individually vented."
     },
     {
-      "q": "Does a two-family remodel need a bigger water main?",
-      "a": "It can. Here Shane upsized the main to accommodate both units. Ask your plumber to size it for every fixture you are adding."
+      "q": "Can you plumb a remodel without drilling the studs?",
+      "a": "On this Somerville job the vents ran in front of the studs, so none were drilled. Pipe in front of the framing takes wall depth, so plan for it."
+    },
+    {
+      "q": "What demand factor sizes the main for a two-family house?",
+      "a": "The Massachusetts code table gives 0.50 for a one- or two-family dwelling. You multiply the added fixture values by 0.50, then read the pipe size from the capacity table."
     },
     {
       "q": "Does Shane do remodel plumbing in Somerville?",
@@ -62,23 +90,64 @@
     "label": "Shane's Instagram post about this job, July 2025",
     "href": "https://www.instagram.com/p/DMQ7Y_OPr6L/"
   },
-  "sources": [],
+  "sources": [
+    {
+      "name": "248 CMR 10.00, Massachusetts Uniform State Plumbing Code (full text, wet vent, fixture values, water main sizing, testing)",
+      "href": "https://www.mass.gov/doc/248-cmr-10-uniform-state-plumbing-code/download"
+    },
+    {
+      "name": "Mass.gov: 248 CMR 10.00 Uniform State Plumbing Code",
+      "href": "https://www.mass.gov/regulations/248-CMR-1000-uniform-state-plumbing-code"
+    },
+    {
+      "name": "ENERGY STAR: residential water heater key product criteria (first hour rating)",
+      "href": "https://www.energystar.gov/products/water_heaters/residential_water_heaters_key_product_criteria"
+    }
+  ],
   "facts": [
     {
-      "claim": "1st floor of a double decker 2 family in Somerville; 2 wet-vented full baths, individually vented kitchen and laundry",
+      "claim": "First floor of a two-family in Somerville; 2 wet-vented bathrooms, individually vented kitchen and laundry",
       "source": "Instagram DMQ7Y_OPr6L caption"
     },
     {
-      "claim": "Upsized the water main to accommodate both units; new individual water heater for 1st floor; moved a 1/2in outdoor silcock line",
-      "source": "Instagram DMQ7Y_OPr6L caption"
-    },
-    {
-      "claim": "Vents run in front of the studs because the contractor did not want studs drilled and will soffit around them",
-      "source": "Instagram DMQ7Y_OPr6L caption"
-    },
-    {
-      "claim": "Another remodel turned over in Somerville, October 2025",
+      "claim": "Upsized water main; new water heater for that unit",
       "source": "src/jobs.json somerville-remodel-turned-over (date 2025-10); Instagram DPhtTDOEtK2"
+    },
+    {
+      "claim": "Vents run in front of the studs so none were drilled",
+      "source": "src/jobs.json desc"
+    },
+    {
+      "claim": "Wet vent is a waste pipe that also serves as a vent, on the same floor level (248 CMR 10.03 definitions)",
+      "source": "https://www.mass.gov/doc/248-cmr-10-uniform-state-plumbing-code/download"
+    },
+    {
+      "claim": "A 2-inch extension of a bathroom drain connecting to a lavatory may wet vent the fixtures it serves, including double or back-to-back bathrooms; piping serving a kitchen sink, disposal, dishwasher or washing machine may not serve as a wet vent (248 CMR 10.16(5))",
+      "source": "https://www.mass.gov/doc/248-cmr-10-uniform-state-plumbing-code/download"
+    },
+    {
+      "claim": "Individual vent is a pipe installed to vent a fixture drain and connected to the vent system above (248 CMR 10.03)",
+      "source": "https://www.mass.gov/doc/248-cmr-10-uniform-state-plumbing-code/download"
+    },
+    {
+      "claim": "Water main sizing: fixture factor values (tank toilet 1, lavatory 1, bathtub 2, shower valve 2, kitchen sink 2, dishwasher 2, laundry valve 2), demand factor 0.50 for one or two family dwelling, capacity table 4.1-9 for 3/4 inch, 9.1-16.5 for 1 inch, 16.6-28 for 1-1/4 inch (248 CMR 10.14(4) Tables 1-3)",
+      "source": "https://www.mass.gov/doc/248-cmr-10-uniform-state-plumbing-code/download"
+    },
+    {
+      "claim": "No structural member may be weakened by cutting, drilling or notching; cutting follows the local building inspector or 780 CMR (248 CMR 10.05(6))",
+      "source": "https://www.mass.gov/doc/248-cmr-10-uniform-state-plumbing-code/download"
+    },
+    {
+      "claim": "No check valve in the cold supply to a water heater; a properly sized thermal expansion tank may be installed (248 CMR 10.14 tank type water heaters)",
+      "source": "https://www.mass.gov/doc/248-cmr-10-uniform-state-plumbing-code/download"
+    },
+    {
+      "claim": "First hour rating is an estimate of the maximum gallons of hot water a storage water heater can supply within an hour that begins with the heater fully heated",
+      "source": "https://www.energystar.gov/products/water_heaters/residential_water_heaters_key_product_criteria"
+    },
+    {
+      "claim": "Rough plumbing is tested before inspection; water test needs at least a 10-foot head held 15 minutes; supply piping tested at not less than 125 psi (248 CMR 10.04)",
+      "source": "https://www.mass.gov/doc/248-cmr-10-uniform-state-plumbing-code/download"
     }
   ],
   "ownerAsset": "Shane's own scope list for this job (caption) and Shane's 4 rough-in photos"

@@ -5,54 +5,71 @@
   "service": "sump-pump-ejector-pumps",
   "query": "basement laundry ejector pump",
   "short": "Basement laundry ejector pump",
-  "h1": "Basement laundry ejector pump: a washer and dryer below the main drain",
+  "h1": "Basement laundry ejector pump: laundry drains below the main drain",
   "metaTitle": "Basement Laundry Ejector Pump | S. Meredith",
-  "description": "A customer with a basement living space wanted laundry downstairs. Shane used a Liberty 404 ejector pump to lift the drain up to the main drain.",
-  "answer": "A basement laundry ejector pump lets you put a washer and dryer below the main drain. On this job Shane used a Liberty 404 ejector pump to pump up to the main drain, so the customer no longer had to walk up to the 2nd floor to do laundry.",
+  "description": "A basement living space had no way to drain laundry to the main by gravity. Shane used a Liberty 404 ejector pump to lift the drain up to it.",
+  "answer": "A basement laundry ejector pump lifts the washer's drain water up to a main drain that sits higher. The Liberty 404 is a 1/3 hp drain pump for gray water. On this job Shane used one, and the customer no longer climbs two flights of stairs to do laundry.",
   "sections": [
     {
-      "h": "The problem: laundry two floors away",
+      "h": "The problem: no gravity drain for the laundry",
       "p": [
-        "Shane posted this job in September 2025. The customer had a basement living space.",
-        "They did not want to keep walking up to the 2nd floor to wash and dry clothes."
-      ]
-    },
-    {
-      "h": "Why a pump solves a main drain that is too high",
-      "p": [
-        "With the Liberty 404 ejector pump, Shane says you do not have to worry about your main drain being too high. The pump can lift the drain up to it.",
-        "Liberty Pumps describes sewage and ejector pumps the same way: they lift waste water up to a higher drain."
+        "Shane posted this job in September 2025. A basement living space had no way to run laundry drains to the main by gravity."
       ]
     },
     {
       "h": "What Shane did",
-      "list": [
-        "Installed a Liberty 404 ejector pump so the basement laundry can drain up to the main drain."
-      ],
       "p": [
-        "Shane says it worked out perfectly for this customer, who has a basement living space. Shane's photos show the ejector pump basin with its piping, and the washer and dryer in the basement."
+        "Shane installed a Liberty 404 ejector pump that lifts the laundry drain up to the main drain. The photos show the pump basin with white PVC piping, and the washer and dryer in the basement."
       ]
     },
     {
-      "h": "Thinking about laundry in your basement",
+      "h": "What a Liberty 404 is rated for",
       "p": [
-        "Shane described the problem as walking up 2 flights of stairs to do laundry.",
-        "If your basement drains sit below the main drain, ask a plumber whether an ejector pump fits your space. The answer depends on your house, so have it looked at first."
+        "Liberty Pumps, the maker, lists the Model 404 as a 1/3 hp compact drain pump. It has a 1-1/2\" discharge and handles solids up to 3/8\".",
+        "The maker built it for gray wastewater: laundry tray sinks, bar sinks, washing machines and other basement remodel drains. Gray wastewater is used water without toilet waste.",
+        "The maker's manual says the 404 handles small debris, such as laundry lint up to 3/8\". Keep larger solids out of it. The 404 runs on 115V and needs its own grounded 15-amp outlet."
+      ]
+    },
+    {
+      "h": "How the maker says to hook one up",
+      "list": [
+        "Pipe the fixture to the pump with 1-1/2\" pipe, and put a trap between the fixture and the pump.",
+        "Install a union just above the pump, then a check valve just above the union, as close to the pump as possible.",
+        "Connect the vent directly to a building or house vent. Do not cap it. Do not use an air admittance valve.",
+        "If a washing machine drains to the pump, the manual says to drain it into a laundry tray sink first, not straight into the pump. That is the maker's general rule. It is not a description of how this job was piped."
+      ],
+      "p": [
+        "These are the maker's general steps. Each house differs, so a plumber confirms the layout on site."
+      ]
+    },
+    {
+      "h": "Upkeep to expect",
+      "p": [
+        "The manual sets a simple schedule. Each month, clear lint and debris from the trap. Each quarter, check that the float moves freely and test the check valve. Each year, inspect and clean the basin.",
+        "If the pump stops draining, check that the plug is in a live outlet before you call. A basement fixture with no working pump has nowhere to drain."
       ]
     }
   ],
   "faqs": [
     {
-      "q": "Can I put a washer and dryer in my basement if the main drain is too high?",
-      "a": "On this job, yes. Shane used a Liberty 404 ejector pump to pump up to the main drain. Ask a plumber to look at your house."
+      "q": "Can I put laundry in my basement if the main drain is too high?",
+      "a": "On this job, yes. Shane used a Liberty 404 ejector pump to lift the laundry drain up to the main. Ask a plumber to look at your house."
     },
     {
       "q": "What does an ejector pump do?",
-      "a": "It lifts waste water up to a higher drain. Liberty Pumps describes its sewage and ejector pumps that way."
+      "a": "It lifts drain water up to a higher drain. Liberty Pumps says its 404 lets you install fixtures where gravity drain lines are not available."
     },
     {
       "q": "Which pump did Shane use for this basement laundry?",
-      "a": "A Liberty 404 ejector pump. It pumps up to the main drain so the laundry can stay in the basement."
+      "a": "A Liberty 404 ejector pump. It lifts the laundry drain up to the main, so the laundry can stay in the basement."
+    },
+    {
+      "q": "Can a Liberty 404 take a toilet?",
+      "a": "No. The maker rates the 404 for gray wastewater from sinks and washing machines. A basement toilet needs a sewage pump or a macerating toilet system."
+    },
+    {
+      "q": "How often should a laundry drain pump be checked?",
+      "a": "The maker's manual lists the trap monthly, the float and check valve every quarter, and the basin once a year."
     }
   ],
   "source": {
@@ -61,18 +78,22 @@
   },
   "sources": [
     {
-      "name": "Liberty Pumps: sewage and ejector pumps",
-      "href": "https://libertypumps.com/products/sewage-pumps"
+      "name": "Liberty Pumps: Model 404 drain pump",
+      "href": "https://www.libertypumps.com/wholesale/product/model404/"
+    },
+    {
+      "name": "Liberty Pumps: installation manual for the Model 404 drain pump",
+      "href": "https://www.libertypumps.com/wholesale/wp-content/uploads/sites/3/7212000_EN.pdf"
     }
   ],
   "facts": [
     {
-      "claim": "Liberty 404 ejector pump lets the drain be pumped up to a main drain that is too high",
-      "source": "Instagram DOtC3LckXB_ caption"
+      "claim": "A basement living space had no way to run laundry drains to the main by gravity; a Liberty 404 ejector pump lifts the drain up to it",
+      "source": "Instagram DOtC3LckXB_ caption; src/jobs.json desc"
     },
     {
-      "claim": "Customer had a basement living space and did not want to keep walking to the 2nd floor to wash and dry clothes",
-      "source": "Instagram DOtC3LckXB_ caption"
+      "claim": "The customer no longer climbs two flights of stairs to do laundry",
+      "source": "Instagram DOtC3LckXB_ caption; src/jobs.json desc"
     },
     {
       "claim": "Photos show the ejector pump basin with white PVC discharge piping and a washer and dryer with vent run in the basement",
@@ -83,12 +104,24 @@
       "source": "src/jobs.json date"
     },
     {
-      "claim": "Sewage and ejector pumps lift waste water up to a higher drain",
-      "source": "https://libertypumps.com/products/sewage-pumps"
+      "claim": "Model 404 is a 1/3 hp compact drain pump, 1-1/2\" discharge, 3/8\" solids handling, for gray wastewater such as laundry tray sinks, bar sinks and washing machines",
+      "source": "https://www.libertypumps.com/wholesale/product/model404/"
     },
     {
-      "claim": "Ask a plumber whether an ejector pump fits your basement",
+      "claim": "Maker's steps: trap between fixture and pump, union then check valve above the pump, vent tied to a building vent, no cap, no air admittance valve, washer drains into a laundry tray sink rather than the pump; 115V on a 15-amp grounded outlet",
+      "source": "https://www.libertypumps.com/wholesale/wp-content/uploads/sites/3/7212000_EN.pdf"
+    },
+    {
+      "claim": "Maker's upkeep: trap monthly, float switch and check valve quarterly, basin yearly",
+      "source": "https://www.libertypumps.com/wholesale/wp-content/uploads/sites/3/7212000_EN.pdf"
+    },
+    {
+      "claim": "Ask a plumber whether an ejector pump fits your basement; check the plug and outlet before calling",
       "source": "general advice"
+    },
+    {
+      "claim": "Model 404 lets you install fixtures where gravity drain lines are not available",
+      "source": "https://www.libertypumps.com/wholesale/product/model404/"
     }
   ],
   "ownerAsset": "Shane's own account of this job (caption) and Shane's 2 photos of the pump basin and the basement laundry"

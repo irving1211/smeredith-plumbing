@@ -1,19 +1,19 @@
 {
   "slug": "indirect-water-heater-circulator-burned-out",
   "job": "boiler-circulator-and-indirect-zone",
-  "status": "draft",
+  "status": "live",
   "service": "indirect-water-heaters",
   "query": "indirect water heater not heating circulator pump",
   "short": "Indirect water heater circulator",
   "h1": "Indirect water heater not heating: a burned-out circulator pump",
   "metaTitle": "Indirect Water Heater Not Heating | S. Meredith",
   "description": "An indirect water heater stopped heating a customer's water properly after a steady drip burned out its circulator pump. Shane replaced the pump.",
-  "answer": "An indirect water heater stopped heating a customer's water properly because its circulator pump burned out. A steady drip from a purge draw-off on the heating zone led to the burnout. Shane replaced the circulator pump.",
+  "answer": "An indirect water heater stops heating when its circulator pump fails. On this job, a steady drip from a purge draw-off on the heating zone burned out the pump, and Shane replaced it. Check the zone for drips and the boiler pressure gauge when the tank runs lukewarm.",
   "sections": [
     {
       "h": "What happened on this job",
       "p": [
-        "The customer got a cold shower. The hot water was no longer heating adequately.",
+        "The hot water was no longer heating properly.",
         "The cause started with a steady drip out of a purge draw-off on the indirect water heater's heating zone. That drip led to the circulator pump burning out."
       ]
     },
@@ -37,6 +37,25 @@
       ]
     },
     {
+      "h": "How a drip can end in a dead circulator",
+      "p": [
+        "On this job, the steady drip burned out the pump. The steps in between are general, not from the job.",
+        "A circulator pump has water-lubricated bearings. Taco's instruction sheet says to fill the system before the pump runs and never to run it dry.",
+        "Taco also lists air in the system as a cause of a pump that will not run. The sheet calls such a pump air-bound.",
+        "A leak can let a loop lose water or take in air. Either one can leave a circulator without the water it needs to cool and lubricate itself."
+      ]
+    },
+    {
+      "h": "What to check when an indirect tank runs lukewarm",
+      "list": [
+        "Look at the boiler pressure gauge. A reading that keeps falling points to a leak.",
+        "Look at the zone piping for wet spots, rust stains or a drip at a purge valve or draw-off.",
+        "Listen near the circulator. A quiet pump on a call for hot water is worth a call to a plumber.",
+        "Check that the tank thermostat or aquastat is set to call for heat.",
+        "Do not run a circulator that you suspect is dry. Taco warns that permanent damage may result."
+      ]
+    },
+    {
       "h": "Drips on a heating system are worth checking",
       "p": [
         "Shane's own questions in the post are a good test. Is your boiler getting old? Do you have drips and leaks on your heating system that you have been putting off?",
@@ -48,29 +67,38 @@
   "faqs": [
     {
       "q": "Why would an indirect water heater stop heating?",
-      "a": "On this job the circulator pump had burned out, so the heating zone could not move heat to the tank. Other causes are possible, so it needs to be diagnosed."
+      "a": "On this job the circulator pump had burned out, so the zone could not move heat to the tank. Other causes are possible, such as a tank thermostat setting, so the system needs a diagnosis."
     },
     {
       "q": "Can a small drip on a heating system damage a pump?",
-      "a": "It did here. A steady drip from a purge draw-off on the zone led to the circulator pump burning out."
+      "a": "On this job it did. A steady drip from a purge draw-off on the zone led to the burnout. Taco says a circulator should never run dry."
     },
     {
       "q": "Was the whole indirect water heater replaced?",
       "a": "No. Shane replaced the circulator pump on the indirect zone."
+    },
+    {
+      "q": "How do I tell a failed circulator from a failed tank?",
+      "a": "On an indirect system, the boiler heats the tank through a zone. If the boiler fires and the zone pipe stays cool, the pump is one thing to check. A plumber can confirm the cause."
     }
   ],
   "source": {
     "label": "Shane's Instagram post about this job, August 2025",
     "href": "https://www.instagram.com/p/DNRaP0uxpC1/"
   },
-  "sources": [],
+  "sources": [
+    {
+      "name": "Taco: 0018e circulator instruction sheet (filling, purging, air-bound pump, never run dry)",
+      "href": "https://res.cloudinary.com/dzhpkjoqj/image/upload/Taco/SS_0018e_iSheet_102-565"
+    }
+  ],
   "facts": [
     {
       "claim": "A steady drip out of a purge draw-off on the indirect water heater heating zone led to the circulator pump burning out",
       "source": "Instagram DNRaP0uxpC1 caption"
     },
     {
-      "claim": "The customer got a cold shower and her water stopped heating adequately",
+      "claim": "The hot water stopped heating properly",
       "source": "Instagram DNRaP0uxpC1 caption"
     },
     {
@@ -87,6 +115,18 @@
     },
     {
       "claim": "An indirect water heater is a tank heated by the boiler; a circulator pump moves boiler water through its zone",
+      "source": "general advice"
+    },
+    {
+      "claim": "Circulator bearings are water lubricated; fill the system before running; never run the circulator dry",
+      "source": "https://res.cloudinary.com/dzhpkjoqj/image/upload/Taco/SS_0018e_iSheet_102-565"
+    },
+    {
+      "claim": "Air in the system can leave a circulator air-bound and not running",
+      "source": "https://res.cloudinary.com/dzhpkjoqj/image/upload/Taco/SS_0018e_iSheet_102-565"
+    },
+    {
+      "claim": "A falling boiler pressure reading points to a leak; check zone piping for wet spots",
       "source": "general advice"
     }
   ],
