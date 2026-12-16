@@ -10,6 +10,9 @@ const facebookUrl = 'https://www.facebook.com/people/S-Meredith-Plumbing-Heating
 const instagramUrl = 'https://www.instagram.com/s.meredith_plumbing_heating/';
 const builderInstagramUrl = 'https://www.instagram.com/icbizsystems/';
 const privacyPublished = isPrivacyPublished(import.meta.env);
+// The home page already links Heating and Commercial in its header, and must stay within 8 phone screens (e2e test),
+// so the "We work for" row shows on every other page.
+const isHome = Astro.url.pathname === base || Astro.url.pathname === `${base}index.html`;
 ---
 
 <footer class="site-footer on-dark">
@@ -30,6 +33,14 @@ const privacyPublished = isPrivacyPublished(import.meta.env);
       <a href={`${base}contact/`}>Contact</a>
       {privacyPublished && <a href={`${base}privacy/`}>Privacy</a>}
     </nav>
+    {!isHome && <nav class="footer-who" aria-label="Who we work for">
+      <span>We work for</span>
+      <a href={`${base}heating/`}>Homeowners</a>
+      <a href={`${base}services/apartment-building-plumbing/`}>Landlords and property managers</a>
+      <a href={`${base}services/restaurant-plumbing-grease-traps/`}>Restaurants</a>
+      <a href={`${base}services/laundromat-plumbing/`}>Laundromats</a>
+      <a href={`${base}services/new-construction-plumbing/`}>Builders and contractors</a>
+    </nav>}
     <div class="footer-contact">
       <a class="footer-phone" href={`tel:${phoneTel}`}>{phone}</a>
       <a href={`mailto:${publicEmail}`}>{publicEmail}</a>
@@ -48,6 +59,10 @@ const privacyPublished = isPrivacyPublished(import.meta.env);
      section keep the 3rem of breathing room. */
   :global(main:has(> .band.on-dark:last-child)) ~ .site-footer { margin-top: 0; border-top: 1px solid rgba(255, 255, 255, .16); }
   .footer-grid { display: grid; gap: 1.75rem; }
+  .footer-who { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1.5rem; font-size: .95rem; }
+  .footer-who span { grid-column: 1 / -1; font-size: .85rem; letter-spacing: .06em; text-transform: uppercase; color: rgba(255, 255, 255, .78); margin-bottom: .25rem; }
+  .footer-who a { display: flex; align-items: center; min-height: 44px; color: inherit; font-weight: 600; text-decoration: none; border-bottom: 1px solid rgba(255, 255, 255, .22); }
+  .footer-who a:hover { text-decoration: underline; }
   .footer-brand { display: flex; gap: .9rem; align-items: center; }
   .footer-brand p { margin: 0; line-height: 1.45; font-size: .95rem; }
   .footer-brand strong { display: block; font-family: var(--font-display); font-weight: 700; font-size: 1.5rem; letter-spacing: .01em; text-transform: uppercase; }

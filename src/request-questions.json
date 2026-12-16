@@ -285,6 +285,10 @@
               "label": "Apartment or multi-family building"
             },
             {
+              "id": "construction",
+              "label": "Construction or remodel (I am the contractor)"
+            },
+            {
               "id": "office-or-store",
               "label": "Office, store or other business"
             },

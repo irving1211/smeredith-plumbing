@@ -46,6 +46,9 @@ const HUBS: Record<string, { label: string; line: string; link: string }> = {
   commercial: { label: 'Commercial', line: 'Businesses and apartment buildings:', link: 'Commercial plumbing: restaurants, laundromats, apartment buildings →' },
 };
 const hub = extra.hub && HUBS[extra.hub] ? { id: extra.hub, ...HUBS[extra.hub] } : null;
+// Pages a landlord, manager, business owner or contractor also reads point to the commercial hub (2026-12-15 audience plan).
+const FOR_BUILDINGS = ['water-heater-replacement', 'boiler-replacement', 'boiler-service', 'steam-boiler-heating', 'gas-installation', 'new-construction-plumbing', 'kitchen-bath-remodels', 'emergency-plumbing', 'no-heat-emergency', 'electric-water-heaters', 'electric-boilers'];
+const buildingsLink = !hub || hub.id !== 'commercial' ? FOR_BUILDINGS.includes(service.slug) : false;
 const inHub = (s: typeof service) => Boolean(hub) && (s as Extra).hub === hub!.id;
 const relatedServices = services.filter((s) => s.slug !== service.slug).sort((a, b) => (extra.hub ? Number(inHub(b)) - Number(inHub(a)) : 0));
 const approvedTowns = TOWNS.map((t) => t.name);
@@ -140,7 +143,7 @@ const breadcrumb = {
       )}
 
       {extra.sections && extra.sections.map((sec) => (
-        <section class="prose-block">
+        <section class="prose-block" id={sec.h.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}>
           <h2>{sec.h}</h2>
           {sec.p.map((para) => <p>{linkify(para).map((p) => (typeof p === 'string' ? p : <a href={p.href} rel={p.external ? 'noopener' : undefined}>{p.text}</a>))}</p>)}
           {sec.list && <ul>{sec.list.map((li) => <li>{linkify(li).map((p) => (typeof p === 'string' ? p : <a href={p.href} rel={p.external ? 'noopener' : undefined}>{p.text}</a>))}</li>)}</ul>}
@@ -218,6 +221,7 @@ const breadcrumb = {
 
       <section class="related-services" id="related-services" aria-labelledby="related-services-h">
         {hub && <p class="hub-link">{hub.line} <a href={`${base}${hub.id}/`}>{hub.link}</a></p>}
+        {buildingsLink && <p class="hub-link">Own a building or a business, or need a plumber on your job site? <a href={`${base}commercial/`}>Commercial plumbing: landlords, managers, restaurants, laundromats, contractors →</a></p>}
         <h2 id="related-services-h">Related services</h2>
         <ul class="link-pills">
           {relatedServices.map((s) => <li><a href={`${base}services/${s.slug}/`}>{s.title}</a></li>)}

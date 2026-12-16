@@ -890,7 +890,7 @@
   {
     "slug": "new-construction-plumbing",
     "title": "New Construction Plumbing",
-    "seo_title": "New Construction Plumbing, Saugus MA | S. Meredith",
+    "seo_title": "New Construction Plumber for Builders & GCs, MA | S. Meredith",
     "h1": "Plumbing for new builds and additions — North Shore",
     "tagline": "Rough-in to finish. Inspected, signed off, ready to occupy.",
     "meta_desc": "New construction and addition plumbing from Saugus to Boston, from underground rough-in to final fixture set. Permitted and inspected. Call 781-820-4592.",
@@ -939,7 +939,22 @@
         "a": "Yes. Shane pulls the plumbing permit with the town and coordinates the rough and final inspections. If your general contractor already handles permits, tell Shane when you request the quote so nothing is done twice."
       }
     ],
-    "send_for_quote": "Send with your request: the plans, the town, your target dates, the general contractor's name and phone number, and whether the property has municipal water and sewer."
+    "send_for_quote": "Send with your request: the plans, the town, your target dates, the general contractor's name and phone number, and whether the property has municipal water and sewer.",
+    "sections": [
+      {
+        "h": "Working with general contractors and remodelers",
+        "p": [
+          "Shane works as the plumbing contractor for builders and remodelers, from a single bathroom to a new house or a commercial build-out."
+        ],
+        "list": [
+          "Send the plans, the schedule and the fixture list. Shane quotes from the scope.",
+          "He pulls the plumbing and gas permits with the town and books the rough and final inspections, unless you tell him the permits are already handled.",
+          "Tell him the dates for slab, framing, drywall and cabinets, so rough-in and trim-out land in the right week.",
+          "On big jobs he brings in extra hands who work with him.",
+          "For work inside a lived-in house, see {{kitchen-bath-remodels|kitchen and bath remodel plumbing}}. For restaurants, laundromats and apartment buildings, see {{/commercial/|commercial plumbing}}."
+        ]
+      }
+    ]
   },
   {
     "slug": "water-heater-repair",
@@ -1521,7 +1536,7 @@
     "service_id": "commercial-plumbing",
     "hub": "commercial",
     "title": "Apartment Building Plumbing & Heating",
-    "seo_title": "Apartment Building Plumber for Landlords, MA | S. Meredith",
+    "seo_title": "Apartment Building Plumber, Landlords & Managers | S. Meredith",
     "h1": "Plumbing and heating for apartment buildings, Saugus to Boston",
     "tagline": "For landlords, property managers and owners: water heaters, boilers and steam, repiping, turnovers and code fixes.",
     "meta_desc": "Apartment building plumbing and heating for landlords and managers, Saugus to Boston: water heaters, boilers, steam, repiping, code fixes. 781-820-4592.",
@@ -1581,6 +1596,19 @@
       }
     ],
     "sections": [
+      {
+        "h": "For property managers",
+        "p": [
+          "If you look after several buildings, you deal with one person. Shane is the owner and the master plumber, so the person you call is the person who does the work."
+        ],
+        "list": [
+          "Send the list of addresses once. Each new job then needs only the address and what is wrong.",
+          "Say how tenants are reached for access: you, a super, or Shane calling them directly.",
+          "No heat or no hot water for tenants comes first, 24/7.",
+          "Permit and inspection papers for each job are kept with the address, so you have them for the owner or the next inspection.",
+          "Bigger jobs, like a boiler room or a full repipe, get extra hands who work with Shane."
+        ]
+      },
       {
         "h": "What the state sanitary code asks of owners",
         "p": [

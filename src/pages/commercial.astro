@@ -22,6 +22,8 @@ const picker = [
   { name: 'Restaurant or commercial kitchen', note: 'Grease traps, floor drains, sinks, dishwasher and gas hookups, build-outs', href: svc('restaurant-plumbing-grease-traps'), slug: 'restaurant-plumbing-grease-traps' },
   { name: 'Laundromat', note: 'Water supply and drains for many machines, hot water, gas to dryers', href: svc('laundromat-plumbing'), slug: 'laundromat-plumbing' },
   { name: 'Apartment or multi-family building', note: 'For owners, landlords and property managers: water heaters, boilers, repiping', href: svc('apartment-building-plumbing'), slug: 'apartment-building-plumbing' },
+  { name: 'Property manager with several buildings', note: 'One contact for every address: heat, hot water, leaks, code write-ups', href: `${svc('apartment-building-plumbing')}#for-property-managers`, slug: 'apartment-building-plumbing' },
+  { name: 'General contractor or remodeler', note: 'Rough-in to finish, permits and inspections, extra hands on big jobs', href: svc('new-construction-plumbing'), slug: 'new-construction-plumbing' },
   { name: 'Gas line for equipment', note: 'Ranges, fryers, dryers, water heaters, boilers', href: svc('gas-installation'), slug: 'gas-installation' },
   { name: 'Building boiler or steam heat', note: 'Replacement, repair and steam systems in older buildings', href: svc('boiler-replacement'), slug: 'boiler-replacement' },
 ].filter((r) => has(r.slug));
@@ -115,10 +117,11 @@ const commercialJsonLd = {
         <section class="prose-block" id="built-for" aria-labelledby="fit-h">
           <h2 id="fit-h">Who this is for</h2>
           <ul>
-            <li>Restaurant, café and food business owners opening, remodeling or fixing a kitchen.</li>
-            <li>Laundromat owners adding machines, changing equipment or fixing hot water.</li>
-            <li>Owners, landlords and property managers of apartment and multi-family buildings.</li>
-            <li>General contractors who need a master plumber on a build-out.</li>
+            <li>Restaurant, café and food business owners opening, remodeling or fixing a kitchen: <a href={svc('restaurant-plumbing-grease-traps')}>restaurant plumbing and grease traps</a>.</li>
+            <li>Laundromat owners adding machines, changing equipment or fixing hot water: <a href={svc('laundromat-plumbing')}>laundromat plumbing</a>.</li>
+            <li>Owners and landlords of apartment and multi-family buildings: <a href={svc('apartment-building-plumbing')}>apartment building plumbing and heating</a>.</li>
+            <li>Property managers with several buildings: <a href={`${svc('apartment-building-plumbing')}#for-property-managers`}>one contact for every address</a>.</li>
+            <li>General contractors and remodelers who need a master plumber: <a href={svc('new-construction-plumbing')}>new builds, additions and build-outs</a>.</li>
           </ul>
         </section>
 
@@ -162,6 +165,7 @@ const commercialJsonLd = {
     .prose-block p, .prose-block li { color: var(--ink-soft); line-height: 1.65; }
     .prose-block ul, .prose-block ol { padding-left: 1.2rem; display: grid; gap: .45rem; margin: 0 0 1rem; }
     .prose-block strong { color: var(--ink); }
+    .prose-block a { color: var(--ink); font-weight: 600; text-decoration: underline; text-underline-offset: .18em; }
     .link-pills { list-style: none; padding: 0; margin: 1rem 0 0; display: flex; flex-wrap: wrap; gap: .6rem; }
     .link-pills a { display: inline-block; background: var(--paper-2); border: 1px solid var(--line); border-radius: var(--radius-md); padding: .55rem 1rem; font-weight: 600; font-size: .92rem; color: var(--ink); }
     .link-pills a:hover { border-color: var(--red); color: var(--red); opacity: 1; }
