@@ -7,12 +7,12 @@
     },
     "https://smeredithplumbing.com/heating/": {
       "firstAnnounced": "2026-12-09",
-      "lastAnnounced": "2026-12-09",
-      "indexnow": 202
+      "lastAnnounced": "2026-12-16",
+      "indexnow": 200
     },
     "https://smeredithplumbing.com/services/": {
       "firstAnnounced": "2026-12-09",
-      "lastAnnounced": "2026-12-09",
+      "lastAnnounced": "2026-12-16",
       "indexnow": 200
     },
     "https://smeredithplumbing.com/services/emergency-plumbing/": {
@@ -203,6 +203,36 @@
     "https://smeredithplumbing.com/work/saugus-saddle-valve-leak-under-sink/": {
       "firstAnnounced": "2026-12-09",
       "lastAnnounced": "2026-12-09",
+      "indexnow": 200
+    },
+    "https://smeredithplumbing.com/commercial/": {
+      "firstAnnounced": "2026-12-16",
+      "lastAnnounced": "2026-12-16",
+      "indexnow": 200
+    },
+    "https://smeredithplumbing.com/services/restaurant-plumbing-grease-traps/": {
+      "firstAnnounced": "2026-12-16",
+      "lastAnnounced": "2026-12-16",
+      "indexnow": 200
+    },
+    "https://smeredithplumbing.com/services/laundromat-plumbing/": {
+      "firstAnnounced": "2026-12-16",
+      "lastAnnounced": "2026-12-16",
+      "indexnow": 200
+    },
+    "https://smeredithplumbing.com/services/apartment-building-plumbing/": {
+      "firstAnnounced": "2026-12-16",
+      "lastAnnounced": "2026-12-16",
+      "indexnow": 200
+    },
+    "https://smeredithplumbing.com/services/electric-boilers/": {
+      "firstAnnounced": "2026-12-16",
+      "lastAnnounced": "2026-12-16",
+      "indexnow": 200
+    },
+    "https://smeredithplumbing.com/services/electric-water-heaters/": {
+      "firstAnnounced": "2026-12-16",
+      "lastAnnounced": "2026-12-16",
       "indexnow": 200
     }
   }
