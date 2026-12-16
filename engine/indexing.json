@@ -2,8 +2,8 @@
   "urls": {
     "https://smeredithplumbing.com/": {
       "firstAnnounced": "2026-12-09",
-      "lastAnnounced": "2026-12-09",
-      "indexnow": 202,
+      "lastAnnounced": "2026-12-16",
+      "indexnow": 200,
       "google": "not inspected one by one; site report 37 indexed, none flagged (all 6 days old)",
       "googleChecked": "2026-12-15"
     },
@@ -184,8 +184,8 @@
     },
     "https://smeredithplumbing.com/areas/stoneham/": {
       "firstAnnounced": "2026-12-09",
-      "lastAnnounced": "2026-12-09",
-      "indexnow": 202,
+      "lastAnnounced": "2026-12-16",
+      "indexnow": 200,
       "google": "not inspected one by one; site report 37 indexed, none flagged (all 6 days old)",
       "googleChecked": "2026-12-15"
     },
@@ -198,8 +198,8 @@
     },
     "https://smeredithplumbing.com/areas/somerville/": {
       "firstAnnounced": "2026-12-09",
-      "lastAnnounced": "2026-12-09",
-      "indexnow": 202,
+      "lastAnnounced": "2026-12-16",
+      "indexnow": 200,
       "google": "not inspected one by one; site report 37 indexed, none flagged (all 6 days old)",
       "googleChecked": "2026-12-15"
     },
@@ -233,8 +233,8 @@
     },
     "https://smeredithplumbing.com/service-area/": {
       "firstAnnounced": "2026-12-09",
-      "lastAnnounced": "2026-12-09",
-      "indexnow": 202,
+      "lastAnnounced": "2026-12-16",
+      "indexnow": 200,
       "google": "not inspected one by one; site report 37 indexed, none flagged (all 6 days old)",
       "googleChecked": "2026-12-15"
     },
@@ -323,6 +323,21 @@
       "indexnow": 200
     },
     "https://smeredithplumbing.com/work/revere-emergency-water-heater-replacement/": {
+      "firstAnnounced": "2026-12-16",
+      "lastAnnounced": "2026-12-16",
+      "indexnow": 200
+    },
+    "https://smeredithplumbing.com/work/indirect-water-heater-circulator-burned-out/": {
+      "firstAnnounced": "2026-12-16",
+      "lastAnnounced": "2026-12-16",
+      "indexnow": 200
+    },
+    "https://smeredithplumbing.com/work/somerville-two-family-remodel-plumbing/": {
+      "firstAnnounced": "2026-12-16",
+      "lastAnnounced": "2026-12-16",
+      "indexnow": 200
+    },
+    "https://smeredithplumbing.com/work/stoneham-second-floor-bathroom-addition/": {
       "firstAnnounced": "2026-12-16",
       "lastAnnounced": "2026-12-16",
       "indexnow": 200

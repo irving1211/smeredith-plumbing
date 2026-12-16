@@ -76,7 +76,8 @@
    "/services/water-heater-repair/",
    "/services/water-heater-replacement/",
    "/work/",
-   "/work/lynn-navien-combi-boiler-repair/"
+   "/work/lynn-navien-combi-boiler-repair/",
+   "/work/somerville-two-family-remodel-plumbing/"
   ],
   "jsonld": [
    "BreadcrumbList",
@@ -133,7 +134,8 @@
    "/services/sump-pump-ejector-pumps/",
    "/services/water-heater-repair/",
    "/services/water-heater-replacement/",
-   "/work/"
+   "/work/",
+   "/work/somerville-two-family-remodel-plumbing/"
   ],
   "jsonld": [
    "BreadcrumbList",
@@ -421,7 +423,8 @@
    "/services/water-heater-repair/",
    "/services/water-heater-replacement/",
    "/work/",
-   "/work/indirect-tank-ruptured-coil-relief-valve/"
+   "/work/indirect-tank-ruptured-coil-relief-valve/",
+   "/work/indirect-water-heater-circulator-burned-out/"
   ],
   "jsonld": [
    "BreadcrumbList",
@@ -651,7 +654,8 @@
    "/services/sump-pump-ejector-pumps/",
    "/services/water-heater-repair/",
    "/services/water-heater-replacement/",
-   "/work/"
+   "/work/",
+   "/work/somerville-two-family-remodel-plumbing/"
   ],
   "jsonld": [
    "BreadcrumbList",
@@ -708,7 +712,8 @@
    "/services/sump-pump-ejector-pumps/",
    "/services/water-heater-repair/",
    "/services/water-heater-replacement/",
-   "/work/"
+   "/work/",
+   "/work/stoneham-second-floor-bathroom-addition/"
   ],
   "jsonld": [
    "BreadcrumbList",
@@ -1253,6 +1258,7 @@
    "/services/water-heater-replacement/",
    "/work/",
    "/work/indirect-tank-ruptured-coil-relief-valve/",
+   "/work/indirect-water-heater-circulator-burned-out/",
    "/work/lynn-navien-combi-boiler-repair/"
   ],
   "jsonld": [
@@ -1670,6 +1676,7 @@
    "/services/water-heater-replacement/",
    "/work/",
    "/work/indirect-tank-ruptured-coil-relief-valve/",
+   "/work/indirect-water-heater-circulator-burned-out/",
    "/work/lynn-navien-combi-boiler-repair/"
   ],
   "jsonld": [
@@ -1909,7 +1916,9 @@
    "/services/sump-pump-ejector-pumps/",
    "/services/water-heater-repair/",
    "/services/water-heater-replacement/",
-   "/work/"
+   "/work/",
+   "/work/somerville-two-family-remodel-plumbing/",
+   "/work/stoneham-second-floor-bathroom-addition/"
   ],
   "jsonld": [
    "BreadcrumbList",
@@ -1969,6 +1978,7 @@
    "/services/water-heater-repair/",
    "/services/water-heater-replacement/",
    "/work/",
+   "/work/indirect-water-heater-circulator-burned-out/",
    "/work/lynn-navien-combi-boiler-repair/"
   ],
   "jsonld": [
@@ -2089,7 +2099,8 @@
    "/services/sump-pump-ejector-pumps/",
    "/services/water-heater-repair/",
    "/services/water-heater-replacement/",
-   "/work/"
+   "/work/",
+   "/work/indirect-water-heater-circulator-burned-out/"
   ],
   "jsonld": [
    "BreadcrumbList",
@@ -2208,7 +2219,8 @@
    "/services/sump-pump-ejector-pumps/",
    "/services/water-heater-repair/",
    "/services/water-heater-replacement/",
-   "/work/"
+   "/work/",
+   "/work/indirect-water-heater-circulator-burned-out/"
   ],
   "jsonld": [
    "BreadcrumbList",
@@ -2507,10 +2519,13 @@
    "/services/water-heater-replacement/",
    "/work/",
    "/work/indirect-tank-ruptured-coil-relief-valve/",
+   "/work/indirect-water-heater-circulator-burned-out/",
    "/work/lynn-navien-combi-boiler-repair/",
    "/work/lynn-new-home-plumbing-upgrades/",
    "/work/revere-emergency-water-heater-replacement/",
-   "/work/saugus-saddle-valve-leak-under-sink/"
+   "/work/saugus-saddle-valve-leak-under-sink/",
+   "/work/somerville-two-family-remodel-plumbing/",
+   "/work/stoneham-second-floor-bathroom-addition/"
   ],
   "jsonld": [
    "BreadcrumbList",
@@ -2541,9 +2556,47 @@
    "/services/new-construction-plumbing/",
    "/services/restaurant-plumbing-grease-traps/",
    "/work/",
+   "/work/indirect-water-heater-circulator-burned-out/",
    "/work/lynn-navien-combi-boiler-repair/",
    "/work/lynn-new-home-plumbing-upgrades/",
    "/work/revere-emergency-water-heater-replacement/"
+  ],
+  "jsonld": [
+   "BreadcrumbList",
+   "FAQPage",
+   "Plumber",
+   "WebPage"
+  ]
+ },
+ "work/indirect-water-heater-circulator-burned-out/": {
+  "title": "Indirect Water Heater Not Heating | S. Meredith",
+  "description": "An indirect water heater stopped heating a customer's water properly after a steady drip burned out its circulator pump. Shane replaced the pump.",
+  "canonical": "https://smeredithplumbing.com/work/indirect-water-heater-circulator-burned-out/",
+  "robots": null,
+  "h1": "Indirect water heater not heating: a burned-out circulator pump",
+  "links": [
+   "/",
+   "/about/",
+   "/commercial/",
+   "/contact/",
+   "/heating/",
+   "/images/jobs/boiler-circulator-and-indirect-zone/shot-1-900.webp",
+   "/images/jobs/boiler-circulator-and-indirect-zone/shot-2-900.webp",
+   "/images/jobs/boiler-circulator-and-indirect-zone/shot-3-900.webp",
+   "/privacy/",
+   "/service-area/",
+   "/services/",
+   "/services/apartment-building-plumbing/",
+   "/services/indirect-water-heaters/",
+   "/services/laundromat-plumbing/",
+   "/services/leak-and-pipe-repair/",
+   "/services/new-construction-plumbing/",
+   "/services/restaurant-plumbing-grease-traps/",
+   "/work/",
+   "/work/indirect-tank-ruptured-coil-relief-valve/",
+   "/work/lynn-navien-combi-boiler-repair/",
+   "/work/lynn-new-home-plumbing-upgrades/",
+   "/work/saugus-saddle-valve-leak-under-sink/"
   ],
   "jsonld": [
    "BreadcrumbList",
@@ -2578,6 +2631,7 @@
    "/services/restaurant-plumbing-grease-traps/",
    "/work/",
    "/work/indirect-tank-ruptured-coil-relief-valve/",
+   "/work/indirect-water-heater-circulator-burned-out/",
    "/work/lynn-new-home-plumbing-upgrades/",
    "/work/revere-emergency-water-heater-replacement/"
   ],
@@ -2611,12 +2665,14 @@
    "/services/apartment-building-plumbing/",
    "/services/general-plumbing/",
    "/services/laundromat-plumbing/",
+   "/services/leak-and-pipe-repair/",
    "/services/new-construction-plumbing/",
    "/services/restaurant-plumbing-grease-traps/",
    "/work/",
    "/work/indirect-tank-ruptured-coil-relief-valve/",
+   "/work/indirect-water-heater-circulator-burned-out/",
    "/work/lynn-navien-combi-boiler-repair/",
-   "/work/revere-emergency-water-heater-replacement/"
+   "/work/saugus-saddle-valve-leak-under-sink/"
   ],
   "jsonld": [
    "BreadcrumbList",
@@ -2644,12 +2700,14 @@
    "/service-area/",
    "/services/",
    "/services/apartment-building-plumbing/",
+   "/services/emergency-plumbing/",
    "/services/laundromat-plumbing/",
    "/services/new-construction-plumbing/",
    "/services/restaurant-plumbing-grease-traps/",
    "/services/water-heater-replacement/",
    "/work/",
    "/work/indirect-tank-ruptured-coil-relief-valve/",
+   "/work/indirect-water-heater-circulator-burned-out/",
    "/work/lynn-navien-combi-boiler-repair/",
    "/work/lynn-new-home-plumbing-upgrades/"
   ],
@@ -2685,8 +2743,85 @@
    "/services/restaurant-plumbing-grease-traps/",
    "/work/",
    "/work/indirect-tank-ruptured-coil-relief-valve/",
+   "/work/indirect-water-heater-circulator-burned-out/",
    "/work/lynn-navien-combi-boiler-repair/",
    "/work/lynn-new-home-plumbing-upgrades/"
+  ],
+  "jsonld": [
+   "BreadcrumbList",
+   "FAQPage",
+   "Plumber",
+   "WebPage"
+  ]
+ },
+ "work/somerville-two-family-remodel-plumbing/": {
+  "title": "Two-Family Remodel Plumbing in Somerville, MA | S. Meredith",
+  "description": "First-floor remodel of a Somerville two-family: 2 wet-vented baths, an individually vented kitchen and laundry, an upsized water main, a new water heater.",
+  "canonical": "https://smeredithplumbing.com/work/somerville-two-family-remodel-plumbing/",
+  "robots": null,
+  "h1": "Remodel plumbing in a Somerville two-family: 2 baths, kitchen and laundry",
+  "links": [
+   "/",
+   "/about/",
+   "/areas/somerville/",
+   "/commercial/",
+   "/contact/",
+   "/heating/",
+   "/images/jobs/somerville-two-family-remodel-rough-in/shot-1-900.webp",
+   "/images/jobs/somerville-two-family-remodel-rough-in/shot-2-900.webp",
+   "/images/jobs/somerville-two-family-remodel-rough-in/shot-3-900.webp",
+   "/images/jobs/somerville-two-family-remodel-rough-in/shot-4-900.webp",
+   "/privacy/",
+   "/service-area/",
+   "/services/",
+   "/services/apartment-building-plumbing/",
+   "/services/kitchen-bath-remodels/",
+   "/services/laundromat-plumbing/",
+   "/services/new-construction-plumbing/",
+   "/services/restaurant-plumbing-grease-traps/",
+   "/work/",
+   "/work/indirect-tank-ruptured-coil-relief-valve/",
+   "/work/lynn-navien-combi-boiler-repair/",
+   "/work/lynn-new-home-plumbing-upgrades/",
+   "/work/stoneham-second-floor-bathroom-addition/"
+  ],
+  "jsonld": [
+   "BreadcrumbList",
+   "FAQPage",
+   "Plumber",
+   "WebPage"
+  ]
+ },
+ "work/stoneham-second-floor-bathroom-addition/": {
+  "title": "Second-Floor Bathroom Addition in Stoneham | S. Meredith",
+  "description": "A Stoneham second-floor remodel got a new full bathroom and stack from the basement, a new laundry stack, and a repiped kitchen.",
+  "canonical": "https://smeredithplumbing.com/work/stoneham-second-floor-bathroom-addition/",
+  "robots": null,
+  "h1": "Second-floor bathroom addition plumbing in Stoneham, MA",
+  "links": [
+   "/",
+   "/about/",
+   "/areas/stoneham/",
+   "/commercial/",
+   "/contact/",
+   "/heating/",
+   "/images/jobs/stoneham-second-floor-remodel/shot-1-900.webp",
+   "/images/jobs/stoneham-second-floor-remodel/shot-2-900.webp",
+   "/images/jobs/stoneham-second-floor-remodel/shot-3-900.webp",
+   "/images/jobs/stoneham-second-floor-remodel/shot-4-900.webp",
+   "/privacy/",
+   "/service-area/",
+   "/services/",
+   "/services/apartment-building-plumbing/",
+   "/services/kitchen-bath-remodels/",
+   "/services/laundromat-plumbing/",
+   "/services/new-construction-plumbing/",
+   "/services/restaurant-plumbing-grease-traps/",
+   "/work/",
+   "/work/indirect-tank-ruptured-coil-relief-valve/",
+   "/work/lynn-navien-combi-boiler-repair/",
+   "/work/lynn-new-home-plumbing-upgrades/",
+   "/work/somerville-two-family-remodel-plumbing/"
   ],
   "jsonld": [
    "BreadcrumbList",

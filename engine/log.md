@@ -67,3 +67,13 @@ One block per run, newest last.
 - IndexNow 200 for 7 URLs. Search Console: "URL is not on Google" for both; Request indexing accepted for both.
 - Why now: "plumber revere ma" is at position 12.1, the closest town to page 1 (vault seo/2026-12-5x-search-plan.md).
 - Google post drafts: vault google-posts/2026-12-15/posts-2-stories.md (post Lynn first, Revere 2 or 3 days later).
+
+## 2026-12-16 (session, Irving): job pages without waiting on Shane + internal links
+
+- Irving: write the stuck job pages from what we know plus researched general detail, no waiting on Shane.
+- 10 waiting drafts rewritten with sourced general sections (248 CMR, Taco, Liberty, InSinkErator, ENERGY STAR, Watts). Job facts only from the jobs.json desc; nothing invented.
+- os-reviewer, 2 rounds: live at 90+: somerville-two-family-remodel-plumbing 90.5, stoneham-second-floor-bathroom-addition 91.6, indirect-water-heater-circulator-burned-out 90.5. 7 stay draft at 82-87 (topics.json status draft, review notes).
+- Links: job pages link related stories first, tag services and /service-area/; town pages link /service-area/ (hub body inlinks 1 -> 20). Home job-stories line dropped: home must stay within 8 phone screens.
+- Sitemap lastmod (scripts/lastmod.mjs) shipped earlier today.
+- Ship: d29ced7c; 176 + 115 + 28 tests pass; announce re-run by hand (Git Bash turned "/" into a path; use MSYS_NO_PATHCONV=1 or pass the home URL some other way). IndexNow 200 for 10 URLs.
+- 19 photo-only jobs still need town + problem + fix from Shane (one line each). Not written: no facts to write from.
