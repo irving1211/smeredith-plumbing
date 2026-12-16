@@ -159,11 +159,18 @@ test('utility pages are noindex and excluded from the sitemap', () => {
   }
 });
 
-test('sitemap lists exactly the indexable URLs with no fabricated lastmod', () => {
+test('sitemap lists exactly the indexable URLs; lastmod only from src/lastmod.json, never a build date', () => {
   const xml = readFileSync(join(dist, 'sitemap.xml'), 'utf8');
   const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]).sort();
   assert.deepEqual(locs, INDEXABLE.map((p) => `${ORIGIN}${p}`).sort());
-  assert.doesNotMatch(xml, /<lastmod>/);
+  const known = JSON.parse(readFileSync(new URL('../src/lastmod.json', import.meta.url), 'utf8'));
+  for (const m of xml.matchAll(/<loc>https?:\/\/[^/<]+(\/[^<]*)<\/loc>\n(?:    <lastmod>([^<]+)<\/lastmod>\n)?/g)) {
+    const want = known[new URL(`${ORIGIN}${m[1]}`).pathname]?.date ?? undefined;
+    assert.equal(m[2], want, `lastmod for ${m[1]}`);
+    if (m[2]) assert.match(m[2], /^\d{4}-\d{2}-\d{2}$/);
+  }
+  const dates = [...xml.matchAll(/<lastmod>([^<]+)/g)].map((m) => m[1]);
+  assert.ok(new Set(dates).size !== 1 || dates.length < 10, 'lastmod looks like one build date on every page');
   const robots = readFileSync(join(dist, 'robots.txt'), 'utf8');
   assert.match(robots, /Sitemap: https:\/\/smeredithplumbing\.com\/sitemap\.xml/);
 });

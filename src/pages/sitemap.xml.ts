@@ -3,9 +3,13 @@ import services from '../services.json';
 import areas from '../areas.json';
 import { isPrivacyPublished } from '../lib/privacy.js';
 import { liveStories } from '../lib/stories.js';
+import lastmod from '../lastmod.json';
 
-// Indexable pages only. Utility pages (thank-you, 404) are excluded. No <lastmod>:
-// a build date is not a content-change date, and a fabricated lastmod gets ignored.
+// Indexable pages only. Utility pages (thank-you, 404) are excluded.
+// <lastmod> is the date the page's own content last changed (scripts/lastmod.mjs fingerprints <main> text,
+// links and JSON-LD; header, footer and build hashes do not count). Pages with no known date get none.
+// Google uses lastmod only when accurate and ignores priority/changefreq (GCRAWL-295); Bing re-crawls by it (BING-003).
+const dateFor = (loc: string): string | null => (lastmod as Record<string, { date: string | null }>)[new URL(loc).pathname]?.date ?? null;
 export const GET: APIRoute = ({ site }) => {
   const base = (import.meta.env.BASE_URL || '/').replace(/\/$/, '');
   const origin = (site?.toString() || 'https://smeredithplumbing.com').replace(/\/$/, '');
@@ -41,7 +45,7 @@ export const GET: APIRoute = ({ site }) => {
     urls
       .map(
         (u) =>
-          `  <url>\n    <loc>${u.loc}</loc>\n    <changefreq>${u.changefreq}</changefreq>\n    <priority>${u.priority}</priority>\n  </url>`,
+          `  <url>\n    <loc>${u.loc}</loc>\n${dateFor(u.loc) ? `    <lastmod>${dateFor(u.loc)}</lastmod>\n` : ''}    <changefreq>${u.changefreq}</changefreq>\n    <priority>${u.priority}</priority>\n  </url>`,
       )
       .join('\n') +
     `\n</urlset>\n`;

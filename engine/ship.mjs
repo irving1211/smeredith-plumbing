@@ -8,6 +8,9 @@ const SKILL = 'C:/Users/Irving/.agents/skills/local-seo-growth-loop/scripts';
 const run = (cmd) => { console.log(`\n$ ${cmd}`); execSync(cmd, { stdio: 'inherit' }); };
 const changed = process.argv.slice(2).join(' ');
 
+// Date pages whose own content changed (sitemap <lastmod>), then test the build that will ship.
+run('npm run build');
+run('node scripts/lastmod.mjs');
 run('npm run test:all');
 run('npx wrangler pages deploy dist --project-name smeredithplumbing --branch main --commit-dirty=true');
 // Cloudflare needs a little time to serve a fresh deploy everywhere: announce right away
