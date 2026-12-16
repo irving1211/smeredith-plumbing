@@ -54,6 +54,7 @@
     },
     {
       "h": "What to check around the meter",
+      "p": [],
       "list": [
         "The code requires a full-port main control valve on the house side of the water meter.",
         "That valve must be at least as large as the water service pipe.",
@@ -63,6 +64,7 @@
     },
     {
       "h": "Steps to add a half bath",
+      "p": [],
       "list": [
         "Have the plumber check the existing drains and vents first. Fix any venting that is not legal.",
         "Count the fixtures the main must feed, and read the pipe size from the code table.",
