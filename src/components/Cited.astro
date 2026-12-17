@@ -5,3 +5,6 @@ const { text } = Astro.props as { text: string };
 const parts = citeParts(text);
 ---
 {parts.map((p) => p.cite ? <>(<a class="cmr" href={p.href} rel="noopener" title="Read this section of the Massachusetts plumbing code">{p.cite}</a>)</> : p.text)}
+<style>
+  a.cmr { color: var(--ink); font-size: .9em; text-decoration: underline dotted; text-underline-offset: .18em; white-space: nowrap; }
+</style>
