@@ -61,8 +61,8 @@
       "why": "no-heat season. Caption: piped and wired in one shot, heat by end of day. Do not copy 'guaranteed'. No town.",
       "post": "see posts.json: 'Emergency Saturday boiler replacement'",
       "slug": "emergency-saturday-boiler-replacement",
-      "review": "2026-12-16 rewrite with sourced general sections (Irving: write without waiting on Shane, no invented job facts); os-reviewer 2 rounds: 83.8 (truth 85; loose-ends fix applied after)",
-      "ask": "Ask Shane: boiler brand/size, the old boiler, and how long the install took. (optional now: page is a draft at 82-87; an answer would lift it past 90)",
+      "review": "2026-12-16 rewrite with sourced general sections (Irving: write without waiting on Shane, no invented job facts); os-reviewer 2 rounds: 83.8 (truth 85; loose-ends fix applied after) | 2026-12-16 round 2: 81.0 (truth 92). Held: thin post.",
+      "ask": "Ask Shane: which loose ends were left after the Saturday install, and when did he come back to finish them? What failed on the old boiler? One line each lifts the page.",
       "askedAt": "2026-12-15"
     },
     {
@@ -92,14 +92,15 @@
     {
       "kind": "story",
       "job": "ejector-pump-swap",
-      "status": "draft",
+      "status": "live",
       "query": "bathroom ejector pump replacement sewage backup",
       "why": "caption: seized motor + leak where the drain met the basin, backed up sewer. No town.",
       "post": "see posts.json: 'Swapped out this old bathroom ejector pump'",
       "slug": "bathroom-ejector-pump-replacement-sewage-leak",
-      "review": "2026-12-16 rewrite with sourced general sections (Irving: write without waiting on Shane, no invented job facts); os-reviewer 2 rounds: 85",
+      "review": "2026-12-16 rewrite with sourced general sections (Irving: write without waiting on Shane, no invented job facts); os-reviewer 2 rounds: 85 | 2026-12-16 round 2 after code cites + photo facts: 88.1 (truth 95). Published under 90 on Irving's OK (\"publish them as the best we can\"); truth at or above 90.",
       "ask": "Ask Shane: how the customer noticed the problem, and how old the old pump was. (optional now: page is a draft at 82-87; an answer would lift it past 90)",
-      "askedAt": "2026-12-15"
+      "askedAt": "2026-12-15",
+      "liveAt": "2026-12-16"
     },
     {
       "kind": "story",
@@ -115,14 +116,15 @@
     {
       "kind": "story",
       "job": "heat-pump-and-50-gallon-water-heaters",
-      "status": "draft",
+      "status": "live",
       "query": "gas water heater to heat pump water heater conversion",
       "why": "caption: natural gas heater converted to a hybrid heat pump water heater. Check Mass Save facts before any rebate line; cite or drop.",
       "post": "see posts.json: 'A few jobs from a busy week'",
       "slug": "gas-to-heat-pump-water-heater-conversion",
-      "review": "2026-12-16 rewrite with sourced general sections (Irving: write without waiting on Shane, no invented job facts); os-reviewer 2 rounds: 85",
+      "review": "2026-12-16 rewrite with sourced general sections (Irving: write without waiting on Shane, no invented job facts); os-reviewer 2 rounds: 85 | 2026-12-16 round 2 after code cites + photo facts: 88.5 (truth 92). Published under 90 on Irving's OK (\"publish them as the best we can\"); truth at or above 90.",
       "ask": "Thin: the post gives no conversion detail. Ask Shane: why the customer switched, tank size, venting/drain changes. Otherwise park. (optional now: page is a draft at 82-87; an answer would lift it past 90)",
-      "askedAt": "2026-12-15"
+      "askedAt": "2026-12-15",
+      "liveAt": "2026-12-16"
     },
     {
       "kind": "story",
@@ -138,35 +140,38 @@
     {
       "kind": "story",
       "job": "ejector-pump-basement-laundry",
-      "status": "draft",
+      "status": "live",
       "query": "basement laundry ejector pump liberty 404",
       "why": "caption explains why: laundry in the basement below the main drain.",
       "post": "see posts.json: 'Sick of walking up 2 flights of stairs'",
       "slug": "basement-laundry-ejector-pump",
-      "review": "2026-12-16 rewrite with sourced general sections (Irving: write without waiting on Shane, no invented job facts); os-reviewer 2 rounds: 86",
-      "ask": "Ask Shane: how far the pump lifts to the main drain. (optional now: page is a draft at 82-87; an answer would lift it past 90)"
+      "review": "2026-12-16 rewrite with sourced general sections (Irving: write without waiting on Shane, no invented job facts); os-reviewer 2 rounds: 86 | 2026-12-16 round 2 after code cites + photo facts: 88.5 (truth 94). Published under 90 on Irving's OK (\"publish them as the best we can\"); truth at or above 90.",
+      "ask": "Ask Shane: how far the pump lifts to the main drain. (optional now: page is a draft at 82-87; an answer would lift it past 90)",
+      "liveAt": "2026-12-16"
     },
     {
       "kind": "story",
       "job": "saugus-half-bath-and-water-main",
       "slug": "saugus-half-bath-water-main-upgrade",
-      "status": "draft",
+      "status": "live",
       "query": "add half bathroom first floor saugus ma",
       "why": "added 2026-12-09: detailed post (half bath, illegally vented laundry/kitchen fixed, meter raised, main upsized to 3/4in, manifold).",
       "post": "https://www.instagram.com/p/DNBfhIpvqzO/",
-      "review": "2026-12-16 rewrite with sourced general sections (Irving: write without waiting on Shane, no invented job facts); os-reviewer 2 rounds: 86.8 (truth 88; answer fix applied after)",
-      "ask": "Ask Shane: what was illegal about the old laundry and kitchen venting. (optional now: page is a draft at 82-87; an answer would lift it past 90)"
+      "review": "2026-12-16 rewrite with sourced general sections (Irving: write without waiting on Shane, no invented job facts); os-reviewer 2 rounds: 86.8 (truth 88; answer fix applied after) | 2026-12-16 round 2 after code cites + photo facts: 86.7 (truth 94). Published under 90 on Irving's OK (\"publish them as the best we can\"); truth at or above 90.",
+      "ask": "Ask Shane: what was illegal about the old laundry and kitchen venting. (optional now: page is a draft at 82-87; an answer would lift it past 90)",
+      "liveAt": "2026-12-16"
     },
     {
       "kind": "story",
       "job": "saugus-kitchen-sink-and-laundry-valves",
       "slug": "saugus-kitchen-sink-disposal-repair",
-      "status": "draft",
+      "status": "live",
       "query": "kitchen sink strainer and garbage disposal repair saugus ma",
       "why": "added 2026-12-09: detailed repeat-customer service post.",
       "post": "https://www.instagram.com/p/DNJp2C-Pemy/",
-      "review": "2026-12-16 rewrite with sourced general sections (Irving: write without waiting on Shane, no invented job facts); os-reviewer 2 rounds: 83",
-      "ask": "Ask Shane: what was wrong with the disposal, and repair or replace. (optional now: page is a draft at 82-87; an answer would lift it past 90)"
+      "review": "2026-12-16 rewrite with sourced general sections (Irving: write without waiting on Shane, no invented job facts); os-reviewer 2 rounds: 83 | 2026-12-16 round 2 after code cites + photo facts: 86.4 (truth 90). Published under 90 on Irving's OK (\"publish them as the best we can\"); truth at or above 90.",
+      "ask": "Ask Shane: what was wrong with the disposal, and repair or replace. (optional now: page is a draft at 82-87; an answer would lift it past 90)",
+      "liveAt": "2026-12-16"
     },
     {
       "kind": "story",

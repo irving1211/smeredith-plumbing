@@ -1,7 +1,7 @@
 {
   "slug": "gas-to-heat-pump-water-heater-conversion",
   "job": "heat-pump-and-50-gallon-water-heaters",
-  "status": "draft",
+  "status": "live",
   "service": "water-heater-replacement",
   "query": "gas water heater to heat pump water heater",
   "short": "Gas to heat pump water heater",
@@ -13,15 +13,15 @@
     {
       "h": "The conversion on this job",
       "p": [
-        "Shane converted a natural gas water heater to a hybrid heat pump water heater in August 2026. The photo shows a Rheem Performance hybrid unit with copper piping, a small white expansion tank on its piping and a grille in the wall beside it."
+        "Shane posted this job in August 2026: a natural gas water heater converted to a hybrid heat pump water heater. The photo shows a Rheem Performance hybrid unit with copper piping, a small white expansion tank on its piping and a grille in the wall beside it."
       ]
     },
     {
       "h": "What a heat pump water heater needs that gas does not",
       "p": [
         "These points are general and come from ENERGY STAR's installation guide. Your manual for the exact model controls.",
-        "Air. The unit pulls heat from room air. Manufacturers typically require 450 or 700 cubic feet of free air space. An 8-foot by 12-foot room with an 8-foot ceiling is big enough.",
-        "Cold. Intake air below about 40°F triggers the electric elements and cuts efficiency. A garage or laundry room can work if it stays above 40°F.",
+        "Air. The unit pulls heat from room air. Manufacturers typically require 450 or 700 cubic feet of free air space. ENERGY STAR gives this example: an 8-foot by 12-foot room with an 8-foot ceiling has enough air.",
+        "Cold. Intake air below about 40°F triggers the electric elements and cuts efficiency. A garage or laundry room can work if the intake air stays above about 40°F. In a cold garage, ask first.",
         "Power. ENERGY STAR's guide for new homes calls for a 208/240-volt circuit and 30-amp panel service. Some 240-volt models run on a 15-amp breaker and have a smaller backup element.",
         "Drain. The unit makes condensate that must drain away."
       ]
@@ -31,7 +31,7 @@
       "list": [
         "Pick a drain: floor drain, laundry sink, standpipe or utility sink.",
         "Run the line so gravity carries water down. No section sits higher than the unit's discharge port.",
-        "Do not connect the line straight to drain-waste-vent piping. Massachusetts code sends clear water waste from air conditioning equipment, drip pans and similar devices through an air gap or air-break [248 CMR 10.12(1)(e)].",
+        "ENERGY STAR says not to connect the line straight to drain-waste-vent piping. In Massachusetts, clear water waste from air conditioning equipment, drip pans and similar devices goes through an indirect waste with an air gap or air-break [248 CMR 10.12(1)(e)]. Ask your plumber which drain your inspector accepts.",
         "If no gravity drain is possible, use a condensate pump."
       ],
       "p": [
@@ -47,15 +47,15 @@
         "A T&P relief valve on the tank, with its discharge pipe run full size, with no shut-off, to a fixture or to within 12 inches of the floor [248 CMR 10.14(6)(f)].",
         "A drain valve at the lowest point of the tank [248 CMR 10.14(6)(b)].",
         "No check valve on the cold supply. A properly sized thermal expansion tank may be added [248 CMR 10.14(6)(c)]. The photo shows a small expansion tank on this one.",
-        "If the heater sits above a finished room, a safe waste pan goes under it [248 CMR 10.12(1)(f)]."
+        "If the heater holds 6 gallons or more and sits above an occupied space, a safe waste pan goes under it [248 CMR 10.12(1)(f)]."
       ]
     },
     {
       "h": "What changes in daily use",
       "p": [
-        "The unit blows out cooled air, so avoid a spot next to bedrooms. It runs a fan and compressor, and ENERGY STAR sets 55 dBA as its sound limit for units in living space.",
+        "The unit blows out cooled air, so avoid a spot next to bedrooms. It runs a fan and compressor, and the ENERGY STAR NextGen program sets 55 dBA as its maximum for units in occupiable space.",
         "Clean the air filter every 6 to 12 months. Clean the condensate line once a year. Standing water in the pan can mean a clogged line.",
-        "Hybrid mode uses the heat pump first and electric elements when demand is high. Heat pump only mode saves more but recovers slowly.",
+        "Hybrid mode uses the heat pump first and electric elements when demand is high.",
         "Ask your plumber what happens to the old gas line and flue, and who handles each step."
       ]
     },

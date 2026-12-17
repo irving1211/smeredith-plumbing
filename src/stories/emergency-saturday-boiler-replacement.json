@@ -5,23 +5,16 @@
   "service": "boiler-replacement",
   "query": "emergency boiler replacement no heat weekend",
   "short": "Saturday emergency boiler replacement",
-  "h1": "Emergency boiler replacement on a Saturday: piped and wired in one shot",
+  "h1": "Emergency boiler replacement on a Saturday: heat first",
   "metaTitle": "Emergency Boiler Replacement on a Saturday | S. Meredith",
-  "description": "A customer needed heat for cool fall nights, so Shane replaced the boiler on a Saturday, piping and wiring the new boiler in one shot.",
-  "answer": "On this Saturday job, the customer needed heat for cool fall nights, so the new boiler was piped and wired first. A few loose ends were left to button up afterwards. On any rushed replacement, ask for the list of what is left, in writing.",
+  "description": "A customer needed heat for cool fall nights, so Shane replaced the boiler on a Saturday, and piping and wiring the new boiler was the priority.",
+  "answer": "On this Saturday job, the customer needed heat for cool fall nights, so the new boiler was piped and wired as the priority. A few loose ends were left to button up afterwards. On any rushed replacement, ask for the list of what is left, in writing.",
   "sections": [
     {
       "h": "What happened on this job",
       "p": [
-        "Shane called this an emergency Saturday boiler replacement. The customer needed heat for cool fall nights.",
-        "So heat was the priority. The new boiler was piped and wired in one shot."
-      ]
-    },
-    {
-      "h": "What was left for later",
-      "p": [
-        "A few loose ends were left to button up afterwards.",
-        "The new boiler went in first."
+        "This was a Saturday boiler replacement. The customer needed heat for cool fall nights.",
+        "So heat was the priority."
       ]
     },
     {
@@ -30,7 +23,7 @@
         "The old red boiler and its piping before the replacement.",
         "The new blue boiler with fresh copper piping and an expansion tank.",
         "A close view of the new boiler piping.",
-        "Two circulator pumps on the new piping, and the expansion tank hung below the boiler piping."
+        "Two circulator pumps on the new piping, and the expansion tank below the boiler piping."
       ],
       "p": [
         "Shane posted this job in October 2025."
@@ -69,23 +62,16 @@
       "p": [
         "These checks are general. They take a few minutes and can save a service call."
       ]
-    },
-    {
-      "h": "Before the next cold snap",
-      "p": [
-        "Checking an old boiler in early fall can avoid a rushed Saturday. Look for leaks, rust at the piping and a pressure gauge that is not steady.",
-        "A boiler that is already failing can leave you choosing a unit in a hurry."
-      ]
     }
   ],
   "faqs": [
     {
       "q": "What did Shane do on this Saturday boiler job?",
-      "a": "Shane replaced the boiler. Shane piped and wired the new boiler in one shot because the customer needed heat."
+      "a": "Shane replaced the boiler on a Saturday. Because the customer needed heat, piping and wiring the new boiler was the priority."
     },
     {
-      "q": "Was everything finished that day?",
-      "a": "No. A few loose ends were left to button up afterwards."
+      "q": "Was everything finished on the first visit?",
+      "a": "A few loose ends were left to button up afterwards."
     },
     {
       "q": "What does an expansion tank do on a new boiler?",
@@ -108,7 +94,7 @@
   ],
   "facts": [
     {
-      "claim": "Emergency Saturday boiler replacement, piped and wired in one shot",
+      "claim": "Emergency Saturday boiler replacement, piped and wired as the priority",
       "source": "Instagram DPaCfN5kUMI caption"
     },
     {
@@ -144,7 +130,7 @@
       "source": "general advice"
     },
     {
-      "claim": "Photos show two circulator pumps on the new piping and the expansion tank hung below the boiler piping",
+      "claim": "Photos show two circulator pumps on the new piping and the expansion tank below the boiler piping",
       "source": "photos shot-2, shot-3"
     },
     {

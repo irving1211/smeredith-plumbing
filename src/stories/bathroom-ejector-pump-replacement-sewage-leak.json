@@ -1,7 +1,7 @@
 {
   "slug": "bathroom-ejector-pump-replacement-sewage-leak",
   "job": "ejector-pump-swap",
-  "status": "draft",
+  "status": "live",
   "service": "sump-pump-ejector-pumps",
   "query": "bathroom ejector pump replacement sewage leak",
   "short": "Bathroom ejector pump replacement",
@@ -18,13 +18,6 @@
       ]
     },
     {
-      "h": "Why a seized motor and a drain leak both matter",
-      "p": [
-        "A seized motor means the pump cannot move waste out of the basin. A leak at the drain connection means waste escapes where it should not.",
-        "On this job Shane swapped the whole pump."
-      ]
-    },
-    {
       "h": "What Shane did",
       "list": [
         "Took out the old bathroom ejector pump with the seized motor.",
@@ -38,7 +31,7 @@
       "h": "What a Liberty Pro370 system is",
       "p": [
         "Liberty Pumps, the maker, lists the Pro370-Series as a simplex sewage system. Simplex means one pump in one basin. The maker's manual lists it as a 41 gallon system.",
-        "The cover has a 2\" or 3\" threaded port for the discharge and the same size port for the vent. A float switch on a removable QuickTree frame lets a plumber check the floats without pulling the pump.",
+        "The cover takes a 2\" or 3\" discharge and a 2\" or 3\" vent. A float switch on a removable QuickTree frame lets a plumber check the floats without pulling the pump.",
         "The Pro370 can be bought with an alarm float. Liberty's manual points to the Uniform Plumbing Code, a national model code, for a high-water alarm. An alarm warns you before the basin overflows, so ask your plumber about one."
       ]
     },
@@ -53,7 +46,6 @@
     {
       "h": "Signs to watch for on your own pump",
       "p": [
-        "An ejector pump collects waste from a bathroom below the main drain and sends it up. If it stops, the waste has nowhere to go.",
         "If the pump does not run, or you see water or smell sewage near the basin, call a plumber. Do not keep using the bathroom.",
         "Fix leaks near a pump early. On this job the leak let sewage run under the foundation."
       ]
@@ -62,7 +54,7 @@
   "faqs": [
     {
       "q": "What happens when a bathroom ejector pump motor seizes?",
-      "a": "The pump cannot move waste out of the basin. Waste backs up toward the bathroom, or leaks where the drain meets the basin, as it did here."
+      "a": "The pump cannot move waste out of the basin, so waste can back up or leak at the connections. On this job, a leak where the drain met the basin let sewage back up under the foundation."
     },
     {
       "q": "Should I repair or replace a leaking ejector pump?",
@@ -70,7 +62,7 @@
     },
     {
       "q": "What pump did Shane install?",
-      "a": "A new Liberty Pro 370. It went in to replace the old bathroom ejector pump."
+      "a": "A new Liberty Pro 370. Liberty lists the Pro370-Series as a simplex sewage system: one pump in one basin, with a 2\" or 3\" discharge and vent."
     },
     {
       "q": "How much water per minute must a home ejector pump move in Massachusetts?",

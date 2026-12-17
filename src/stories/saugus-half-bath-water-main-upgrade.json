@@ -1,14 +1,14 @@
 {
   "slug": "saugus-half-bath-water-main-upgrade",
   "job": "saugus-half-bath-and-water-main",
-  "status": "draft",
+  "status": "live",
   "service": "kitchen-bath-remodels",
   "query": "add half bathroom first floor saugus ma",
   "short": "Half bath and water main, Saugus",
   "h1": "Adding a half bathroom on the first floor in Saugus, MA",
   "metaTitle": "Add a Half Bath, First Floor, Saugus | S. Meredith",
   "description": "Shane added a small half bathroom to the first floor of a Saugus home, upsized the house main to 3/4 inch and ran fixture groups to a manifold.",
-  "answer": "A half bath adds 5 drain fixture units. On this Saugus job Shane added a first-floor half bath, fixed the illegally vented and piped laundry and kitchen, and upsized the house main to 3/4 inch.",
+  "answer": "A half bath with a tank toilet and a lavatory adds 5 drainage fixture units [248 CMR 10.15, Table 1]. On this Saugus job Shane added a first-floor half bath, fixed the illegally vented and piped laundry and kitchen, and upsized the house main to 3/4 inch.",
   "sections": [
     {
       "h": "What the job covered",
@@ -24,17 +24,9 @@
       ]
     },
     {
-      "h": "The half bath and the venting problem",
-      "p": [
-        "Shane added the half bathroom while addressing a laundry and kitchen that were illegally vented and piped."
-      ]
-    },
-    {
       "h": "The water meter, the main and the manifold",
       "p": [
         "The meter was raised out of its pit. The house main was upsized to 3/4 inch. At the owner's request, each fixture group runs back to a manifold.",
-        "Fixture and bathroom groups were separated.",
-        "A manifold is a central point where separate supply lines to different fixture groups begin.",
         "The photos show the meter beside the old pit with new copper and valves after it, the manifold mounted on a plywood board with its separate supply lines, and new PVC drain and vent piping with a cleanout."
       ]
     },
@@ -67,10 +59,10 @@
       "h": "Steps to add a half bath",
       "p": [],
       "list": [
-        "Have the plumber survey the existing drains and vents first. The code requires that survey for every part of the system the new work touches [248 CMR 10.04(1)]. Fix any venting that is not legal.",
+        "Have the plumber survey the existing drains and vents first. The code requires the licensed plumber to survey the existing systems the new work directly affects, to confirm they can support it [248 CMR 10.04(1)]. Fix any venting that is not legal.",
         "Count the fixtures the main must feed, and read the pipe size from the code table [248 CMR 10.14, Table 3].",
-        "Choose the supply layout early, such as a manifold.",
-        "Plan the drain and vent path to the new room before framing."
+        "Decide the supply layout, such as a manifold, before framing so the lines have a path.",
+        "Plan the drain and vent path to the new room, with a cleanout where it can be reached."
       ]
     }
   ],
@@ -150,6 +142,10 @@
     {
       "claim": "Code: DFU method and values; branch loads; wet vent exclusions; main sizing tables; main control valve; draw-off; 80 psi PRV and gauge; survey",
       "source": "248 CMR 10.15; 10.16(5)(b); 10.14(2),(3), Tables 1-3; 10.04(1)"
+    },
+    {
+      "claim": "S. Meredith Plumbing & Heating is based in Saugus, MA",
+      "source": "client claims C-04 (smeredithplumbing.com/about/)"
     }
   ],
   "ownerAsset": "Shane's own description of the job (caption) and his 4 photos of the meter, manifold, drain and vent piping, and water heater"

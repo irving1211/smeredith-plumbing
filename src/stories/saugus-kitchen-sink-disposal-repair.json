@@ -1,14 +1,14 @@
 {
   "slug": "saugus-kitchen-sink-disposal-repair",
   "job": "saugus-kitchen-sink-and-laundry-valves",
-  "status": "draft",
+  "status": "live",
   "service": "general-plumbing",
   "query": "kitchen sink strainer and garbage disposal repair saugus ma",
   "short": "Sink strainer and disposal, Saugus",
   "h1": "Kitchen sink strainer and garbage disposal repair in Saugus, MA",
   "metaTitle": "Sink Strainer and Disposal Repair, Saugus | S. Meredith",
   "description": "Shane replaced a rotted basket strainer and a failing garbage disposal at a Saugus kitchen sink, and tidied the piping to free up storage room.",
-  "answer": "Kitchen sink strainer and garbage disposal repair in Saugus: a repeat customer had a rotted basket strainer and a failing disposal, and Shane replaced both. He also tidied the piping under the sink to give the storage space back.",
+  "answer": "Kitchen sink strainer and garbage disposal repair in Saugus: Shane replaced a rotted basket strainer and a failing disposal for a repeat customer, and tidied the piping under the sink to give the storage space back.",
   "sections": [
     {
       "h": "What Shane did at the kitchen sink",
@@ -26,7 +26,7 @@
       "h": "The laundry valves",
       "p": [
         "Old gate-style laundry draw-offs were replaced with single-handle laundry valves that shut off fully.",
-        "The photos show the single-handle valves on the basement wall."
+        "One photo shows the old gate-style valves on the basement wall, with their round handles."
       ]
     },
     {
@@ -45,13 +45,13 @@
         "InSinkErator's replacement steps start with the power off at the breaker. Then the drain trap comes off, and the old unit twists free of its mounting ring.",
         "The sink flange is bedded in a rope of plumber's putty about 1/2 inch thick. If a dishwasher drains into the disposal, the knockout plug in the disposal inlet must be tapped out, then fished out of the chamber.",
         "Disposals are either hardwired or on a cord. A hardwired unit needs its wires reconnected under the cover plate.",
-        "Massachusetts code requires a household disposal to connect to a drain at least 1-1/2 inches across [248 CMR 10.10, Food-Waste Disposers]. A dishwasher drain may connect to the disposal's own inlet [248 CMR 10.08(2)(a)], which is why the knockout plug comes out."
+        "Massachusetts code requires a household disposal to connect to a drain at least 1-1/2 inches across [248 CMR 10.10, Food-Waste Disposers]. A dishwasher drain may connect to the disposal's own inlet [248 CMR 10.08(2)(a)]. InSinkErator's steps then call for the knockout plug to come out."
       ]
     },
     {
       "h": "Signs of a worn basket strainer and a tired valve",
       "p": [
-        "General signs: a basket strainer sits in the sink drain opening. If the sink drips below the drain, or the strainer is loose or flaking, the strainer or its seal is a likely cause.",
+        "In general, a basket strainer sits in the sink drain opening. If the sink drips below the drain, or the strainer is loose or flaking, the strainer or its seal is a likely cause.",
         "For a laundry valve, close it, then watch the hose connection for a few minutes. A valve that still drips is not shutting off fully."
       ]
     }
@@ -110,8 +110,8 @@
       "source": "Instagram DNJp2C-Pemy caption; src/jobs.json desc"
     },
     {
-      "claim": "Photos show the new strainer and disposal, reworked piping and single-handle valves on the basement wall",
-      "source": "src/jobs.json photos alt"
+      "claim": "One photo shows the old gate-style valves (round handles) on the basement wall",
+      "source": "photo shot-3"
     },
     {
       "claim": "Job posted August 2025 in Saugus",
@@ -140,6 +140,10 @@
     {
       "claim": "Code: residential disposer drain at least 1-1/2 in; dishwasher may drain into the disposer inlet",
       "source": "248 CMR 10.10 Food-Waste Disposers; 10.08(2)(a)"
+    },
+    {
+      "claim": "S. Meredith Plumbing & Heating is based in Saugus, MA",
+      "source": "client claims C-04 (smeredithplumbing.com/about/)"
     }
   ],
   "ownerAsset": "Shane's own description of the job (caption) and his 3 photos of the sink piping and laundry valves"
