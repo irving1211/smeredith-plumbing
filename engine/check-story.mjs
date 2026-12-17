@@ -7,6 +7,7 @@
 import { readFileSync, readdirSync, existsSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { execSync } from 'node:child_process';
+import { citesIn, registryCites } from '../src/lib/cmr.js';
 
 const root = new URL('..', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1');
 const args = process.argv.slice(2);
@@ -16,6 +17,7 @@ const only = args.filter((a, i) => !a.startsWith('--') && (diffAt < 0 || i !== d
 const fails = [];
 const fail = (where, msg) => fails.push(`${where}: ${msg}`);
 const readJson = (p) => JSON.parse(readFileSync(join(root, p), 'utf8'));
+const REGISTRY = new Set(registryCites());
 
 // ---------- gate 1: path allowlist ----------
 // A run may add a story, add a job (with its photos) from Shane's posts, refresh town or service copy
@@ -120,6 +122,16 @@ for (const { file, s } of selected) {
   // gate 11: filler
   const low = text.toLowerCase();
   for (const p of FILLER) if (low.includes(p)) fail(w, `gate 11: banned phrase "${p}"`);
+  // gate 13: Massachusetts plumbing code facts carry a tag ("[248 CMR 10.14(3)(l)]") that is in the checked registry
+  // (engine/code/248-cmr-10.json, re-checked by engine/code-check.mjs); a paragraph that names the code carries one.
+  for (const k of ['h1', 'metaTitle', 'description', 'short']) if (/\[248 CMR/.test(s[k] || '')) fail(w, `gate 13: no code tags in ${k} (plain text); put the cite in the body`);
+  const units = [s.answer, ...(s.sections || []).flatMap((x) => [...(x.p || []), ...(x.list || [])]), ...(s.faqs || []).map((f) => f.a)].filter(Boolean);
+  const CODE_TALK = /\b(plumbing code|state code|Massachusetts code|248 CMR|the code\b|code (table|requires|sets|lists|lets|says|does|backs|has|counts|sizes|caps|bans|allows))/i;
+  for (const u of units) {
+    for (const c of citesIn(u)) if (!REGISTRY.has(c)) fail(w, `gate 13: "[${c}]" is not in engine/code/248-cmr-10.json; read the section and add the cite with its quote`);
+    const bare = u.replace(/\[248 CMR[^\]]*\]/g, '').replace(/Uniform Plumbing Code/g, ''); // the national model code is not the Massachusetts code
+    if (CODE_TALK.test(bare) && !citesIn(u).length) fail(w, `gate 13: names the code without a [248 CMR ...] tag: "${u.slice(0, 90)}..."`);
+  }
   // length + structure
   const n = words(bodyOf(s)).length;
   if (n < 250) fail(w, `story has ${n} words; at least 250 (thin pages hurt the whole site)`);

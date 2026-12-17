@@ -13,7 +13,7 @@
     {
       "h": "The conversion on this job",
       "p": [
-        "Shane converted a natural gas water heater to a hybrid heat pump water heater in August 2026. The photo shows the unit with copper piping."
+        "Shane converted a natural gas water heater to a hybrid heat pump water heater in August 2026. The photo shows a Rheem Performance hybrid unit with copper piping, a small white expansion tank on its piping and a grille in the wall beside it."
       ]
     },
     {
@@ -22,7 +22,7 @@
         "These points are general and come from ENERGY STAR's installation guide. Your manual for the exact model controls.",
         "Air. The unit pulls heat from room air. Manufacturers typically require 450 or 700 cubic feet of free air space. An 8-foot by 12-foot room with an 8-foot ceiling is big enough.",
         "Cold. Intake air below about 40°F triggers the electric elements and cuts efficiency. A garage or laundry room can work if it stays above 40°F.",
-        "Power. A new home needs a 208/240-volt circuit and 30-amp panel service. Some 240-volt models run on a 15-amp breaker and have a smaller backup element.",
+        "Power. ENERGY STAR's guide for new homes calls for a 208/240-volt circuit and 30-amp panel service. Some 240-volt models run on a 15-amp breaker and have a smaller backup element.",
         "Drain. The unit makes condensate that must drain away."
       ]
     },
@@ -31,11 +31,23 @@
       "list": [
         "Pick a drain: floor drain, laundry sink, standpipe or utility sink.",
         "Run the line so gravity carries water down. No section sits higher than the unit's discharge port.",
-        "Do not connect the line straight to drain-waste-vent piping.",
+        "Do not connect the line straight to drain-waste-vent piping. Massachusetts code sends clear water waste from air conditioning equipment, drip pans and similar devices through an air gap or air-break [248 CMR 10.12(1)(e)].",
         "If no gravity drain is possible, use a condensate pump."
       ],
       "p": [
         "The condensate is plain water. Unlike a condensing gas heater, there is no acid to treat."
+      ]
+    },
+    {
+      "h": "The tank rules stay the same",
+      "p": [
+        "A hybrid unit is still a storage water heater, so the Massachusetts tank rules still apply. Ask your plumber to walk you through each one."
+      ],
+      "list": [
+        "A T&P relief valve on the tank, with its discharge pipe run full size, with no shut-off, to a fixture or to within 12 inches of the floor [248 CMR 10.14(6)(f)].",
+        "A drain valve at the lowest point of the tank [248 CMR 10.14(6)(b)].",
+        "No check valve on the cold supply. A properly sized thermal expansion tank may be added [248 CMR 10.14(6)(c)]. The photo shows a small expansion tank on this one.",
+        "If the heater sits above a finished room, a safe waste pan goes under it [248 CMR 10.12(1)(f)]."
       ]
     },
     {
@@ -50,7 +62,7 @@
     {
       "h": "Other jobs that week",
       "p": [
-        "The same week also had a 50 gallon water heater replacement and a Liberty ejector pump for an outdoor pool bar sink."
+        "The same week also had a 50 gallon water heater replacement, a State ProLine gas unit in the second photo, and a Liberty ejector pump for an outdoor pool bar sink."
       ]
     }
   ],
@@ -138,6 +150,18 @@
     {
       "claim": "ENERGY STAR sets 55 dBA as the sound limit for units in occupiable space",
       "source": "https://www.energystar.gov/partner-resources/residential_new/educational_resources/sup_program_guidance/heat_pump_water_heater_guide/design_considerations"
+    },
+    {
+      "claim": "Photo shows a Rheem Performance hybrid unit, a small white expansion tank on its piping and a wall grille",
+      "source": "photo shot-1 (brand label visible)"
+    },
+    {
+      "claim": "The 50-gallon replacement is a State ProLine gas unit",
+      "source": "photo shot-2 (label visible)"
+    },
+    {
+      "claim": "Code: clear water waste via air gap or air-break; T&P valve and discharge; tank drain valve; no check valve on cold supply, expansion tank may be added; safe waste pan above occupied space",
+      "source": "248 CMR 10.12(1)(e),(f); 10.14(6)(b),(c),(f)"
     }
   ],
   "ownerAsset": "Shane's own photos of the heat pump water heater, the 50 gallon water heater and the pool bar sink from that week"

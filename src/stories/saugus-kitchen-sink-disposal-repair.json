@@ -19,7 +19,7 @@
       ],
       "p": [
         "Shane posted this job in August 2025. It was a repeat customer's kitchen in Saugus.",
-        "The photos show the new basket strainer and disposal with tidied drain piping, and the reworked piping under the sink."
+        "The photos show the new basket strainer and an InSinkErator 3/4 HP disposal with tidied drain piping, and the reworked piping under the sink."
       ]
     },
     {
@@ -44,7 +44,8 @@
       "p": [
         "InSinkErator's replacement steps start with the power off at the breaker. Then the drain trap comes off, and the old unit twists free of its mounting ring.",
         "The sink flange is bedded in a rope of plumber's putty about 1/2 inch thick. If a dishwasher drains into the disposal, the knockout plug in the disposal inlet must be tapped out, then fished out of the chamber.",
-        "Disposals are either hardwired or on a cord. A hardwired unit needs its wires reconnected under the cover plate."
+        "Disposals are either hardwired or on a cord. A hardwired unit needs its wires reconnected under the cover plate.",
+        "Massachusetts code requires a household disposal to connect to a drain at least 1-1/2 inches across [248 CMR 10.10, Food-Waste Disposers]. A dishwasher drain may connect to the disposal's own inlet [248 CMR 10.08(2)(a)], which is why the knockout plug comes out."
       ]
     },
     {
@@ -131,6 +132,14 @@
     {
       "claim": "Check a loose or dripping basket strainer, and watch a closed laundry valve for drips; a hum with no grinding or a leak points to replacement",
       "source": "general advice"
+    },
+    {
+      "claim": "The new disposal in the photo is an InSinkErator 3/4 HP Power Series",
+      "source": "photo shot-1 (label visible)"
+    },
+    {
+      "claim": "Code: residential disposer drain at least 1-1/2 in; dishwasher may drain into the disposer inlet",
+      "source": "248 CMR 10.10 Food-Waste Disposers; 10.08(2)(a)"
     }
   ],
   "ownerAsset": "Shane's own description of the job (caption) and his 3 photos of the sink piping and laundry valves"

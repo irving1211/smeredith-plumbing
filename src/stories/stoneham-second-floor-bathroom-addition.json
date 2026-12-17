@@ -31,22 +31,22 @@
     {
       "h": "How much a stack and a branch can carry",
       "p": [
-        "In general, the Massachusetts plumbing code sizes drains in fixture units. Each fixture has a value: a tank toilet is 4, a lavatory is 1, a tub or shower stall is 2, a kitchen sink is 2 and a residential laundry connection is 3.",
-        "A new full bathroom with a tank toilet, a lavatory and a tub or shower adds 4 + 1 + 2 = 7 fixture units. The code table shows what each pipe size can carry."
+        "In general, the Massachusetts plumbing code sizes drains in fixture units. Each fixture has a value: a tank toilet is 4, a lavatory is 1, a tub or shower stall is 2, a kitchen sink is 2 and a residential laundry connection is 3 [248 CMR 10.15, Table 1].",
+        "A new full bathroom with a tank toilet, a lavatory and a tub or shower adds 4 + 1 + 2 = 7 fixture units. The code tables show what each pipe size can carry [248 CMR 10.15, Table 2] [248 CMR 10.15, Table 3]."
       ],
       "list": [
         "Stack size depends on everything that joins it. A 2-inch stack with 1 or 2 branch intervals carries up to 8 fixture units.",
         "A 2-1/2-inch stack carries up to 20.",
-        "A 3-inch stack carries up to 48, with no more than 4 toilets.",
-        "A 3-inch horizontal branch carries up to 34. A 4-inch branch carries up to 160.",
-        "No stack may be smaller than the largest horizontal branch that joins it."
+        "A 3-inch stack carries up to 48, with no more than 4 toilets [248 CMR 10.15, Table 3].",
+        "A 3-inch horizontal branch carries up to 34. A 4-inch branch carries up to 160, and a 3-inch branch may take no more than 4 toilets [248 CMR 10.15, Table 2].",
+        "No stack may be smaller than the largest horizontal branch that joins it [248 CMR 10.15(4)]."
       ]
     },
     {
       "h": "What a repiped kitchen has to deliver",
       "p": [
-        "In general, new supply piping has to give each fixture enough flow. The Massachusetts code lists a minimum flow pressure of 8 psi at residential faucets. It lists maximum flow rates: 2.2 gallons per minute at a kitchen faucet, 1.5 at a lavatory and 5 at a laundry valve.",
-        "The code also requires a pressure reducing valve when pressure at any fixture goes over 80 psi."
+        "In general, new supply piping has to give each fixture enough flow. The Massachusetts code lists a minimum flow pressure of 8 psi at residential faucets. It lists maximum flow rates: 2.2 gallons per minute at a kitchen faucet, 1.5 at a lavatory and 5 at a laundry valve [248 CMR 10.14, Table 4].",
+        "The code also requires a pressure reducing valve when pressure at any fixture goes over 80 psi [248 CMR 10.14(2)(e)]."
       ]
     },
     {
@@ -67,11 +67,11 @@
     },
     {
       "q": "Does a second-floor laundry need its own stack?",
-      "a": "On this job, a new laundry stack ran from the basement to the second-floor apartment. The code values a residential laundry connection at 3 fixture units."
+      "a": "On this job, a new laundry stack ran from the basement to the second-floor apartment. The code values a residential laundry connection at 3 fixture units [248 CMR 10.15, Table 1]."
     },
     {
       "q": "How many fixture units is a bathroom?",
-      "a": "With a tank toilet (4), a lavatory (1) and a tub or shower (2), the Massachusetts code table gives 7 fixture units."
+      "a": "With a tank toilet (4), a lavatory (1) and a tub or shower (2), the Massachusetts code table gives 7 fixture units [248 CMR 10.15, Table 1]."
     },
     {
       "q": "Does Shane do kitchen and bath remodel plumbing in Stoneham?",

@@ -27,28 +27,28 @@
     {
       "h": "Wet vent and individual vent: what the words mean",
       "p": [
-        "In general, a wet vent is a waste pipe that also serves as a vent, on the same floor level. That is the Massachusetts plumbing code definition.",
-        "The code lets a 2-inch extension of a bathroom drain, the one that connects to the lavatory, serve as the wet vent for the fixtures it serves. It says this also applies to double or back-to-back bathrooms.",
-        "The code does not let wet vent piping serve a kitchen sink, garbage disposal, dishwasher or washing machine. Those fixtures get an individual vent: a pipe that vents one fixture drain and joins the vent system above."
+        "In general, a wet vent is a waste pipe that also serves as a vent, on the same floor level. That is the Massachusetts plumbing code definition [248 CMR 10.03].",
+        "The code lets a 2-inch extension of a bathroom drain, the one that connects to the lavatory, serve as the wet vent for the fixtures it serves [248 CMR 10.16(5)(a)]. It says this also applies to double or back-to-back bathrooms.",
+        "The code does not let wet vent piping serve a kitchen sink, garbage disposal, dishwasher or washing machine [248 CMR 10.16(5)(b)]. Those fixtures get an individual vent, which the code defines as a pipe installed to vent a fixture drain [248 CMR 10.03]."
       ]
     },
     {
       "h": "When a water main gets upsized",
       "p": [
-        "In general, a main is upsized when a remodel adds fixtures and the old pipe can no longer carry the load. The Massachusetts code sizes the main with a short calculation."
+        "In general, a main is upsized when a remodel adds fixtures and the old pipe can no longer carry the load. The Massachusetts code sizes the main with a short calculation [248 CMR 10.14(2)(a)]."
       ],
       "list": [
-        "Give each fixture a factor value from the code table. A tank toilet and a lavatory are 1 each. A bathtub, shower stall, kitchen sink, dishwasher and laundry valve are 2 each.",
+        "Give each fixture a factor value from the code table. A tank toilet and a lavatory are 1 each. A bathtub, shower stall, kitchen sink, dishwasher and laundry valve are 2 each [248 CMR 10.14, Table 1].",
         "Add the values for every fixture the main must feed.",
-        "Multiply by the demand factor. For a one- or two-family house it is 0.50.",
-        "Match the result to the pipe table. A result of 4.1 to 9 takes a 3/4-inch pipe. 9.1 to 16.5 takes 1 inch. 16.6 to 28 takes 1-1/4 inch."
+        "Multiply by the demand factor. For a one- or two-family house it is 0.50 [248 CMR 10.14, Table 2].",
+        "Match the result to the pipe table. A result of 4.1 to 9 takes a 3/4-inch pipe. 9.1 to 16.5 takes 1 inch. 16.6 to 28 takes 1-1/4 inch [248 CMR 10.14, Table 3]."
       ]
     },
     {
       "h": "Working around the framing",
       "p": [
         "On this job the vents run in front of the studs, so none were drilled.",
-        "The code backs the caution. It says no structural member may be weakened by cutting, drilling or notching. Any cutting must follow the local building inspector or the Massachusetts building code.",
+        "The code backs the caution. It says no structural member may be weakened by cutting, drilling or notching. Any cutting must follow the local building inspector or the Massachusetts building code [248 CMR 10.05(6)].",
         "Pipe in front of the framing takes wall depth or a boxed-in corner. Decide which before rough-in."
       ]
     },
@@ -57,21 +57,21 @@
       "p": [
         "Shane added a new water heater for the first-floor unit.",
         "In general, a storage water heater is sized by its first hour rating. ENERGY STAR defines it as the most hot water, in gallons, the heater can supply in one hour that starts with a full tank of hot water. Compare it with the busiest hour in the unit.",
-        "The code has setup rules too. A check valve may not go on the cold supply to a water heater. A properly sized expansion tank may be added."
+        "The code has setup rules too. A check valve may not go on the cold supply to a water heater, and a properly sized expansion tank may be added [248 CMR 10.14(6)(c)]."
       ]
     },
     {
       "h": "Before the walls close",
       "p": [
-        "In general, rough plumbing is tested before the walls close. The code lets the plumber pick a test method. A water test fills the drain and vent piping to the overflow point with at least a 10-foot head of water. The water stays in for 15 minutes before the inspection.",
-        "The water supply piping is tested tight at not less than 125 pounds per square inch."
+        "In general, rough plumbing is tested before the walls close. The code lets the plumber pick a test method [248 CMR 10.04(2)(a)]. A water test fills the drain and vent piping to the overflow point with at least a 10-foot head of water. The water stays in for 15 minutes before the inspection [248 CMR 10.04(2)(a)1].",
+        "The water supply piping is tested tight at not less than 125 pounds per square inch [248 CMR 10.04(2)(a)2]."
       ]
     }
   ],
   "faqs": [
     {
       "q": "Can a kitchen sink or washer be wet vented?",
-      "a": "Not in Massachusetts. The code says waste and vent piping for a kitchen sink, garbage disposal, dishwasher or washing machine cannot serve as a wet vent. On this job the kitchen and laundry were individually vented."
+      "a": "Not in Massachusetts. The code says waste and vent piping for a kitchen sink, garbage disposal, dishwasher or washing machine cannot serve as a wet vent [248 CMR 10.16(5)(b)]. On this job the kitchen and laundry were individually vented."
     },
     {
       "q": "Can you plumb a remodel without drilling the studs?",
@@ -79,7 +79,7 @@
     },
     {
       "q": "What demand factor sizes the main for a two-family house?",
-      "a": "The Massachusetts code table gives 0.50 for a one- or two-family dwelling. You multiply the added fixture values by 0.50, then read the pipe size from the capacity table."
+      "a": "The Massachusetts code table gives 0.50 for a one- or two-family dwelling [248 CMR 10.14, Table 2]. You multiply the added fixture values by 0.50, then read the pipe size from the capacity table."
     },
     {
       "q": "Does Shane do remodel plumbing in Somerville?",

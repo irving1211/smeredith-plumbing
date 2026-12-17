@@ -35,6 +35,13 @@
       "p": []
     },
     {
+      "h": "Saddle valves and Massachusetts code",
+      "p": [
+        "Massachusetts plumbing code lists saddle valves as prohibited [248 CMR 10.14(3)(l)]. A saddle valve clamps onto a supply pipe and pierces it.",
+        "The same rule bans tapping, burning, welding or drilling into a water supply line, except with fittings the state plumbing board has accepted for that purpose [248 CMR 10.14(3)(l)]. An old saddle valve left in place is one more reason to have it taken out."
+      ]
+    },
+    {
       "h": "What to check under your own sinks",
       "p": [
         "Open the cabinet under each sink in your house. Look for a small shut-off valve on each supply line.",
@@ -82,6 +89,10 @@
     {
       "claim": "Check for shut-off valves under each sink; ask about removing an unused saddle valve",
       "source": "general advice"
+    },
+    {
+      "claim": "Code: saddle valves prohibited; no tapping or drilling supply lines except Board-accepted devices",
+      "source": "248 CMR 10.14(3)(l)"
     }
   ],
   "ownerAsset": "Shane's own account of this job (caption) and Shane's 2 photos of the removed saddle valve and the new shut-offs"

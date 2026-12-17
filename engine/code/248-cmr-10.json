@@ -1,0 +1,332 @@
+{
+  "code": "248 CMR 10.00, Massachusetts Uniform State Plumbing Code",
+  "effective": "2023-12-08",
+  "register": "Mass Register Issue 1510",
+  "official": "https://www.mass.gov/regulations/248-CMR-1000-uniform-state-plumbing-code",
+  "officialPdf": "https://www.mass.gov/doc/248-cmr-10-uniform-state-plumbing-code/download",
+  "sectionText": "https://www.law.cornell.edu/regulations/massachusetts/248-CMR-10-{nn}",
+  "note": "Each cite below was read in the section text and its quote must still appear there (node engine/code-check.mjs). mass.gov serves only the PDF and refuses scripts, so the check reads Cornell LII's copy of the same regulation. Paragraph numbers follow that copy; 10.10 and the 10.14 and 10.15 tables are cited by title because their numbering is not consistent in it.",
+  "checked": "2026-12-16",
+  "cites": [
+    {
+      "cite": "248 CMR 10.03",
+      "title": "Definitions: Wet Vent",
+      "quote": "Wet Vent . A waste pipe that also serves as a vent, on the same floor level."
+    },
+    {
+      "cite": "248 CMR 10.03",
+      "title": "Definitions: Individual Vent",
+      "quote": "Individual Vent . A pipe installed to vent a fixture drain."
+    },
+    {
+      "cite": "248 CMR 10.04(1)",
+      "title": "Survey",
+      "quote": "all portions of existing systems that will be directly affected by proposed plumbing work shall be surveyed by the licensed plumber"
+    },
+    {
+      "cite": "248 CMR 10.04(2)(a)",
+      "title": "Testing and inspection of rough plumbing",
+      "quote": "the licensee shall choose one of the testing methods listed in"
+    },
+    {
+      "cite": "248 CMR 10.04(2)(a)1",
+      "title": "Water test of drainage and vent piping",
+      "quote": "no section shall be tested with less than a ten-foot head of water"
+    },
+    {
+      "cite": "248 CMR 10.04(2)(a)1",
+      "title": "Water test: 15 minutes",
+      "quote": "for at least 15 minutes before the inspection starts"
+    },
+    {
+      "cite": "248 CMR 10.04(2)(a)2",
+      "title": "Water supply test",
+      "quote": "tested and proved tight under a pressure not less than 125 pounds per square inch"
+    },
+    {
+      "cite": "248 CMR 10.05(6)",
+      "title": "Structural safety",
+      "quote": "Any cutting, drilling, or notching shall be completed in compliance with the local Inspector of buildings or as specified in 780 CMR"
+    },
+    {
+      "cite": "248 CMR 10.05(6)",
+      "title": "No structural member weakened",
+      "quote": "A structural member of any building shall not be weakened or impaired by cutting, drilling or notching."
+    },
+    {
+      "cite": "248 CMR 10.08(2)(a)",
+      "title": "Dishwasher may drain into the disposer inlet",
+      "quote": "connected to the manufactured inlet side opening of a food waste disposer"
+    },
+    {
+      "cite": "248 CMR 10.10, Food-Waste Disposers",
+      "title": "Residential disposer drain size",
+      "quote": "Domestic food-waste disposer units shall be connected to a drain of not less than 11/2 inches in diameter."
+    },
+    {
+      "cite": "248 CMR 10.10, Automatic Clothes Washing Machine",
+      "title": "Washer drains through an air-break",
+      "quote": "The waste from a clothes washer shall discharge through an air-break into a standpipe or laundry/kitchen sink provided the fixture trap is two inches or larger."
+    },
+    {
+      "cite": "248 CMR 10.10, Automatic Clothes Washing Machine",
+      "title": "Standpipe height and size",
+      "quote": "The standpipe shall extend not more than 30 inches nor less than 18 inches above the base of the machine and shall not be less than two inches in diameter."
+    },
+    {
+      "cite": "248 CMR 10.10, Automatic Clothes Washing Machine",
+      "title": "Washer supply backflow protection",
+      "quote": "The water supplies to clothes washers shall be protected against backflow by the use of an air gap or a backflow preventer."
+    },
+    {
+      "cite": "248 CMR 10.10, Lavatories and Hand Washing Sinks",
+      "title": "Public and employee lavatories: 120 F",
+      "quote": "Public and Employee . 1. The maximum hot water temperature for shall be 120 °F."
+    },
+    {
+      "cite": "248 CMR 10.10, Lavatories and Hand Washing Sinks",
+      "title": "Public and employee lavatories: 0.5 GPM",
+      "quote": "The maximum flow rate for faucets shall not exceed 0.5 gallons per minute"
+    },
+    {
+      "cite": "248 CMR 10.10, Lavatories and Hand Washing Sinks",
+      "title": "Residential lavatories: 130 F",
+      "quote": "Residential . The maximum hot water temperature shall be 130°F."
+    },
+    {
+      "cite": "248 CMR 10.12(1)(e)",
+      "title": "Clear water wastes go through an air gap or air-break",
+      "quote": "shall discharge into the building storm drainage system through an indirect waste by means of an air gap or air-break"
+    },
+    {
+      "cite": "248 CMR 10.12(1)(e)",
+      "title": "Small condensate amounts may go to the sanitary drain",
+      "quote": "Clear water condensate waste that is produced in cumulative amounts of 12.5 gallons per hour or 300 gallons per day or less"
+    },
+    {
+      "cite": "248 CMR 10.12(1)(f)",
+      "title": "Safe waste pans",
+      "quote": "Safe waste pans shall be installed under water heaters, storage tanks or boilers that have a storage capacity of six gallons or more and installed in a position elevated above any occupied space."
+    },
+    {
+      "cite": "248 CMR 10.12(1)(f)",
+      "title": "Replacement heater: automatic shut-off device and pan as an alternate",
+      "quote": "When installing a replacement water heater, storage tank or boiler, an acceptable alternate method may be to install a product accepted automatic water heater shut off device and a safe waste pan without the related drain piping."
+    },
+    {
+      "cite": "248 CMR 10.14(2)(a)",
+      "title": "Water main sizing method",
+      "quote": "A demand factor, as recognized in"
+    },
+    {
+      "cite": "248 CMR 10.14, Table 1",
+      "title": "Water supply factor values: toilet, lavatory",
+      "quote": "Lavatory 3/8 1"
+    },
+    {
+      "cite": "248 CMR 10.14, Table 1",
+      "title": "Water supply factor values: tank toilet",
+      "quote": "Toilet (tank type) 3/8 1"
+    },
+    {
+      "cite": "248 CMR 10.14, Table 1",
+      "title": "Water supply factor values: bathtub",
+      "quote": "Bathtub (with or without single shower head) 1/2 2"
+    },
+    {
+      "cite": "248 CMR 10.14, Table 2",
+      "title": "Demand factor 0.50 for one- or two-family dwellings",
+      "quote": "One or Two Family Dwelling 0.50"
+    },
+    {
+      "cite": "248 CMR 10.14, Table 3",
+      "title": "Capacity values for mains",
+      "quote": "3/4 4.1 to 9 1 9.1 to 16.5 11/4 16.6 to 28"
+    },
+    {
+      "cite": "248 CMR 10.14, Table 4",
+      "title": "Minimum flow pressure 8 psi",
+      "quote": "Lavatory Faucet (Residential) 8 1.5"
+    },
+    {
+      "cite": "248 CMR 10.14, Table 4",
+      "title": "Kitchen faucet 2.2 GPM",
+      "quote": "Kitchen or Bar Faucet (Residential) 8 2.2"
+    },
+    {
+      "cite": "248 CMR 10.14, Table 4",
+      "title": "Laundry valve 5 GPM",
+      "quote": "Laundry Valve or Faucet (Residential) 8 5"
+    },
+    {
+      "cite": "248 CMR 10.14, Table 4",
+      "title": "Non-residential lavatory faucet 0.5 GPM",
+      "quote": "Lavatory Faucet (Non-residential) 8 .5"
+    },
+    {
+      "cite": "248 CMR 10.14(2)(e)",
+      "title": "Pressure over 80 psi",
+      "quote": "exceeds 80 PSIG, a pressure reducing valve shall be installed"
+    },
+    {
+      "cite": "248 CMR 10.14(2)(e)",
+      "title": "Gauge after a pressure reducing valve",
+      "quote": "a pressure gauge with a minimum range of 0-150 PSIG shall be installed within 24 inches downstream of the pressure reducing valve"
+    },
+    {
+      "cite": "248 CMR 10.14(3)(a)",
+      "title": "Valves accessible",
+      "quote": "(a) All valves shall be accessible."
+    },
+    {
+      "cite": "248 CMR 10.14(3)(b)",
+      "title": "Full-port main control valve",
+      "quote": "A full-port main control valve shall be installed in the water supply main on the discharge side of each water meter"
+    },
+    {
+      "cite": "248 CMR 10.14(3)(b)",
+      "title": "Main valve size",
+      "quote": "The valve shall be not less than the size of the building water service pipe."
+    },
+    {
+      "cite": "248 CMR 10.14(3)(b)",
+      "title": "Draw-off valve",
+      "quote": "A draw off valve shall be installed upstream of main control valve on the discharge side of each water meter."
+    },
+    {
+      "cite": "248 CMR 10.14(3)(j)",
+      "title": "Closed system needs a thermal expansion tank",
+      "quote": "a properly sized thermal expansion tank shall be installed as close as possible to the metering device"
+    },
+    {
+      "cite": "248 CMR 10.14(3)(l)",
+      "title": "Prohibited: saddle valves",
+      "quote": "Prohibited Valves and Connections . 1. Saddle valves."
+    },
+    {
+      "cite": "248 CMR 10.14(3)(l)",
+      "title": "No tapping or drilling a water line except Board-accepted devices",
+      "quote": "No water supply line shall be tapped, burned, welded, or drilled, other than mechanical devices that have been Product-accepted by the Board"
+    },
+    {
+      "cite": "248 CMR 10.14(6)(b)",
+      "title": "Tank drain valve",
+      "quote": "A storage tank shall be equipped with a drain valve for emptying at the tank lowest point"
+    },
+    {
+      "cite": "248 CMR 10.14(6)(c)",
+      "title": "No check valve in a water heater's cold supply",
+      "quote": "A check valve shall not be installed in the cold-water supply to any hot water heater or hot water storage tank."
+    },
+    {
+      "cite": "248 CMR 10.14(6)(c)",
+      "title": "Thermal expansion tank may be installed",
+      "quote": "A properly sized thermal expansion tank may be installed to prevent excessive pressure from developing due to thermal expansion."
+    },
+    {
+      "cite": "248 CMR 10.14(6)(f)",
+      "title": "T&P relief valve required",
+      "quote": "shall be equipped with a properly sized T&P relief valve"
+    },
+    {
+      "cite": "248 CMR 10.14(6)(f)",
+      "title": "T&P discharge pipe",
+      "quote": "with no shut-off, to a fixture or a point to within twelve inches of the floor"
+    },
+    {
+      "cite": "248 CMR 10.14(7)(g)",
+      "title": "Boiler fill needs a backflow preventer or air gap",
+      "quote": "Potable water connections to a heating boiler shall be provided with an approved back flow preventer or air gap"
+    },
+    {
+      "cite": "248 CMR 10.14(7)(g)",
+      "title": "Exception: manual feed on residential steam or gravity hot water",
+      "quote": "Backflow preventers shall not be required on manually controlled water supply lines to residential type steam and/or gravity fed hot water space heating systems."
+    },
+    {
+      "cite": "248 CMR 10.15(2)(a)",
+      "title": "Drains sized in fixture units",
+      "quote": "shall be computed in terms of drainage fixture units"
+    },
+    {
+      "cite": "248 CMR 10.15(4)",
+      "title": "Stack no smaller than its largest branch",
+      "quote": "No soil or waste stack shall be smaller than the largest horizontal waste branch connected thereto"
+    },
+    {
+      "cite": "248 CMR 10.15, Table 1",
+      "title": "Fixture unit values",
+      "quote": "Toilet, Tank Type 4"
+    },
+    {
+      "cite": "248 CMR 10.15, Table 1",
+      "title": "Fixture unit values: lavatory, tub, laundry",
+      "quote": "Lavatory with 1-1/4\" outlet 1 Laundry Connection Residential 3"
+    },
+    {
+      "cite": "248 CMR 10.15, Table 1",
+      "title": "Fixture unit values: bathtub",
+      "quote": "Bathtub or Tub & Shower Unit 2"
+    },
+    {
+      "cite": "248 CMR 10.15, Table 2",
+      "title": "Horizontal drain loads",
+      "quote": "3 34* --- 40* 48* 4 160"
+    },
+    {
+      "cite": "248 CMR 10.15, Table 3",
+      "title": "Stack loads, one or two branch intervals",
+      "quote": "2 8 21/2 20 3* 48"
+    },
+    {
+      "cite": "248 CMR 10.15(9)(a)",
+      "title": "Drains below the sewer go to a sealed, vented sump",
+      "quote": "the drain shall be discharged into a tightly covered and vented sump"
+    },
+    {
+      "cite": "248 CMR 10.15(9)(b)",
+      "title": "20 GPM sewage ejector in a single-family home",
+      "quote": "a minimum discharge capacity of 20 gallons per minute"
+    },
+    {
+      "cite": "248 CMR 10.15(9)(b)",
+      "title": "Check valve and full-port shut-off on the discharge",
+      "quote": "shall contain an accessible backwater or check valve and an accessible full port shut off valve installed downstream of the backwater or check valve"
+    },
+    {
+      "cite": "248 CMR 10.15(9)(g)",
+      "title": "Pump discharge connects independently",
+      "quote": "shall be connected independently to the building drainage system"
+    },
+    {
+      "cite": "248 CMR 10.16(5)(a)",
+      "title": "Bathroom wet vent",
+      "quote": "a two-inch extension of the horizontal drain connecting to a lavatory may serve as a wet vent for the fixtures it serves"
+    },
+    {
+      "cite": "248 CMR 10.16(5)(a)",
+      "title": "Double or back-to-back bathrooms",
+      "quote": "This would also apply to double or back-to-back bathrooms."
+    },
+    {
+      "cite": "248 CMR 10.16(5)(b)",
+      "title": "Piping that may not serve as a wet vent",
+      "quote": "Piping Not to Serve as Wet Vent"
+    },
+    {
+      "cite": "248 CMR 10.16(1)(e)",
+      "title": "Air admittance valves need Board permission",
+      "quote": "Automatic vents and air admittance valves are not permitted without Special-Permission from the Board."
+    },
+    {
+      "cite": "248 CMR 10.16(13)",
+      "title": "Sump vents sized from a table",
+      "quote": "The size and length of all vent pipes serving building sanitary ejector sumps shall be determined from"
+    },
+    {
+      "cite": "248 CMR 10.22(1)",
+      "title": "Boiler discharge to the drain",
+      "quote": "Water entering the building drainage system shall not exceed 150 °F."
+    }
+  ]
+}

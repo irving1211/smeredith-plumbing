@@ -9,6 +9,8 @@ import { townBySlug } from '../../lib/service-area.js';
 import { monthLabel } from '../../lib/job-dates.js';
 import { BUSINESS } from '../../lib/site-facts.js';
 import { stories } from '../../lib/stories.js';
+import { CMR, plainCites, hasCites } from '../../lib/cmr.js';
+import Cited from '../../components/Cited.astro';
 
 export function getStaticPaths() {
   return stories().map((s) => ({ params: { slug: s.slug }, props: { story: s } }));
@@ -35,6 +37,10 @@ const phoneTel = BUSINESS.phoneE164.replace(/-/g, '');
 const contactHref = `${base}contact/?service=${formId}${job.town ? `&town=${job.town}` : ''}`;
 const photos = job.photos.map((p) => ({ ...p, src: `${base}${p.src.replace(/^\//, '')}` }));
 const faqs = story.faqs || [];
+// FAQ JSON-LD and meta are plain text: code tags show in parentheses there.
+const faqsPlain = faqs.map((f) => ({ q: f.q, a: plainCites(f.a) }));
+const citesCode = hasCites(JSON.stringify([story.answer, story.sections, faqs]));
+const effective = new Date(CMR.effective + 'T12:00:00').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
 // Other live stories, most related first: same town, then same service or a shared tag. Up to 4.
 const relScore = (o: Story) => (job.town && o.jobData.town === job.town ? 2 : 0) + (o.service === story.service || (job as { tags?: string[] }).tags?.includes(o.service) ? 1 : 0);
 const others = stories().filter((s) => s.slug !== story.slug && s.status === 'live').map((o) => ({ o, r: relScore(o) })).sort((a, b) => b.r - a.r).slice(0, 4).map((x) => x.o);
@@ -53,7 +59,7 @@ const breadcrumb = {
 };
 ---
 
-<Base title={story.metaTitle} description={story.description} pageType="job-story" current="work" pageMeta={{ service: formId, ...(job.town ? { town: job.town } : {}) }} faqs={faqs} noindex={story.status !== 'live'}>
+<Base title={story.metaTitle} description={story.description} pageType="job-story" current="work" pageMeta={{ service: formId, ...(job.town ? { town: job.town } : {}) }} faqs={faqsPlain} noindex={story.status !== 'live'}>
   <script type="application/ld+json" set:html={jsonLd(breadcrumb)} slot="head" />
 
   <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -68,7 +74,7 @@ const breadcrumb = {
         <div class="container">
           <p class="story-meta">{[town?.name ? `${town.name}, MA` : '', when].filter(Boolean).join(' · ')}</p>
           <h1>{story.h1}</h1>
-          <p class="story-answer">{story.answer}</p>
+          <p class="story-answer"><Cited text={story.answer} /></p>
           <div class="hero-cta">
             <a class="btn btn-primary" href={`tel:${phoneTel}`}>Call {BUSINESS.phone}</a>
             <a class="btn btn-ghost" href={contactHref}>Request {service.title.toLowerCase()}</a>
@@ -88,8 +94,8 @@ const breadcrumb = {
         {story.sections.map((s) => (
           <section>
             <h2>{s.h}</h2>
-            {s.p.map((para) => <p>{para}</p>)}
-            {s.list && <ul>{s.list.map((li) => <li>{li}</li>)}</ul>}
+            {s.p.map((para) => <p><Cited text={para} /></p>)}
+            {s.list && <ul>{s.list.map((li) => <li><Cited text={li} /></li>)}</ul>}
           </section>
         ))}
 
@@ -99,13 +105,13 @@ const breadcrumb = {
             {faqs.map((f) => (
               <div class="qa-item">
                 <h3>{f.q}</h3>
-                <p>{f.a}</p>
+                <p><Cited text={f.a} /></p>
               </div>
             ))}
           </section>
         )}
 
-        <p class="story-byline">Job by Shane Meredith, owner and Massachusetts master plumber (license {BUSINESS.license.match(/\S+$/)?.[0]}). Written from <a href={story.source.href} rel="noopener">{story.source.label}</a>.{(story.sources || []).length > 0 && <> General background: {(story.sources || []).map((s, i) => <>{i > 0 && '; '}<a href={s.href} rel="noopener">{s.name}</a></>)}.</>}</p>
+        <p class="story-byline">Job by Shane Meredith, owner and Massachusetts master plumber (license {BUSINESS.license.match(/\S+$/)?.[0]}). Written from <a href={story.source.href} rel="noopener">{story.source.label}</a>.{(story.sources || []).length > 0 && <> General background: {(story.sources || []).map((s, i) => <>{i > 0 && '; '}<a href={s.href} rel="noopener">{s.name}</a></>)}.</>}{citesCode && <> Code references are to <a href={CMR.official} rel="noopener">248 CMR 10.00, the Massachusetts Uniform State Plumbing Code</a>, as amended effective {effective}; each one links to that section's text.</>}</p>
 
         <section class="story-links" aria-labelledby="story-links-h">
           <h2 id="story-links-h">More on this kind of job</h2>
@@ -160,6 +166,7 @@ const breadcrumb = {
     .qa-item h3 { font-size: 1.08rem; margin-bottom: .35rem; }
     .qa-item p { margin: 0; }
     .story-byline { font-size: .92rem; color: var(--ink-muted) !important; margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+    .story-body a.cmr { color: var(--ink); font-size: .9em; text-decoration: underline dotted; text-underline-offset: .18em; white-space: nowrap; }
     .story-byline a, .other-stories a { color: var(--black); font-weight: 600; text-decoration: underline; text-underline-offset: .18em; }
     .other-stories { list-style: none; padding: 0 !important; display: grid; gap: .2rem; }
     .other-stories a { display: inline-flex; align-items: center; min-height: 44px; }

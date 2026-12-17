@@ -14,7 +14,7 @@
       "h": "What was wrong with the old pump",
       "p": [
         "Shane posted this job in August 2026. The old bathroom ejector pump had a seized motor.",
-        "Sewage backed up through that leak and ran under the foundation."
+        "There was also a leak where the drain met the basin. Sewage backed up through that leak and ran under the foundation."
       ]
     },
     {
@@ -31,7 +31,7 @@
         "Installed a new Liberty Pro 370 pump in its place."
       ],
       "p": [
-        "The new pump sits in its basin with a white discharge pipe."
+        "In the photo, the basin cover of the new pump sits in the basement floor. The white discharge pipe rises from it, with a red-handled valve on the pipe."
       ]
     },
     {
@@ -39,15 +39,15 @@
       "p": [
         "Liberty Pumps, the maker, lists the Pro370-Series as a simplex sewage system. Simplex means one pump in one basin. The maker's manual lists it as a 41 gallon system.",
         "The cover has a 2\" or 3\" threaded port for the discharge and the same size port for the vent. A float switch on a removable QuickTree frame lets a plumber check the floats without pulling the pump.",
-        "The Pro370 can be bought with an alarm float. Liberty's manual refers to the Uniform Plumbing Code for a high-water alarm. Ask your plumber what Massachusetts requires."
+        "The Pro370 can be bought with an alarm float. Liberty's manual points to the Uniform Plumbing Code, a national model code, for a high-water alarm. An alarm warns you before the basin overflows, so ask your plumber about one."
       ]
     },
     {
       "h": "What a sound ejector setup has",
       "p": [
-        "Massachusetts plumbing code (248 CMR 10.15) says a drain that cannot flow to the sewer by gravity goes into a tightly covered, vented sump. In a one-family home the sewage pump needs a full-size discharge and a capacity of at least 20 gallons per minute.",
-        "The discharge line needs an accessible check valve. It also needs an accessible full-port shut-off valve after the check valve. The check valve stops the pumped waste from running back into the basin.",
-        "Liberty's manual adds two details. Put a union just above the cover so the pump can come out. Size the vent no smaller than the discharge pipe."
+        "Massachusetts plumbing code says a drain that cannot flow to the sewer by gravity goes into a tightly covered, vented sump [248 CMR 10.15(9)(a)]. In a one-family home the sewage pump needs a full-size discharge and a capacity of at least 20 gallons per minute [248 CMR 10.15(9)(b)].",
+        "The discharge line needs an accessible check valve, and an accessible full-port shut-off valve after the check valve [248 CMR 10.15(9)(b)]. The check valve stops the pumped waste from running back into the basin. The discharge pipe connects to the house drain on its own [248 CMR 10.15(9)(g)].",
+        "Liberty's manual adds two details: a union just above the cover so the pump can come out, and a vent no smaller than the discharge pipe. Massachusetts code sizes a sump vent from a table, by the size of the drain into the sump and the length of the vent [248 CMR 10.16(13)]."
       ]
     },
     {
@@ -74,7 +74,7 @@
     },
     {
       "q": "How much water per minute must a home ejector pump move in Massachusetts?",
-      "a": "Code sets a floor of 20 gallons per minute for a sewage-ejector pump in a one-family home. The pump also needs a full-size discharge."
+      "a": "Massachusetts code sets a floor of 20 gallons per minute for a sewage-ejector pump in a one-family home, and the pump needs a full-size discharge [248 CMR 10.15(9)(b)]."
     },
     {
       "q": "Can I flush wipes into a bathroom with an ejector pump?",
@@ -135,6 +135,14 @@
     {
       "claim": "An ejector pump sends waste up from a bathroom below the main drain; call a plumber if the pump does not run or sewage smells near the basin; fix leaks near a pump early",
       "source": "general advice"
+    },
+    {
+      "claim": "The new pump's discharge pipe has a red-handled valve on it",
+      "source": "photo shot-1"
+    },
+    {
+      "claim": "Code: sealed vented sump; 20 GPM in a single-family home; check valve then full-port shut-off; independent connection; sump vent sized by table",
+      "source": "248 CMR 10.15(9)(a),(b),(g); 10.16(13) (engine/code/248-cmr-10.json)"
     }
   ],
   "ownerAsset": "Shane's own account of this job (caption) and Shane's photo of the new pump in its basin"

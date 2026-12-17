@@ -41,6 +41,7 @@
       "p": [
         "A mixing valve blends hot and cold water to a set outlet temperature. That lets a heater store water hotter than you would want at the tap.",
         "ENERGY STAR makes the same point for tank water heaters: a mixing valve lets the tank run above 125°F while limiting scald risk at the fixture.",
+        "Massachusetts code caps the hot water at lavatories in public and employee restrooms at 120°F [248 CMR 10.10, Lavatories and Hand Washing Sinks]. A mixing valve is how a hot heater meets that limit at the tap.",
         "Shane says the valve lets the heaters run at their top setting, for the most hot water at each fixture."
       ]
     },
@@ -136,6 +137,10 @@
     {
       "claim": "Sloan's manual for the exact model controls; Watts is a general example of the same kind of valve",
       "source": "general advice"
+    },
+    {
+      "claim": "Code: public and employee lavatories max 120 F",
+      "source": "248 CMR 10.10 Lavatories and Hand Washing Sinks"
     }
   ],
   "ownerAsset": "Shane's own explanation of the building rule and the flow device and mixing valve setup (caption) and his photo of the piping under the sink"

@@ -23,6 +23,7 @@ Any other file in the diff fails gate 1. Layout, components, tests and business 
 - `measure-cloudflare.mjs`: real-browser visits, referrers and top pages from Cloudflare Web Analytics (bots excluded). `node engine/measure-cloudflare.mjs 7`.
 - `log.md`: one block per run.
 - `scripts/lastmod.mjs` + `src/lastmod.json`: sitemap <lastmod> = the date a page's own content (main text, links, JSON-LD) last changed. ship.mjs runs it before the tested build; never hand-edit a date.
+- `engine/code/248-cmr-10.json` + `engine/code-check.mjs`: every Massachusetts plumbing code fact in a story carries a tag like `[248 CMR 10.14(3)(l)]` (gate 13 in check-story.mjs). The registry holds each cite with a verbatim quote from 248 CMR 10.00 (as amended effective 12/8/2023). `node engine/code-check.mjs` re-reads the sections and fails if a quote is gone or a newer amendment is listed; run it monthly and before adding a cite. Add a cite only after reading the section text.
 - `config.json`: paths, branches, accounts, deploy commands, `autoPublish`.
 
 ## How a story is built

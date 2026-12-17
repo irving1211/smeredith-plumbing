@@ -34,40 +34,41 @@
       "p": [
         "The meter was raised out of its pit. The house main was upsized to 3/4 inch. At the owner's request, each fixture group runs back to a manifold.",
         "Fixture and bathroom groups were separated.",
-        "A manifold is a central point where separate supply lines to different fixture groups begin."
+        "A manifold is a central point where separate supply lines to different fixture groups begin.",
+        "The photos show the meter beside the old pit with new copper and valves after it, the manifold mounted on a plywood board with its separate supply lines, and new PVC drain and vent piping with a cleanout."
       ]
     },
     {
       "h": "What a half bath adds to the drains",
       "p": [
-        "In general, the Massachusetts plumbing code counts drain load in fixture units. A tank toilet is 4 and a lavatory is 1. A half bath adds 5 fixture units.",
-        "For comparison, a kitchen sink is 2 and a residential laundry connection is 3. A 3-inch horizontal branch carries up to 34 fixture units.",
-        "Under the code, wet vent piping may not serve a kitchen sink or washing machine, so those fixtures need their own venting."
+        "In general, the Massachusetts plumbing code counts drain load in fixture units [248 CMR 10.15(2)(a)]. A tank toilet is 4 and a lavatory is 1 [248 CMR 10.15, Table 1]. A half bath adds 5 fixture units.",
+        "For comparison, a kitchen sink is 2 and a residential laundry connection is 3 [248 CMR 10.15, Table 1]. A 3-inch horizontal branch carries up to 34 fixture units, with no more than 4 toilets [248 CMR 10.15, Table 2].",
+        "Under the code, wet vent piping may not serve a kitchen sink, garbage disposal, dishwasher or washing machine, so those fixtures need their own venting [248 CMR 10.16(5)(b)]."
       ]
     },
     {
       "h": "What a half bath adds to the water main",
       "p": [
-        "In general, the code sizes a main from fixture factor values. A tank toilet is 1 and a lavatory is 1. Add every fixture on the main, then multiply by 0.50 for a one- or two-family house.",
-        "Pipe size depends on the full fixture count. A small house with few fixtures lands in the 3/4-inch band (4.1 to 9). A result of 9.1 to 16.5 takes a 1-inch pipe."
+        "In general, the code sizes a main from fixture factor values [248 CMR 10.14(2)(a)]. A tank toilet is 1 and a lavatory is 1 [248 CMR 10.14, Table 1]. Add every fixture on the main, then multiply by 0.50 for a one- or two-family house [248 CMR 10.14, Table 2].",
+        "Pipe size depends on the full fixture count. A small house with few fixtures lands in the 3/4-inch band (4.1 to 9). A result of 9.1 to 16.5 takes a 1-inch pipe [248 CMR 10.14, Table 3]."
       ]
     },
     {
       "h": "What to check around the meter",
       "p": [],
       "list": [
-        "The code requires a full-port main control valve on the house side of the water meter.",
-        "That valve must be at least as large as the water service pipe.",
-        "A draw-off valve goes upstream of the main control valve, on the meter's discharge side.",
-        "Water pressure over 80 psi at any fixture needs a pressure reducing valve."
+        "The code requires a full-port main control valve on the house side of the water meter [248 CMR 10.14(3)(b)].",
+        "That valve must be at least as large as the water service pipe [248 CMR 10.14(3)(b)].",
+        "A draw-off valve goes upstream of the main control valve, on the meter's discharge side [248 CMR 10.14(3)(b)].",
+        "Water pressure over 80 psi at any fixture needs a pressure reducing valve, with a pressure gauge within 24 inches after it [248 CMR 10.14(2)(e)]."
       ]
     },
     {
       "h": "Steps to add a half bath",
       "p": [],
       "list": [
-        "Have the plumber check the existing drains and vents first. Fix any venting that is not legal.",
-        "Count the fixtures the main must feed, and read the pipe size from the code table.",
+        "Have the plumber survey the existing drains and vents first. The code requires that survey for every part of the system the new work touches [248 CMR 10.04(1)]. Fix any venting that is not legal.",
+        "Count the fixtures the main must feed, and read the pipe size from the code table [248 CMR 10.14, Table 3].",
         "Choose the supply layout early, such as a manifold.",
         "Plan the drain and vent path to the new room before framing."
       ]
@@ -80,7 +81,7 @@
     },
     {
       "q": "How many fixture units is a half bath?",
-      "a": "A tank toilet is 4 and a lavatory is 1 in the Massachusetts code table. That makes 5 fixture units on the drain side."
+      "a": "A tank toilet is 4 and a lavatory is 1 in the Massachusetts code table [248 CMR 10.15, Table 1]. That makes 5 fixture units on the drain side."
     },
     {
       "q": "What is a manifold in house plumbing?",
@@ -141,6 +142,14 @@
     {
       "claim": "Full-port main control valve on the discharge side of each water meter, not smaller than the water service pipe; draw-off valve upstream of it on the meter's discharge side; pressure reducing valve when pressure over 80 psig (248 CMR 10.14(2)(e) and 10.14(3)(b))",
       "source": "https://www.mass.gov/doc/248-cmr-10-uniform-state-plumbing-code/download"
+    },
+    {
+      "claim": "Photos show the meter beside the old pit with new copper and valves, the manifold on a plywood board, PVC drain and vent with a cleanout",
+      "source": "photos shot-1 to shot-3"
+    },
+    {
+      "claim": "Code: DFU method and values; branch loads; wet vent exclusions; main sizing tables; main control valve; draw-off; 80 psi PRV and gauge; survey",
+      "source": "248 CMR 10.15; 10.16(5)(b); 10.14(2),(3), Tables 1-3; 10.04(1)"
     }
   ],
   "ownerAsset": "Shane's own description of the job (caption) and his 4 photos of the meter, manifold, drain and vent piping, and water heater"

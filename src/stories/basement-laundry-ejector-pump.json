@@ -19,7 +19,7 @@
     {
       "h": "What Shane did",
       "p": [
-        "Shane installed a Liberty 404 ejector pump that lifts the laundry drain up to the main drain. The photos show the pump basin with white PVC piping, and the washer and dryer in the basement."
+        "Shane installed a Liberty 404 ejector pump that lifts the laundry drain up to the main drain. The photos show the pump basin with white PVC piping, and the washer and dryer in the basement, with the dryer's metal vent duct running up into the ceiling."
       ]
     },
     {
@@ -40,6 +40,14 @@
       ],
       "p": [
         "These are the maker's general steps. Each house differs, so a plumber confirms the layout on site."
+      ]
+    },
+    {
+      "h": "What Massachusetts code adds",
+      "p": [
+        "A drain that cannot reach the sewer by gravity goes into a tightly covered, vented sump, and a pump lifts it into the house drain [248 CMR 10.15(9)(a)].",
+        "Liberty says not to put an air admittance valve on the 404's vent. Massachusetts code does not allow air admittance valves without special permission from the state plumbing board [248 CMR 10.16(1)(e)].",
+        "A washer drain empties through an air-break into a standpipe, or into a laundry or kitchen sink with a trap of 2 inches or more [248 CMR 10.10, Automatic Clothes Washing Machine]. A standpipe stands 18 to 30 inches above the base of the machine and is at least 2 inches across. The washer's water supply needs an air gap or a backflow preventer."
       ]
     },
     {
@@ -122,6 +130,14 @@
     {
       "claim": "Model 404 lets you install fixtures where gravity drain lines are not available",
       "source": "https://www.libertypumps.com/wholesale/product/model404/"
+    },
+    {
+      "claim": "Photos show the dryer's metal vent duct running up into the ceiling",
+      "source": "photo shot-2"
+    },
+    {
+      "claim": "Code: sealed vented sump; air admittance valves need Board permission; washer air-break, standpipe 18-30 in, 2 in; washer supply backflow protection",
+      "source": "248 CMR 10.15(9)(a); 10.16(1)(e); 10.10 Automatic Clothes Washing Machine"
     }
   ],
   "ownerAsset": "Shane's own account of this job (caption) and Shane's 2 photos of the pump basin and the basement laundry"

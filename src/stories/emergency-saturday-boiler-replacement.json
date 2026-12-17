@@ -29,7 +29,8 @@
       "list": [
         "The old red boiler and its piping before the replacement.",
         "The new blue boiler with fresh copper piping and an expansion tank.",
-        "A close view of the new boiler piping."
+        "A close view of the new boiler piping.",
+        "Two circulator pumps on the new piping, and the expansion tank hung below the boiler piping."
       ],
       "p": [
         "Shane posted this job in October 2025."
@@ -41,7 +42,8 @@
         "The photos show fresh copper piping and an expansion tank on the new boiler. These parts matter in any replacement, so here is what each does in general.",
         "Heated water takes up more room. An expansion tank gives it somewhere to go. Amtrol's instructions say to set the tank's air pre-charge to match the system fill pressure.",
         "Amtrol also says to place the tank on the supply side of the boiler, not on a dead-end pipe. A relief valve must protect the system from too much pressure.",
-        "Amtrol advises that a professional plumber check the whole system, including the expansion tank, once a year. Its relief valve rule: a licensed contractor inspects it at least every 3 years."
+        "Amtrol advises that a professional plumber check the whole system, including the expansion tank, once a year. Its relief valve rule: a licensed contractor inspects it at least every 3 years.",
+        "Massachusetts plumbing code adds a rule for the water feed. A potable water connection to a heating boiler needs an approved backflow preventer or an air gap [248 CMR 10.14(7)(g)]. That keeps boiler water out of the drinking water. A manually controlled feed on a residential steam or gravity hot water system is the exception."
       ]
     },
     {
@@ -49,7 +51,7 @@
       "list": [
         "What will be working tonight, and what is left to finish?",
         "When will the plumber come back for the loose ends, and what are they?",
-        "Is the expansion tank and relief valve part of the job?",
+        "Are the expansion tank, the relief valve and the backflow preventer on the water feed part of the job?",
         "Who do I call if something is not right after he leaves?"
       ],
       "p": [
@@ -140,6 +142,14 @@
     {
       "claim": "No-heat checks: thermostat setting and batteries, boiler switch and breaker, pressure gauge near zero",
       "source": "general advice"
+    },
+    {
+      "claim": "Photos show two circulator pumps on the new piping and the expansion tank hung below the boiler piping",
+      "source": "photos shot-2, shot-3"
+    },
+    {
+      "claim": "Code: boiler water feed needs a backflow preventer or air gap; manual feed exception",
+      "source": "248 CMR 10.14(7)(g)"
     }
   ],
   "ownerAsset": "Shane's own account of the job and his 3 photos of the old boiler, the new boiler and its piping"

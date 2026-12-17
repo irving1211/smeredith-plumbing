@@ -132,8 +132,8 @@
       "why": "Lexington town page sits at position 34; small commercial half bath + coffee wash-down area.",
       "post": "see posts.json: 'A little therapy office remodel in Lexington'",
       "slug": "lexington-office-half-bath-point-of-use-water-heater",
-      "review": "2026-12-16 rewrite with sourced general sections (Irving: write without waiting on Shane, no invented job facts); os-reviewer 2 rounds: 82 (truth 88: ENERGY STAR heat pump guide cited for point-of-use)",
-      "ask": "Ask Shane: which heater model, and why the building allowed only point-of-use heaters. (optional now: page is a draft at 82-87; an answer would lift it past 90)"
+      "review": "2026-12-16 rewrite with sourced general sections (Irving: write without waiting on Shane, no invented job facts); os-reviewer 2 rounds: 82 (truth 88: ENERGY STAR heat pump guide cited for point-of-use) | 2026-12-16: held for the 0.5 GPM question; code cites added.",
+      "ask": "HOLD (2026-12-16): the page says each fixture got a 1.0 GPM flow device, but 248 CMR 10.10 caps faucets at lavatories in public and employee restrooms at 0.5 GPM. Ask Shane: which fixtures got the 1.0 GPM device (the half-bath lavatory, the coffee wash-down sink, or both), and what limits the lavatory faucet flow? Do not publish until he answers."
     },
     {
       "kind": "story",

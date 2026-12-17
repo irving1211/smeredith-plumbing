@@ -32,6 +32,18 @@
         "On this Revere job the heater's own shut-off did not work. Find your main water shut-off now, not during a leak, and make sure it turns.",
         "Look at the shut-off valve on your water heater and gently check that it turns. A. O. Smith's leak guide tells you to close it first, so you need it to work. If it is stuck, ask your plumber about replacing it."
       ]
+    },
+    {
+      "h": "What Massachusetts code asks of a new tank",
+      "p": [
+        "A replacement tank comes with a short list of code items. Ask your plumber to point each one out."
+      ],
+      "list": [
+        "A T&P relief valve, with its discharge pipe run full size, with no shut-off, to a fixture or to within 12 inches of the floor [248 CMR 10.14(6)(f)].",
+        "A drain valve at the lowest point of the tank [248 CMR 10.14(6)(b)].",
+        "No check valve on the cold supply to the heater [248 CMR 10.14(6)(c)].",
+        "A heater above a finished room sits in a safe waste pan. On a replacement, an accepted automatic water heater shut-off device and a pan can take the place of the pan's drain piping [248 CMR 10.12(1)(f)]."
+      ]
     }
   ],
   "faqs": [
@@ -90,6 +102,10 @@
     {
       "claim": "If leaking: turn off gas (or breaker), then the shut-off valve on the cold water line",
       "source": "https://www.hotwater.com/info-center/water-heater-leaking.html"
+    },
+    {
+      "claim": "Code: T&P valve and discharge; tank drain valve; no check valve on cold supply; safe waste pan and replacement alternate",
+      "source": "248 CMR 10.14(6)(b),(c),(f); 10.12(1)(f)"
     }
   ],
   "ownerAsset": "Shane's account of this job (caption) and Shane's photos of the new heater and gas connection"

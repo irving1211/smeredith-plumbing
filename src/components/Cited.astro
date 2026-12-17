@@ -1,0 +1,7 @@
+---
+// Text with code citation tags ("[248 CMR 10.14(3)(l)]") turned into links to the section text. See src/lib/cmr.js.
+import { citeParts } from '../lib/cmr.js';
+const { text } = Astro.props as { text: string };
+const parts = citeParts(text);
+---
+{parts.map((p) => p.cite ? <>(<a class="cmr" href={p.href} rel="noopener" title="Read this section of the Massachusetts plumbing code">{p.cite}</a>)</> : p.text)}
