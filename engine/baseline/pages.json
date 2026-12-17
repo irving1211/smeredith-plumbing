@@ -597,6 +597,8 @@
    "/services/water-heater-repair/",
    "/services/water-heater-replacement/",
    "/work/",
+   "/work/saugus-half-bath-water-main-upgrade/",
+   "/work/saugus-kitchen-sink-disposal-repair/",
    "/work/saugus-saddle-valve-leak-under-sink/"
   ],
   "jsonld": [
@@ -1556,7 +1558,8 @@
    "/services/water-heater-repair/",
    "/services/water-heater-replacement/",
    "/work/",
-   "/work/lynn-new-home-plumbing-upgrades/"
+   "/work/lynn-new-home-plumbing-upgrades/",
+   "/work/saugus-kitchen-sink-disposal-repair/"
   ],
   "jsonld": [
    "BreadcrumbList",
@@ -1856,7 +1859,8 @@
    "/services/water-heater-repair/",
    "/services/water-heater-replacement/",
    "/work/",
-   "/work/lynn-new-home-plumbing-upgrades/"
+   "/work/lynn-new-home-plumbing-upgrades/",
+   "/work/saugus-kitchen-sink-disposal-repair/"
   ],
   "jsonld": [
    "BreadcrumbList",
@@ -1917,6 +1921,7 @@
    "/services/water-heater-repair/",
    "/services/water-heater-replacement/",
    "/work/",
+   "/work/saugus-half-bath-water-main-upgrade/",
    "/work/somerville-two-family-remodel-plumbing/",
    "/work/stoneham-second-floor-bathroom-addition/"
   ],
@@ -2280,7 +2285,8 @@
    "/services/water-heater-repair/",
    "/services/water-heater-replacement/",
    "/work/",
-   "/work/lynn-new-home-plumbing-upgrades/"
+   "/work/lynn-new-home-plumbing-upgrades/",
+   "/work/saugus-kitchen-sink-disposal-repair/"
   ],
   "jsonld": [
    "BreadcrumbList",
@@ -2408,6 +2414,112 @@
    "WebPage"
   ]
  },
+ "work/basement-laundry-ejector-pump/": {
+  "title": "Basement Laundry Ejector Pump | S. Meredith",
+  "description": "A basement living space had no way to drain laundry to the main by gravity. Shane used a Liberty 404 ejector pump to lift the drain up to it.",
+  "canonical": "https://smeredithplumbing.com/work/basement-laundry-ejector-pump/",
+  "robots": null,
+  "h1": "Basement laundry ejector pump: laundry drains below the main drain",
+  "links": [
+   "/",
+   "/about/",
+   "/commercial/",
+   "/contact/",
+   "/heating/",
+   "/images/jobs/ejector-pump-basement-laundry/shot-1-900.webp",
+   "/images/jobs/ejector-pump-basement-laundry/shot-2-900.webp",
+   "/privacy/",
+   "/service-area/",
+   "/services/",
+   "/services/apartment-building-plumbing/",
+   "/services/laundromat-plumbing/",
+   "/services/new-construction-plumbing/",
+   "/services/restaurant-plumbing-grease-traps/",
+   "/services/sump-pump-ejector-pumps/",
+   "/work/",
+   "/work/bathroom-ejector-pump-replacement-sewage-leak/",
+   "/work/gas-to-heat-pump-water-heater-conversion/",
+   "/work/indirect-tank-ruptured-coil-relief-valve/",
+   "/work/lynn-new-home-plumbing-upgrades/"
+  ],
+  "jsonld": [
+   "BreadcrumbList",
+   "FAQPage",
+   "Plumber",
+   "WebPage"
+  ]
+ },
+ "work/bathroom-ejector-pump-replacement-sewage-leak/": {
+  "title": "Bathroom Ejector Pump Replacement | S. Meredith",
+  "description": "A bathroom ejector pump had a seized motor and a leak at the drain, letting sewage back up under the foundation. Shane replaced it with a Liberty Pro 370.",
+  "canonical": "https://smeredithplumbing.com/work/bathroom-ejector-pump-replacement-sewage-leak/",
+  "robots": null,
+  "h1": "Bathroom ejector pump replacement after a sewage leak: a seized motor",
+  "links": [
+   "/",
+   "/about/",
+   "/commercial/",
+   "/contact/",
+   "/heating/",
+   "/images/jobs/ejector-pump-swap/shot-1-900.webp",
+   "/privacy/",
+   "/service-area/",
+   "/services/",
+   "/services/apartment-building-plumbing/",
+   "/services/laundromat-plumbing/",
+   "/services/new-construction-plumbing/",
+   "/services/restaurant-plumbing-grease-traps/",
+   "/services/sump-pump-ejector-pumps/",
+   "/work/",
+   "/work/basement-laundry-ejector-pump/",
+   "/work/gas-to-heat-pump-water-heater-conversion/",
+   "/work/indirect-tank-ruptured-coil-relief-valve/",
+   "/work/lynn-new-home-plumbing-upgrades/"
+  ],
+  "jsonld": [
+   "BreadcrumbList",
+   "FAQPage",
+   "Plumber",
+   "WebPage"
+  ]
+ },
+ "work/gas-to-heat-pump-water-heater-conversion/": {
+  "title": "Gas Water Heater to Heat Pump Water Heater | S. Meredith",
+  "description": "Shane converted a natural gas water heater to a hybrid heat pump water heater. What the new unit needs: room air, a drain and a 240-volt circuit.",
+  "canonical": "https://smeredithplumbing.com/work/gas-to-heat-pump-water-heater-conversion/",
+  "robots": null,
+  "h1": "Gas water heater converted to a heat pump water heater",
+  "links": [
+   "/",
+   "/about/",
+   "/commercial/",
+   "/contact/",
+   "/heating/",
+   "/images/jobs/heat-pump-and-50-gallon-water-heaters/shot-1-900.webp",
+   "/images/jobs/heat-pump-and-50-gallon-water-heaters/shot-2-900.webp",
+   "/images/jobs/heat-pump-and-50-gallon-water-heaters/shot-3-900.webp",
+   "/privacy/",
+   "/service-area/",
+   "/services/",
+   "/services/apartment-building-plumbing/",
+   "/services/laundromat-plumbing/",
+   "/services/new-construction-plumbing/",
+   "/services/restaurant-plumbing-grease-traps/",
+   "/services/sump-pump-ejector-pumps/",
+   "/services/water-heater-replacement/",
+   "/work/",
+   "/work/basement-laundry-ejector-pump/",
+   "/work/bathroom-ejector-pump-replacement-sewage-leak/",
+   "/work/indirect-tank-ruptured-coil-relief-valve/",
+   "/work/revere-emergency-water-heater-replacement/"
+  ],
+  "jsonld": [
+   "BreadcrumbList",
+   "FAQPage",
+   "Plumber",
+   "WebPage"
+  ]
+ },
  "work/": {
   "title": "Recent Plumbing &amp; Heating Jobs | S. Meredith, Saugus MA",
   "description": "Photos of recent water heater, boiler, remodel and repair plumbing jobs by Shane Meredith in Saugus, Lynn, Somerville, Stoneham and across the North Shore.",
@@ -2518,11 +2630,16 @@
    "/services/restaurant-plumbing-grease-traps/",
    "/services/water-heater-replacement/",
    "/work/",
+   "/work/basement-laundry-ejector-pump/",
+   "/work/bathroom-ejector-pump-replacement-sewage-leak/",
+   "/work/gas-to-heat-pump-water-heater-conversion/",
    "/work/indirect-tank-ruptured-coil-relief-valve/",
    "/work/indirect-water-heater-circulator-burned-out/",
    "/work/lynn-navien-combi-boiler-repair/",
    "/work/lynn-new-home-plumbing-upgrades/",
    "/work/revere-emergency-water-heater-replacement/",
+   "/work/saugus-half-bath-water-main-upgrade/",
+   "/work/saugus-kitchen-sink-disposal-repair/",
    "/work/saugus-saddle-valve-leak-under-sink/",
    "/work/somerville-two-family-remodel-plumbing/",
    "/work/stoneham-second-floor-bathroom-addition/"
@@ -2556,10 +2673,10 @@
    "/services/new-construction-plumbing/",
    "/services/restaurant-plumbing-grease-traps/",
    "/work/",
+   "/work/bathroom-ejector-pump-replacement-sewage-leak/",
+   "/work/gas-to-heat-pump-water-heater-conversion/",
    "/work/indirect-water-heater-circulator-burned-out/",
-   "/work/lynn-navien-combi-boiler-repair/",
-   "/work/lynn-new-home-plumbing-upgrades/",
-   "/work/revere-emergency-water-heater-replacement/"
+   "/work/lynn-new-home-plumbing-upgrades/"
   ],
   "jsonld": [
    "BreadcrumbList",
@@ -2593,9 +2710,9 @@
    "/services/new-construction-plumbing/",
    "/services/restaurant-plumbing-grease-traps/",
    "/work/",
+   "/work/bathroom-ejector-pump-replacement-sewage-leak/",
+   "/work/gas-to-heat-pump-water-heater-conversion/",
    "/work/indirect-tank-ruptured-coil-relief-valve/",
-   "/work/lynn-navien-combi-boiler-repair/",
-   "/work/lynn-new-home-plumbing-upgrades/",
    "/work/saugus-saddle-valve-leak-under-sink/"
   ],
   "jsonld": [
@@ -2630,10 +2747,10 @@
    "/services/new-construction-plumbing/",
    "/services/restaurant-plumbing-grease-traps/",
    "/work/",
+   "/work/bathroom-ejector-pump-replacement-sewage-leak/",
+   "/work/gas-to-heat-pump-water-heater-conversion/",
    "/work/indirect-tank-ruptured-coil-relief-valve/",
-   "/work/indirect-water-heater-circulator-burned-out/",
-   "/work/lynn-new-home-plumbing-upgrades/",
-   "/work/revere-emergency-water-heater-replacement/"
+   "/work/lynn-new-home-plumbing-upgrades/"
   ],
   "jsonld": [
    "BreadcrumbList",
@@ -2669,9 +2786,9 @@
    "/services/new-construction-plumbing/",
    "/services/restaurant-plumbing-grease-traps/",
    "/work/",
-   "/work/indirect-tank-ruptured-coil-relief-valve/",
-   "/work/indirect-water-heater-circulator-burned-out/",
+   "/work/bathroom-ejector-pump-replacement-sewage-leak/",
    "/work/lynn-navien-combi-boiler-repair/",
+   "/work/saugus-kitchen-sink-disposal-repair/",
    "/work/saugus-saddle-valve-leak-under-sink/"
   ],
   "jsonld": [
@@ -2706,10 +2823,86 @@
    "/services/restaurant-plumbing-grease-traps/",
    "/services/water-heater-replacement/",
    "/work/",
+   "/work/bathroom-ejector-pump-replacement-sewage-leak/",
+   "/work/gas-to-heat-pump-water-heater-conversion/",
    "/work/indirect-tank-ruptured-coil-relief-valve/",
-   "/work/indirect-water-heater-circulator-burned-out/",
-   "/work/lynn-navien-combi-boiler-repair/",
    "/work/lynn-new-home-plumbing-upgrades/"
+  ],
+  "jsonld": [
+   "BreadcrumbList",
+   "FAQPage",
+   "Plumber",
+   "WebPage"
+  ]
+ },
+ "work/saugus-half-bath-water-main-upgrade/": {
+  "title": "Add a Half Bath, First Floor, Saugus | S. Meredith",
+  "description": "Shane added a small half bathroom to the first floor of a Saugus home, upsized the house main to 3/4 inch and ran fixture groups to a manifold.",
+  "canonical": "https://smeredithplumbing.com/work/saugus-half-bath-water-main-upgrade/",
+  "robots": null,
+  "h1": "Adding a half bathroom on the first floor in Saugus, MA",
+  "links": [
+   "/",
+   "/about/",
+   "/areas/saugus/",
+   "/commercial/",
+   "/contact/",
+   "/heating/",
+   "/images/jobs/saugus-half-bath-and-water-main/shot-1-900.webp",
+   "/images/jobs/saugus-half-bath-and-water-main/shot-2-900.webp",
+   "/images/jobs/saugus-half-bath-and-water-main/shot-3-900.webp",
+   "/images/jobs/saugus-half-bath-and-water-main/shot-4-900.webp",
+   "/privacy/",
+   "/service-area/",
+   "/services/",
+   "/services/apartment-building-plumbing/",
+   "/services/kitchen-bath-remodels/",
+   "/services/laundromat-plumbing/",
+   "/services/new-construction-plumbing/",
+   "/services/restaurant-plumbing-grease-traps/",
+   "/work/",
+   "/work/saugus-kitchen-sink-disposal-repair/",
+   "/work/saugus-saddle-valve-leak-under-sink/",
+   "/work/somerville-two-family-remodel-plumbing/",
+   "/work/stoneham-second-floor-bathroom-addition/"
+  ],
+  "jsonld": [
+   "BreadcrumbList",
+   "FAQPage",
+   "Plumber",
+   "WebPage"
+  ]
+ },
+ "work/saugus-kitchen-sink-disposal-repair/": {
+  "title": "Sink Strainer and Disposal Repair, Saugus | S. Meredith",
+  "description": "Shane replaced a rotted basket strainer and a failing garbage disposal at a Saugus kitchen sink, and tidied the piping to free up storage room.",
+  "canonical": "https://smeredithplumbing.com/work/saugus-kitchen-sink-disposal-repair/",
+  "robots": null,
+  "h1": "Kitchen sink strainer and garbage disposal repair in Saugus, MA",
+  "links": [
+   "/",
+   "/about/",
+   "/areas/saugus/",
+   "/commercial/",
+   "/contact/",
+   "/heating/",
+   "/images/jobs/saugus-kitchen-sink-and-laundry-valves/shot-1-900.webp",
+   "/images/jobs/saugus-kitchen-sink-and-laundry-valves/shot-2-900.webp",
+   "/images/jobs/saugus-kitchen-sink-and-laundry-valves/shot-3-900.webp",
+   "/privacy/",
+   "/service-area/",
+   "/services/",
+   "/services/apartment-building-plumbing/",
+   "/services/general-plumbing/",
+   "/services/laundromat-plumbing/",
+   "/services/leak-and-pipe-repair/",
+   "/services/new-construction-plumbing/",
+   "/services/restaurant-plumbing-grease-traps/",
+   "/work/",
+   "/work/bathroom-ejector-pump-replacement-sewage-leak/",
+   "/work/lynn-new-home-plumbing-upgrades/",
+   "/work/saugus-half-bath-water-main-upgrade/",
+   "/work/saugus-saddle-valve-leak-under-sink/"
   ],
   "jsonld": [
    "BreadcrumbList",
@@ -2742,10 +2935,10 @@
    "/services/new-construction-plumbing/",
    "/services/restaurant-plumbing-grease-traps/",
    "/work/",
-   "/work/indirect-tank-ruptured-coil-relief-valve/",
-   "/work/indirect-water-heater-circulator-burned-out/",
-   "/work/lynn-navien-combi-boiler-repair/",
-   "/work/lynn-new-home-plumbing-upgrades/"
+   "/work/bathroom-ejector-pump-replacement-sewage-leak/",
+   "/work/gas-to-heat-pump-water-heater-conversion/",
+   "/work/saugus-half-bath-water-main-upgrade/",
+   "/work/saugus-kitchen-sink-disposal-repair/"
   ],
   "jsonld": [
    "BreadcrumbList",
@@ -2780,9 +2973,9 @@
    "/services/new-construction-plumbing/",
    "/services/restaurant-plumbing-grease-traps/",
    "/work/",
-   "/work/indirect-tank-ruptured-coil-relief-valve/",
-   "/work/lynn-navien-combi-boiler-repair/",
-   "/work/lynn-new-home-plumbing-upgrades/",
+   "/work/bathroom-ejector-pump-replacement-sewage-leak/",
+   "/work/gas-to-heat-pump-water-heater-conversion/",
+   "/work/saugus-half-bath-water-main-upgrade/",
    "/work/stoneham-second-floor-bathroom-addition/"
   ],
   "jsonld": [
@@ -2818,9 +3011,9 @@
    "/services/new-construction-plumbing/",
    "/services/restaurant-plumbing-grease-traps/",
    "/work/",
-   "/work/indirect-tank-ruptured-coil-relief-valve/",
-   "/work/lynn-navien-combi-boiler-repair/",
-   "/work/lynn-new-home-plumbing-upgrades/",
+   "/work/bathroom-ejector-pump-replacement-sewage-leak/",
+   "/work/gas-to-heat-pump-water-heater-conversion/",
+   "/work/saugus-half-bath-water-main-upgrade/",
    "/work/somerville-two-family-remodel-plumbing/"
   ],
   "jsonld": [

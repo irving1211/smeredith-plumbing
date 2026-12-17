@@ -77,3 +77,12 @@ One block per run, newest last.
 - Sitemap lastmod (scripts/lastmod.mjs) shipped earlier today.
 - Ship: d29ced7c; 176 + 115 + 28 tests pass; announce re-run by hand (Git Bash turned "/" into a path; use MSYS_NO_PATHCONV=1 or pass the home URL some other way). IndexNow 200 for 10 URLs.
 - 19 photo-only jobs still need town + problem + fix from Shane (one line each). Not written: no facts to write from.
+
+## 2026-12-16 (late): code citations + 5 job pages live
+- Code currency: 248 CMR 10.00 is current at Mass Register Issue 1510, effective 12/8/2023 (mass.gov regulation page + Cornell LII). No later amendment.
+- Citation system: story text tags `[248 CMR 10.xx...]`; pages link each tag to the LII section text; byline names the official mass.gov page and the effective date. Registry engine/code/248-cmr-10.json: 65 verbatim quotes in 10 sections. engine/code-check.mjs re-verifies them and fails on a newer amendment. check-story gate 13 requires a registered tag wherever a story names the code.
+- Audit: every code claim on the live pages matched the code text. Fixed one loose definition (Somerville individual vent).
+- Reviewer rounds (os-reviewer, 2 rounds): truth errors fixed (a photo alt that named the old valves as new ones; 10.12(1)(e) said more than the code; "one shot" and posting dates read as job dates).
+- Live (deploy eccec7a0, IndexNow 200 for 18 URLs): saugus-half-bath 86.7, bathroom-ejector 88.1, basement-laundry 88.5, heat-pump 88.5, saugus-disposal 86.4. All truth 90+. Under the 90 total on Irving's OK to publish "as the best we can".
+- Held: emergency-saturday-boiler (81, thin post; ask Shane for the loose ends and what failed), Lexington (page said 1.0 GPM; code caps public/employee lavatory faucets at 0.5 GPM; ask Shane which fixture).
+- Not done: monthly code-check scheduled task (creation needs Irving's approval).
