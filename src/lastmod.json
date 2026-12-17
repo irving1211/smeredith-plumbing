@@ -60,7 +60,7 @@
     "date": "2026-12-16"
   },
   "/services/new-construction-plumbing/": {
-    "hash": "64fb84eae8e3cd6b",
+    "hash": "1a084fb00457b8b0",
     "date": "2026-12-16"
   },
   "/services/water-heater-repair/": {
@@ -68,16 +68,16 @@
     "date": null
   },
   "/services/sump-pump-ejector-pumps/": {
-    "hash": "d647515b07632f62",
-    "date": null
+    "hash": "fc679581098d5695",
+    "date": "2026-12-16"
   },
   "/services/leak-and-pipe-repair/": {
-    "hash": "8cb1d12f7960e94b",
-    "date": null
+    "hash": "510fb4c9b8fbd3e5",
+    "date": "2026-12-16"
   },
   "/services/general-plumbing/": {
-    "hash": "605a1f71b4cb7f42",
-    "date": null
+    "hash": "428601348c01f886",
+    "date": "2026-12-16"
   },
   "/services/restaurant-plumbing-grease-traps/": {
     "hash": "6e446c93d784b003",
@@ -100,7 +100,7 @@
     "date": "2026-12-16"
   },
   "/areas/saugus/": {
-    "hash": "8ff65c5f7088796c",
+    "hash": "a8c233125a86ff87",
     "date": "2026-12-16"
   },
   "/areas/lynn/": {
@@ -160,39 +160,59 @@
     "date": null
   },
   "/work/": {
-    "hash": "ea6e05ab206a1bd9",
+    "hash": "c3ef4e1659273faf",
+    "date": "2026-12-16"
+  },
+  "/work/bathroom-ejector-pump-replacement-sewage-leak/": {
+    "hash": "1e4f475acffa6bd6",
+    "date": "2026-12-16"
+  },
+  "/work/gas-to-heat-pump-water-heater-conversion/": {
+    "hash": "3364229e96a378a7",
     "date": "2026-12-16"
   },
   "/work/indirect-tank-ruptured-coil-relief-valve/": {
-    "hash": "b115441573b74bee",
+    "hash": "525dfc7f0cca7c56",
     "date": "2026-12-16"
   },
   "/work/lynn-new-home-plumbing-upgrades/": {
-    "hash": "c3a1d097b3533a87",
+    "hash": "06184efcf06f3507",
     "date": "2026-12-16"
   },
   "/work/lynn-navien-combi-boiler-repair/": {
-    "hash": "991efc0ff4896ebd",
+    "hash": "fa575b8897e620f1",
+    "date": "2026-12-16"
+  },
+  "/work/basement-laundry-ejector-pump/": {
+    "hash": "bc0e624e9620300e",
     "date": "2026-12-16"
   },
   "/work/indirect-water-heater-circulator-burned-out/": {
-    "hash": "e812f924faef07f3",
+    "hash": "f89120967ac17d44",
     "date": "2026-12-16"
   },
   "/work/revere-emergency-water-heater-replacement/": {
-    "hash": "3e711be7879f200e",
+    "hash": "b0e4022e3df0c44d",
+    "date": "2026-12-16"
+  },
+  "/work/saugus-half-bath-water-main-upgrade/": {
+    "hash": "81b329da22344f74",
+    "date": "2026-12-16"
+  },
+  "/work/saugus-kitchen-sink-disposal-repair/": {
+    "hash": "1be6cabeef73fd11",
     "date": "2026-12-16"
   },
   "/work/saugus-saddle-valve-leak-under-sink/": {
-    "hash": "f6850d9053292a38",
+    "hash": "44f7ac7009404609",
     "date": "2026-12-16"
   },
   "/work/somerville-two-family-remodel-plumbing/": {
-    "hash": "0f1b6998661e30d8",
+    "hash": "771cf8d4ba7d1f77",
     "date": "2026-12-16"
   },
   "/work/stoneham-second-floor-bathroom-addition/": {
-    "hash": "88f3292ade1ce83e",
+    "hash": "89d6897bcfa870f7",
     "date": "2026-12-16"
   },
   "/about/": {
