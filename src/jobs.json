@@ -6,22 +6,25 @@
     "service": "kitchen-bath-remodels",
     "photos": [
       {
-        "src": "/images/jobs/kitchen-bath-remodel/shot-1-900.webp",
+        "src": "/images/jobs/kitchen-bath-remodel/finished-bathroom-tiled-walk-in-shower-black-vanity-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/kitchen-bath-remodel/shot-1.jpg"
+        "original": "/images/jobs/kitchen-bath-remodel/finished-bathroom-tiled-walk-in-shower-black-vanity.jpg",
+        "alt": "Finished bathroom with a tiled walk-in shower, black vanity and toilet"
       },
       {
-        "src": "/images/jobs/kitchen-bath-remodel/shot-2-900.webp",
+        "src": "/images/jobs/kitchen-bath-remodel/finished-kitchen-gray-shaker-cabinets-stainless-range-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/kitchen-bath-remodel/shot-2.jpg"
+        "original": "/images/jobs/kitchen-bath-remodel/finished-kitchen-gray-shaker-cabinets-stainless-range.jpg",
+        "alt": "Finished kitchen with gray shaker cabinets, a stainless range and dishwasher"
       },
       {
-        "src": "/images/jobs/kitchen-bath-remodel/shot-3-900.webp",
+        "src": "/images/jobs/kitchen-bath-remodel/rough-in-new-drain-lines-opened-floor-900.webp",
         "width": 900,
         "height": 675,
-        "original": "/images/jobs/kitchen-bath-remodel/shot-3.jpg"
+        "original": "/images/jobs/kitchen-bath-remodel/rough-in-new-drain-lines-opened-floor.jpg",
+        "alt": "Rough-in stage: new drain lines in an opened floor between framed walls"
       }
     ]
   },
@@ -32,16 +35,18 @@
     "service": "water-heater-replacement",
     "photos": [
       {
-        "src": "/images/jobs/compact-water-heater-cabinet/shot-1-900.webp",
+        "src": "/images/jobs/compact-water-heater-cabinet/small-electric-water-heater-under-sink-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/compact-water-heater-cabinet/shot-1.jpg"
+        "original": "/images/jobs/compact-water-heater-cabinet/small-electric-water-heater-under-sink.jpg",
+        "alt": "Small electric water heater mounted under a sink, with copper supply lines"
       },
       {
-        "src": "/images/jobs/compact-water-heater-cabinet/shot-2-900.webp",
+        "src": "/images/jobs/compact-water-heater-cabinet/under-sink-water-heater-copper-piping-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/compact-water-heater-cabinet/shot-2.jpg"
+        "original": "/images/jobs/compact-water-heater-cabinet/under-sink-water-heater-copper-piping.jpg",
+        "alt": "Under-sink water heater beside the sink drain and copper piping"
       }
     ]
   },
@@ -52,16 +57,18 @@
     "service": "boiler-service",
     "photos": [
       {
-        "src": "/images/jobs/boiler-manifold-room/shot-1-900.webp",
+        "src": "/images/jobs/boiler-manifold-room/high-efficiency-boiler-indirect-tank-zone-manifold-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/boiler-manifold-room/shot-1.jpg"
+        "original": "/images/jobs/boiler-manifold-room/high-efficiency-boiler-indirect-tank-zone-manifold.jpg",
+        "alt": "High-efficiency boiler, indirect water heater tank and zone manifold in a basement"
       },
       {
-        "src": "/images/jobs/boiler-manifold-room/shot-2-900.webp",
+        "src": "/images/jobs/boiler-manifold-room/basement-mechanical-room-water-heater-tagged-piping-900.webp",
         "width": 880,
         "height": 1168,
-        "original": "/images/jobs/boiler-manifold-room/shot-2.jpg"
+        "original": "/images/jobs/boiler-manifold-room/basement-mechanical-room-water-heater-tagged-piping.jpg",
+        "alt": "Basement mechanical room with a water heater, tagged piping and vent pipe"
       }
     ]
   },
@@ -72,16 +79,18 @@
     "service": "boiler-service",
     "photos": [
       {
-        "src": "/images/jobs/boiler-room-upgrades/shot-2-900.webp",
+        "src": "/images/jobs/boiler-room-upgrades/blue-boiler-new-circulator-pumps-expansion-tank-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/boiler-room-upgrades/shot-2.jpg"
+        "original": "/images/jobs/boiler-room-upgrades/blue-boiler-new-circulator-pumps-expansion-tank.jpg",
+        "alt": "Blue boiler with new circulator pumps, an expansion tank and the water heater"
       },
       {
-        "src": "/images/jobs/boiler-room-upgrades/shot-1-900.webp",
+        "src": "/images/jobs/boiler-room-upgrades/red-cast-iron-boiler-new-circulators-valves-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/boiler-room-upgrades/shot-1.jpg"
+        "original": "/images/jobs/boiler-room-upgrades/red-cast-iron-boiler-new-circulators-valves.jpg",
+        "alt": "Red cast-iron boiler with new circulators and valves beside the water heater"
       }
     ]
   },
@@ -92,10 +101,11 @@
     "service": "water-heater-replacement",
     "photos": [
       {
-        "src": "/images/jobs/single-water-heater-open-basement/shot-1-900.webp",
+        "src": "/images/jobs/single-water-heater-open-basement/gas-water-heater-new-vent-pipe-open-basement-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/single-water-heater-open-basement/shot-1.jpg"
+        "original": "/images/jobs/single-water-heater-open-basement/gas-water-heater-new-vent-pipe-open-basement.jpg",
+        "alt": "Gas water heater with a new vent pipe in an open basement"
       }
     ]
   },
@@ -106,16 +116,18 @@
     "service": "water-heater-replacement",
     "photos": [
       {
-        "src": "/images/jobs/twin-water-heaters/shot-1-900.webp",
+        "src": "/images/jobs/twin-water-heaters/two-gas-water-heaters-side-by-side-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/twin-water-heaters/shot-1.jpg"
+        "original": "/images/jobs/twin-water-heaters/two-gas-water-heaters-side-by-side.jpg",
+        "alt": "Two gas water heaters installed side by side with new venting"
       },
       {
-        "src": "/images/jobs/twin-water-heaters/shot-2-900.webp",
+        "src": "/images/jobs/twin-water-heaters/two-new-gas-water-heaters-gas-lines-venting-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/twin-water-heaters/shot-2.jpg"
+        "original": "/images/jobs/twin-water-heaters/two-new-gas-water-heaters-gas-lines-venting.jpg",
+        "alt": "Two new gas water heaters with their gas lines and vent connectors"
       }
     ]
   },
@@ -126,16 +138,18 @@
     "service": "water-heater-replacement",
     "photos": [
       {
-        "src": "/images/jobs/single-water-heater-brick-cellar/shot-2-900.webp",
+        "src": "/images/jobs/single-water-heater-brick-cellar/gas-water-heater-vent-pipe-old-cellar-900.webp",
         "width": 900,
         "height": 1332,
-        "original": "/images/jobs/single-water-heater-brick-cellar/shot-2.jpg"
+        "original": "/images/jobs/single-water-heater-brick-cellar/gas-water-heater-vent-pipe-old-cellar.jpg",
+        "alt": "Gas water heater and vent pipe against an old cellar wall"
       },
       {
-        "src": "/images/jobs/single-water-heater-brick-cellar/shot-1-900.webp",
+        "src": "/images/jobs/single-water-heater-brick-cellar/gas-water-heater-new-copper-piping-old-cellar-900.webp",
         "width": 900,
         "height": 1185,
-        "original": "/images/jobs/single-water-heater-brick-cellar/shot-1.jpg"
+        "original": "/images/jobs/single-water-heater-brick-cellar/gas-water-heater-new-copper-piping-old-cellar.jpg",
+        "alt": "Gas water heater with new copper piping in an old cellar"
       }
     ]
   },
@@ -146,16 +160,18 @@
     "service": "kitchen-bath-remodels",
     "photos": [
       {
-        "src": "/images/jobs/pattern-tile-bath/shot-1-900.webp",
+        "src": "/images/jobs/pattern-tile-bath/tub-shower-patterned-tile-accent-wall-handheld-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/pattern-tile-bath/shot-1.jpg"
+        "original": "/images/jobs/pattern-tile-bath/tub-shower-patterned-tile-accent-wall-handheld.jpg",
+        "alt": "Tub and shower with a patterned tile accent wall and a handheld shower"
       },
       {
-        "src": "/images/jobs/pattern-tile-bath/shot-2-900.webp",
+        "src": "/images/jobs/pattern-tile-bath/bathroom-hexagon-floor-tile-white-vanity-toilet-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/pattern-tile-bath/shot-2.jpg"
+        "original": "/images/jobs/pattern-tile-bath/bathroom-hexagon-floor-tile-white-vanity-toilet.jpg",
+        "alt": "Bathroom with hexagon floor tile, a white vanity and toilet"
       }
     ]
   },
@@ -166,10 +182,11 @@
     "service": "kitchen-bath-remodels",
     "photos": [
       {
-        "src": "/images/jobs/black-tile-bath/shot-1-900.webp",
+        "src": "/images/jobs/black-tile-bath/bathroom-dark-tile-tub-surround-marble-floor-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/black-tile-bath/shot-1.jpg"
+        "original": "/images/jobs/black-tile-bath/bathroom-dark-tile-tub-surround-marble-floor.jpg",
+        "alt": "Bathroom with a dark tile tub surround, marble floor and white vanity"
       }
     ]
   },
@@ -180,10 +197,11 @@
     "service": "kitchen-bath-remodels",
     "photos": [
       {
-        "src": "/images/jobs/dark-tile-bath/shot-1-900.webp",
+        "src": "/images/jobs/dark-tile-bath/bathroom-dark-green-tile-wood-vanity-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/dark-tile-bath/shot-1.jpg"
+        "original": "/images/jobs/dark-tile-bath/bathroom-dark-green-tile-wood-vanity.jpg",
+        "alt": "Bathroom with a dark green tile tub wall, wood vanity and lighted mirror"
       }
     ]
   },
@@ -199,31 +217,31 @@
     ],
     "photos": [
       {
-        "src": "/images/jobs/somerville-two-family-remodel-rough-in/shot-1-900.webp",
+        "src": "/images/jobs/somerville-two-family-remodel-rough-in/copper-supply-rough-in-shower-valve-opened-wall-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/somerville-two-family-remodel-rough-in/shot-1.jpg",
+        "original": "/images/jobs/somerville-two-family-remodel-rough-in/copper-supply-rough-in-shower-valve-opened-wall.jpg",
         "alt": "Copper supply rough-in at a shower valve in an opened wall, Somerville"
       },
       {
-        "src": "/images/jobs/somerville-two-family-remodel-rough-in/shot-2-900.webp",
+        "src": "/images/jobs/somerville-two-family-remodel-rough-in/shower-pan-set-framed-studs-before-walls-900.webp",
         "width": 720,
         "height": 960,
-        "original": "/images/jobs/somerville-two-family-remodel-rough-in/shot-2.jpg",
+        "original": "/images/jobs/somerville-two-family-remodel-rough-in/shower-pan-set-framed-studs-before-walls.jpg",
         "alt": "Shower pan set between framed studs before the walls are closed"
       },
       {
-        "src": "/images/jobs/somerville-two-family-remodel-rough-in/shot-3-900.webp",
+        "src": "/images/jobs/somerville-two-family-remodel-rough-in/white-pvc-drain-vent-piping-floor-somerville-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/somerville-two-family-remodel-rough-in/shot-3.jpg",
+        "original": "/images/jobs/somerville-two-family-remodel-rough-in/white-pvc-drain-vent-piping-floor-somerville.jpg",
         "alt": "White PVC drain and vent piping under the floor of a Somerville remodel"
       },
       {
-        "src": "/images/jobs/somerville-two-family-remodel-rough-in/shot-4-900.webp",
+        "src": "/images/jobs/somerville-two-family-remodel-rough-in/waste-vent-piping-run-front-framing-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/somerville-two-family-remodel-rough-in/shot-4.jpg",
+        "original": "/images/jobs/somerville-two-family-remodel-rough-in/waste-vent-piping-run-front-framing.jpg",
         "alt": "Waste and vent piping run in front of the framing"
       }
     ]
@@ -237,31 +255,31 @@
     "date": "2025-10",
     "photos": [
       {
-        "src": "/images/jobs/somerville-remodel-turned-over/shot-1-900.webp",
+        "src": "/images/jobs/somerville-remodel-turned-over/finished-bathroom-toilet-vanity-somerville-900.webp",
         "width": 900,
         "height": 675,
-        "original": "/images/jobs/somerville-remodel-turned-over/shot-1.jpg",
+        "original": "/images/jobs/somerville-remodel-turned-over/finished-bathroom-toilet-vanity-somerville.jpg",
         "alt": "Finished bathroom with toilet and vanity, Somerville"
       },
       {
-        "src": "/images/jobs/somerville-remodel-turned-over/shot-2-900.webp",
+        "src": "/images/jobs/somerville-remodel-turned-over/second-bathroom-gray-vanity-toilet-somerville-900.webp",
         "width": 900,
         "height": 675,
-        "original": "/images/jobs/somerville-remodel-turned-over/shot-2.jpg",
+        "original": "/images/jobs/somerville-remodel-turned-over/second-bathroom-gray-vanity-toilet-somerville.jpg",
         "alt": "Second bathroom with a gray vanity and toilet, Somerville"
       },
       {
-        "src": "/images/jobs/somerville-remodel-turned-over/shot-3-900.webp",
+        "src": "/images/jobs/somerville-remodel-turned-over/tiled-shower-black-trim-hand-shower-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/somerville-remodel-turned-over/shot-3.jpg",
+        "original": "/images/jobs/somerville-remodel-turned-over/tiled-shower-black-trim-hand-shower.jpg",
         "alt": "Tiled shower with black trim and a hand shower"
       },
       {
-        "src": "/images/jobs/somerville-remodel-turned-over/shot-4-900.webp",
+        "src": "/images/jobs/somerville-remodel-turned-over/kitchen-sink-dishwasher-finished-somerville-remodel-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/somerville-remodel-turned-over/shot-4.jpg",
+        "original": "/images/jobs/somerville-remodel-turned-over/kitchen-sink-dishwasher-finished-somerville-remodel.jpg",
         "alt": "Kitchen sink and dishwasher on a finished Somerville remodel"
       }
     ]
@@ -278,31 +296,31 @@
     ],
     "photos": [
       {
-        "src": "/images/jobs/stoneham-second-floor-remodel/shot-1-900.webp",
+        "src": "/images/jobs/stoneham-second-floor-remodel/new-second-floor-bathroom-vanity-shower-stoneham-900.webp",
         "width": 900,
         "height": 675,
-        "original": "/images/jobs/stoneham-second-floor-remodel/shot-1.jpg",
+        "original": "/images/jobs/stoneham-second-floor-remodel/new-second-floor-bathroom-vanity-shower-stoneham.jpg",
         "alt": "New second-floor bathroom with vanity and shower, Stoneham"
       },
       {
-        "src": "/images/jobs/stoneham-second-floor-remodel/shot-2-900.webp",
+        "src": "/images/jobs/stoneham-second-floor-remodel/new-shower-stall-added-bathroom-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/stoneham-second-floor-remodel/shot-2.jpg",
+        "original": "/images/jobs/stoneham-second-floor-remodel/new-shower-stall-added-bathroom.jpg",
         "alt": "New shower stall in the added bathroom"
       },
       {
-        "src": "/images/jobs/stoneham-second-floor-remodel/shot-3-900.webp",
+        "src": "/images/jobs/stoneham-second-floor-remodel/repiped-kitchen-sink-garbage-disposal-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/stoneham-second-floor-remodel/shot-3.jpg",
+        "original": "/images/jobs/stoneham-second-floor-remodel/repiped-kitchen-sink-garbage-disposal.jpg",
         "alt": "Repiped kitchen sink with garbage disposal"
       },
       {
-        "src": "/images/jobs/stoneham-second-floor-remodel/shot-4-900.webp",
+        "src": "/images/jobs/stoneham-second-floor-remodel/stacked-washer-dryer-new-second-floor-laundry-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/stoneham-second-floor-remodel/shot-4.jpg",
+        "original": "/images/jobs/stoneham-second-floor-remodel/stacked-washer-dryer-new-second-floor-laundry.jpg",
         "alt": "Stacked washer and dryer on the new second-floor laundry hookup"
       }
     ]
@@ -316,10 +334,10 @@
     "date": "2026-02",
     "photos": [
       {
-        "src": "/images/jobs/lexington-therapy-office-half-bath/shot-1-900.webp",
+        "src": "/images/jobs/lexington-therapy-office-half-bath/copper-hot-cold-piping-trap-sink-lexington-900.webp",
         "width": 640,
         "height": 853,
-        "original": "/images/jobs/lexington-therapy-office-half-bath/shot-1.jpg",
+        "original": "/images/jobs/lexington-therapy-office-half-bath/copper-hot-cold-piping-trap-sink-lexington.jpg",
         "alt": "Copper hot and cold piping and trap under a sink in a Lexington office"
       }
     ]
@@ -333,10 +351,10 @@
     "date": "2026-05",
     "photos": [
       {
-        "src": "/images/jobs/haverhill-five-zone-boiler/shot-1-900.webp",
+        "src": "/images/jobs/haverhill-five-zone-boiler/high-efficiency-boiler-indirect-tank-five-zone-900.webp",
         "width": 640,
         "height": 853,
-        "original": "/images/jobs/haverhill-five-zone-boiler/shot-1.jpg",
+        "original": "/images/jobs/haverhill-five-zone-boiler/high-efficiency-boiler-indirect-tank-five-zone.jpg",
         "alt": "High-efficiency boiler, indirect tank and five-zone manifold in a Haverhill basement"
       }
     ]
@@ -350,24 +368,24 @@
     "date": "2025-11",
     "photos": [
       {
-        "src": "/images/jobs/lynn-navien-combi-repair/shot-1-900.webp",
+        "src": "/images/jobs/lynn-navien-combi-repair/diverter-valve-circulator-pump-navien-combi-boiler-900.webp",
         "width": 720,
         "height": 960,
-        "original": "/images/jobs/lynn-navien-combi-repair/shot-1.jpg",
+        "original": "/images/jobs/lynn-navien-combi-repair/diverter-valve-circulator-pump-navien-combi-boiler.jpg",
         "alt": "Diverter valve and circulator pump from a Navien combi boiler"
       },
       {
-        "src": "/images/jobs/lynn-navien-combi-repair/shot-2-900.webp",
+        "src": "/images/jobs/lynn-navien-combi-repair/inside-navien-combi-boiler-during-repair-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/lynn-navien-combi-repair/shot-2.jpg",
+        "original": "/images/jobs/lynn-navien-combi-repair/inside-navien-combi-boiler-during-repair.jpg",
         "alt": "Inside the Navien combi boiler during the repair"
       },
       {
-        "src": "/images/jobs/lynn-navien-combi-repair/shot-3-900.webp",
+        "src": "/images/jobs/lynn-navien-combi-repair/navien-boiler-display-after-repair-900.webp",
         "width": 720,
         "height": 960,
-        "original": "/images/jobs/lynn-navien-combi-repair/shot-3.jpg",
+        "original": "/images/jobs/lynn-navien-combi-repair/navien-boiler-display-after-repair.jpg",
         "alt": "Navien boiler display after the repair"
       }
     ]
@@ -384,31 +402,31 @@
     ],
     "photos": [
       {
-        "src": "/images/jobs/lynn-new-house-maintenance/shot-1-900.webp",
+        "src": "/images/jobs/lynn-new-house-maintenance/new-shut-off-drain-house-side-water-900.webp",
         "width": 900,
         "height": 1194,
-        "original": "/images/jobs/lynn-new-house-maintenance/shot-1.jpg",
+        "original": "/images/jobs/lynn-new-house-maintenance/new-shut-off-drain-house-side-water.jpg",
         "alt": "New shut-off and drain on the house side of the water meter"
       },
       {
-        "src": "/images/jobs/lynn-new-house-maintenance/shot-2-900.webp",
+        "src": "/images/jobs/lynn-new-house-maintenance/copper-water-main-piping-meter-lynn-basement-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/lynn-new-house-maintenance/shot-2.jpg",
+        "original": "/images/jobs/lynn-new-house-maintenance/copper-water-main-piping-meter-lynn-basement.jpg",
         "alt": "Copper water main piping at the meter in a Lynn basement"
       },
       {
-        "src": "/images/jobs/lynn-new-house-maintenance/shot-3-900.webp",
+        "src": "/images/jobs/lynn-new-house-maintenance/copper-supply-repiped-press-fittings-drain-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/lynn-new-house-maintenance/shot-3.jpg",
+        "original": "/images/jobs/lynn-new-house-maintenance/copper-supply-repiped-press-fittings-drain.jpg",
         "alt": "Copper supply repiped with press fittings beside a drain"
       },
       {
-        "src": "/images/jobs/lynn-new-house-maintenance/shot-4-900.webp",
+        "src": "/images/jobs/lynn-new-house-maintenance/repiped-copper-lines-floor-joists-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/lynn-new-house-maintenance/shot-4.jpg",
+        "original": "/images/jobs/lynn-new-house-maintenance/repiped-copper-lines-floor-joists.jpg",
         "alt": "Repiped copper lines under the floor joists"
       }
     ]
@@ -425,17 +443,17 @@
     ],
     "photos": [
       {
-        "src": "/images/jobs/revere-emergency-water-heater/shot-1-900.webp",
+        "src": "/images/jobs/revere-emergency-water-heater/new-gas-water-heater-revere-basement-900.webp",
         "width": 900,
         "height": 904,
-        "original": "/images/jobs/revere-emergency-water-heater/shot-1.jpg",
+        "original": "/images/jobs/revere-emergency-water-heater/new-gas-water-heater-revere-basement.jpg",
         "alt": "New gas water heater in a Revere basement"
       },
       {
-        "src": "/images/jobs/revere-emergency-water-heater/shot-2-900.webp",
+        "src": "/images/jobs/revere-emergency-water-heater/base-new-water-heater-gas-connection-900.webp",
         "width": 900,
         "height": 904,
-        "original": "/images/jobs/revere-emergency-water-heater/shot-2.jpg",
+        "original": "/images/jobs/revere-emergency-water-heater/base-new-water-heater-gas-connection.jpg",
         "alt": "Base of the new water heater with its gas connection"
       }
     ]
@@ -449,17 +467,17 @@
     "date": "2026-03",
     "photos": [
       {
-        "src": "/images/jobs/peabody-vanity-swap/shot-1-900.webp",
+        "src": "/images/jobs/peabody-vanity-swap/old-oak-vanity-before-swap-peabody-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/peabody-vanity-swap/shot-1.jpg",
+        "original": "/images/jobs/peabody-vanity-swap/old-oak-vanity-before-swap-peabody.jpg",
         "alt": "Old oak vanity before the swap, Peabody"
       },
       {
-        "src": "/images/jobs/peabody-vanity-swap/shot-2-900.webp",
+        "src": "/images/jobs/peabody-vanity-swap/new-dark-vanity-black-faucet-900.webp",
         "width": 896,
         "height": 1200,
-        "original": "/images/jobs/peabody-vanity-swap/shot-2.jpg",
+        "original": "/images/jobs/peabody-vanity-swap/new-dark-vanity-black-faucet.jpg",
         "alt": "New dark vanity with a black faucet",
         "edited": "Widened with Google Flow (surroundings only). The untouched photo is in the vault harvest folder."
       }
@@ -477,31 +495,31 @@
     ],
     "photos": [
       {
-        "src": "/images/jobs/saugus-half-bath-and-water-main/shot-1-900.webp",
+        "src": "/images/jobs/saugus-half-bath-and-water-main/water-meter-raised-out-pit-new-copper-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/saugus-half-bath-and-water-main/shot-1.jpg",
+        "original": "/images/jobs/saugus-half-bath-and-water-main/water-meter-raised-out-pit-new-copper.jpg",
         "alt": "Water meter raised out of its pit with new copper"
       },
       {
-        "src": "/images/jobs/saugus-half-bath-and-water-main/shot-2-900.webp",
+        "src": "/images/jobs/saugus-half-bath-and-water-main/manifold-separate-supply-lines-new-drain-piping-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/saugus-half-bath-and-water-main/shot-2.jpg",
+        "original": "/images/jobs/saugus-half-bath-and-water-main/manifold-separate-supply-lines-new-drain-piping.jpg",
         "alt": "Manifold with separate supply lines and new drain piping"
       },
       {
-        "src": "/images/jobs/saugus-half-bath-and-water-main/shot-3-900.webp",
+        "src": "/images/jobs/saugus-half-bath-and-water-main/new-pvc-drain-vent-piping-above-manifold-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/saugus-half-bath-and-water-main/shot-3.jpg",
+        "original": "/images/jobs/saugus-half-bath-and-water-main/new-pvc-drain-vent-piping-above-manifold.jpg",
         "alt": "New PVC drain and vent piping above the manifold"
       },
       {
-        "src": "/images/jobs/saugus-half-bath-and-water-main/shot-4-900.webp",
+        "src": "/images/jobs/saugus-half-bath-and-water-main/new-water-heater-drain-line-narrow-saugus-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/saugus-half-bath-and-water-main/shot-4.jpg",
+        "original": "/images/jobs/saugus-half-bath-and-water-main/new-water-heater-drain-line-narrow-saugus.jpg",
         "alt": "New water heater and drain line in a narrow Saugus basement run"
       }
     ]
@@ -518,24 +536,24 @@
     ],
     "photos": [
       {
-        "src": "/images/jobs/saugus-kitchen-sink-and-laundry-valves/shot-1-900.webp",
+        "src": "/images/jobs/saugus-kitchen-sink-and-laundry-valves/new-basket-strainer-disposal-tidied-drain-piping-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/saugus-kitchen-sink-and-laundry-valves/shot-1.jpg",
+        "original": "/images/jobs/saugus-kitchen-sink-and-laundry-valves/new-basket-strainer-disposal-tidied-drain-piping.jpg",
         "alt": "New basket strainer and disposal with tidied drain piping"
       },
       {
-        "src": "/images/jobs/saugus-kitchen-sink-and-laundry-valves/shot-2-900.webp",
+        "src": "/images/jobs/saugus-kitchen-sink-and-laundry-valves/reworked-piping-kitchen-sink-900.webp",
         "width": 900,
         "height": 1194,
-        "original": "/images/jobs/saugus-kitchen-sink-and-laundry-valves/shot-2.jpg",
+        "original": "/images/jobs/saugus-kitchen-sink-and-laundry-valves/reworked-piping-kitchen-sink.jpg",
         "alt": "Reworked piping under a kitchen sink"
       },
       {
-        "src": "/images/jobs/saugus-kitchen-sink-and-laundry-valves/shot-3-900.webp",
+        "src": "/images/jobs/saugus-kitchen-sink-and-laundry-valves/old-gate-style-laundry-valves-round-handles-900.webp",
         "width": 900,
         "height": 1194,
-        "original": "/images/jobs/saugus-kitchen-sink-and-laundry-valves/shot-3.jpg",
+        "original": "/images/jobs/saugus-kitchen-sink-and-laundry-valves/old-gate-style-laundry-valves-round-handles.jpg",
         "alt": "Old gate-style laundry valves with round handles on a basement wall"
       }
     ]
@@ -549,38 +567,38 @@
     "date": "2025-09",
     "photos": [
       {
-        "src": "/images/jobs/saugus-bathroom-service-visit/shot-1-900.webp",
+        "src": "/images/jobs/saugus-bathroom-service-visit/older-toilet-before-swap-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/saugus-bathroom-service-visit/shot-1.jpg",
+        "original": "/images/jobs/saugus-bathroom-service-visit/older-toilet-before-swap.jpg",
         "alt": "Older toilet before the swap"
       },
       {
-        "src": "/images/jobs/saugus-bathroom-service-visit/shot-2-900.webp",
+        "src": "/images/jobs/saugus-bathroom-service-visit/new-elongated-toilet-same-spot-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/saugus-bathroom-service-visit/shot-2.jpg",
+        "original": "/images/jobs/saugus-bathroom-service-visit/new-elongated-toilet-same-spot.jpg",
         "alt": "New elongated toilet in the same spot"
       },
       {
-        "src": "/images/jobs/saugus-bathroom-service-visit/shot-3-900.webp",
+        "src": "/images/jobs/saugus-bathroom-service-visit/tub-drain-before-new-stopper-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/saugus-bathroom-service-visit/shot-3.jpg",
+        "original": "/images/jobs/saugus-bathroom-service-visit/tub-drain-before-new-stopper.jpg",
         "alt": "Tub drain before the new stopper"
       },
       {
-        "src": "/images/jobs/saugus-bathroom-service-visit/shot-4-900.webp",
+        "src": "/images/jobs/saugus-bathroom-service-visit/tub-drain-new-stopper-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/saugus-bathroom-service-visit/shot-4.jpg",
+        "original": "/images/jobs/saugus-bathroom-service-visit/tub-drain-new-stopper.jpg",
         "alt": "Tub drain with a new stopper"
       },
       {
-        "src": "/images/jobs/saugus-bathroom-service-visit/shot-5-900.webp",
+        "src": "/images/jobs/saugus-bathroom-service-visit/shower-valve-body-opened-wall-900.webp",
         "width": 900,
         "height": 1194,
-        "original": "/images/jobs/saugus-bathroom-service-visit/shot-5.jpg",
+        "original": "/images/jobs/saugus-bathroom-service-visit/shower-valve-body-opened-wall.jpg",
         "alt": "Shower valve body in the opened wall"
       }
     ]
@@ -597,17 +615,17 @@
     ],
     "photos": [
       {
-        "src": "/images/jobs/saugus-saddle-valve-leak/shot-1-900.webp",
+        "src": "/images/jobs/saugus-saddle-valve-leak/corroded-saddle-valve-removed-supply-line-900.webp",
         "width": 900,
         "height": 915,
-        "original": "/images/jobs/saugus-saddle-valve-leak/shot-1.jpg",
+        "original": "/images/jobs/saugus-saddle-valve-leak/corroded-saddle-valve-removed-supply-line.jpg",
         "alt": "Corroded saddle valve removed from a supply line"
       },
       {
-        "src": "/images/jobs/saugus-saddle-valve-leak/shot-2-900.webp",
+        "src": "/images/jobs/saugus-saddle-valve-leak/new-shut-off-valves-supply-lines-sink-900.webp",
         "width": 900,
         "height": 915,
-        "original": "/images/jobs/saugus-saddle-valve-leak/shot-2.jpg",
+        "original": "/images/jobs/saugus-saddle-valve-leak/new-shut-off-valves-supply-lines-sink.jpg",
         "alt": "New shut-off valves on the supply lines under a sink"
       }
     ]
@@ -620,17 +638,17 @@
     "date": "2025-07",
     "photos": [
       {
-        "src": "/images/jobs/power-vent-water-heater-50-gallon/shot-1-900.webp",
+        "src": "/images/jobs/power-vent-water-heater-50-gallon/old-gas-water-heater-furnace-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/power-vent-water-heater-50-gallon/shot-1.jpg",
+        "original": "/images/jobs/power-vent-water-heater-50-gallon/old-gas-water-heater-furnace.jpg",
         "alt": "Old gas water heater next to a furnace"
       },
       {
-        "src": "/images/jobs/power-vent-water-heater-50-gallon/shot-2-900.webp",
+        "src": "/images/jobs/power-vent-water-heater-50-gallon/new-50-gallon-power-vent-water-heater-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/power-vent-water-heater-50-gallon/shot-2.jpg",
+        "original": "/images/jobs/power-vent-water-heater-50-gallon/new-50-gallon-power-vent-water-heater.jpg",
         "alt": "New 50-gallon power-vent water heater in the same spot"
       }
     ]
@@ -646,31 +664,31 @@
     ],
     "photos": [
       {
-        "src": "/images/jobs/atmospheric-water-heater-40-gallon/shot-1-900.webp",
+        "src": "/images/jobs/atmospheric-water-heater-40-gallon/old-water-heater-basement-before-replacement-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/atmospheric-water-heater-40-gallon/shot-1.jpg",
+        "original": "/images/jobs/atmospheric-water-heater-40-gallon/old-water-heater-basement-before-replacement.jpg",
         "alt": "Old water heater in a basement before replacement"
       },
       {
-        "src": "/images/jobs/atmospheric-water-heater-40-gallon/shot-2-900.webp",
+        "src": "/images/jobs/atmospheric-water-heater-40-gallon/new-40-gallon-atmospheric-water-heater-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/atmospheric-water-heater-40-gallon/shot-2.jpg",
+        "original": "/images/jobs/atmospheric-water-heater-40-gallon/new-40-gallon-atmospheric-water-heater.jpg",
         "alt": "New 40-gallon atmospheric water heater"
       },
       {
-        "src": "/images/jobs/atmospheric-water-heater-40-gallon/shot-3-900.webp",
+        "src": "/images/jobs/atmospheric-water-heater-40-gallon/new-water-heater-copper-piping-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/atmospheric-water-heater-40-gallon/shot-3.jpg",
+        "original": "/images/jobs/atmospheric-water-heater-40-gallon/new-water-heater-copper-piping.jpg",
         "alt": "New water heater with its copper piping"
       },
       {
-        "src": "/images/jobs/atmospheric-water-heater-40-gallon/shot-4-900.webp",
+        "src": "/images/jobs/atmospheric-water-heater-40-gallon/new-shower-head-hand-shower-tile-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/atmospheric-water-heater-40-gallon/shot-4.jpg",
+        "original": "/images/jobs/atmospheric-water-heater-40-gallon/new-shower-head-hand-shower-tile.jpg",
         "alt": "New shower head and hand shower on tile"
       }
     ]
@@ -686,17 +704,17 @@
     ],
     "photos": [
       {
-        "src": "/images/jobs/emergency-water-heater-beside-boiler/shot-1-900.webp",
+        "src": "/images/jobs/emergency-water-heater-beside-boiler/new-water-heater-green-cast-iron-boiler-900.webp",
         "width": 900,
         "height": 1188,
-        "original": "/images/jobs/emergency-water-heater-beside-boiler/shot-1.jpg",
+        "original": "/images/jobs/emergency-water-heater-beside-boiler/new-water-heater-green-cast-iron-boiler.jpg",
         "alt": "New water heater next to a green cast-iron boiler"
       },
       {
-        "src": "/images/jobs/emergency-water-heater-beside-boiler/shot-2-900.webp",
+        "src": "/images/jobs/emergency-water-heater-beside-boiler/close-view-new-water-heater-gas-piping-900.webp",
         "width": 900,
         "height": 1187,
-        "original": "/images/jobs/emergency-water-heater-beside-boiler/shot-2.jpg",
+        "original": "/images/jobs/emergency-water-heater-beside-boiler/close-view-new-water-heater-gas-piping.jpg",
         "alt": "Close view of the new water heater and its gas piping"
       }
     ]
@@ -712,24 +730,24 @@
     ],
     "photos": [
       {
-        "src": "/images/jobs/heat-pump-and-50-gallon-water-heaters/shot-1-900.webp",
+        "src": "/images/jobs/heat-pump-and-50-gallon-water-heaters/hybrid-heat-pump-water-heater-copper-piping-900.webp",
         "width": 900,
         "height": 1176,
-        "original": "/images/jobs/heat-pump-and-50-gallon-water-heaters/shot-1.jpg",
+        "original": "/images/jobs/heat-pump-and-50-gallon-water-heaters/hybrid-heat-pump-water-heater-copper-piping.jpg",
         "alt": "Hybrid heat pump water heater with copper piping"
       },
       {
-        "src": "/images/jobs/heat-pump-and-50-gallon-water-heaters/shot-2-900.webp",
+        "src": "/images/jobs/heat-pump-and-50-gallon-water-heaters/new-50-gallon-gas-water-heater-brick-900.webp",
         "width": 900,
         "height": 1176,
-        "original": "/images/jobs/heat-pump-and-50-gallon-water-heaters/shot-2.jpg",
+        "original": "/images/jobs/heat-pump-and-50-gallon-water-heaters/new-50-gallon-gas-water-heater-brick.jpg",
         "alt": "New 50-gallon gas water heater against a brick wall"
       },
       {
-        "src": "/images/jobs/heat-pump-and-50-gallon-water-heaters/shot-3-900.webp",
+        "src": "/images/jobs/heat-pump-and-50-gallon-water-heaters/outdoor-pool-bar-sink-served-ejector-pump-900.webp",
         "width": 900,
         "height": 1176,
-        "original": "/images/jobs/heat-pump-and-50-gallon-water-heaters/shot-3.jpg",
+        "original": "/images/jobs/heat-pump-and-50-gallon-water-heaters/outdoor-pool-bar-sink-served-ejector-pump.jpg",
         "alt": "Outdoor pool bar sink served by an ejector pump"
       }
     ]
@@ -742,17 +760,17 @@
     "date": "2026-06",
     "photos": [
       {
-        "src": "/images/jobs/indirect-tank-replacement-80-gallon/shot-1-900.webp",
+        "src": "/images/jobs/indirect-tank-replacement-80-gallon/new-80-gallon-indirect-tank-boiler-piping-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/indirect-tank-replacement-80-gallon/shot-1.jpg",
+        "original": "/images/jobs/indirect-tank-replacement-80-gallon/new-80-gallon-indirect-tank-boiler-piping.jpg",
         "alt": "New 80-gallon indirect tank beside the boiler piping"
       },
       {
-        "src": "/images/jobs/indirect-tank-replacement-80-gallon/shot-2-900.webp",
+        "src": "/images/jobs/indirect-tank-replacement-80-gallon/old-blue-tank-same-piping-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/indirect-tank-replacement-80-gallon/shot-2.jpg",
+        "original": "/images/jobs/indirect-tank-replacement-80-gallon/old-blue-tank-same-piping.jpg",
         "alt": "The old blue tank beside the same piping"
       }
     ]
@@ -768,24 +786,24 @@
     ],
     "photos": [
       {
-        "src": "/images/jobs/saturday-emergency-boiler-replacement/shot-1-900.webp",
+        "src": "/images/jobs/saturday-emergency-boiler-replacement/old-red-boiler-piping-before-replacement-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/saturday-emergency-boiler-replacement/shot-1.jpg",
+        "original": "/images/jobs/saturday-emergency-boiler-replacement/old-red-boiler-piping-before-replacement.jpg",
         "alt": "Old red boiler and piping before the replacement"
       },
       {
-        "src": "/images/jobs/saturday-emergency-boiler-replacement/shot-2-900.webp",
+        "src": "/images/jobs/saturday-emergency-boiler-replacement/new-blue-boiler-fresh-copper-piping-expansion-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/saturday-emergency-boiler-replacement/shot-2.jpg",
+        "original": "/images/jobs/saturday-emergency-boiler-replacement/new-blue-boiler-fresh-copper-piping-expansion.jpg",
         "alt": "New blue boiler with fresh copper piping and expansion tank"
       },
       {
-        "src": "/images/jobs/saturday-emergency-boiler-replacement/shot-3-900.webp",
+        "src": "/images/jobs/saturday-emergency-boiler-replacement/close-view-new-boiler-piping-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/saturday-emergency-boiler-replacement/shot-3.jpg",
+        "original": "/images/jobs/saturday-emergency-boiler-replacement/close-view-new-boiler-piping.jpg",
         "alt": "Close view of the new boiler piping"
       }
     ]
@@ -801,24 +819,24 @@
     ],
     "photos": [
       {
-        "src": "/images/jobs/boiler-circulator-and-indirect-zone/shot-1-900.webp",
+        "src": "/images/jobs/boiler-circulator-and-indirect-zone/zone-piping-blue-handled-valve-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/boiler-circulator-and-indirect-zone/shot-1.jpg",
+        "original": "/images/jobs/boiler-circulator-and-indirect-zone/zone-piping-blue-handled-valve.jpg",
         "alt": "Zone piping with a blue-handled valve"
       },
       {
-        "src": "/images/jobs/boiler-circulator-and-indirect-zone/shot-2-900.webp",
+        "src": "/images/jobs/boiler-circulator-and-indirect-zone/old-circulator-pump-indirect-zone-900.webp",
         "width": 900,
         "height": 1194,
-        "original": "/images/jobs/boiler-circulator-and-indirect-zone/shot-2.jpg",
+        "original": "/images/jobs/boiler-circulator-and-indirect-zone/old-circulator-pump-indirect-zone.jpg",
         "alt": "Old circulator pump on the indirect zone"
       },
       {
-        "src": "/images/jobs/boiler-circulator-and-indirect-zone/shot-3-900.webp",
+        "src": "/images/jobs/boiler-circulator-and-indirect-zone/new-circulator-pump-same-zone-900.webp",
         "width": 900,
         "height": 1199,
-        "original": "/images/jobs/boiler-circulator-and-indirect-zone/shot-3.jpg",
+        "original": "/images/jobs/boiler-circulator-and-indirect-zone/new-circulator-pump-same-zone.jpg",
         "alt": "New circulator pump on the same zone"
       }
     ]
@@ -834,17 +852,17 @@
     ],
     "photos": [
       {
-        "src": "/images/jobs/ejector-pump-basement-laundry/shot-1-900.webp",
+        "src": "/images/jobs/ejector-pump-basement-laundry/ejector-pump-basin-white-pvc-discharge-piping-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/ejector-pump-basement-laundry/shot-1.jpg",
+        "original": "/images/jobs/ejector-pump-basement-laundry/ejector-pump-basin-white-pvc-discharge-piping.jpg",
         "alt": "Ejector pump basin and white PVC discharge piping"
       },
       {
-        "src": "/images/jobs/ejector-pump-basement-laundry/shot-2-900.webp",
+        "src": "/images/jobs/ejector-pump-basement-laundry/washer-dryer-vent-run-basement-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/ejector-pump-basement-laundry/shot-2.jpg",
+        "original": "/images/jobs/ejector-pump-basement-laundry/washer-dryer-vent-run-basement.jpg",
         "alt": "Washer and dryer with vent run in the basement"
       }
     ]
@@ -860,10 +878,10 @@
     ],
     "photos": [
       {
-        "src": "/images/jobs/ejector-pump-swap/shot-1-900.webp",
+        "src": "/images/jobs/ejector-pump-swap/new-ejector-pump-basin-white-discharge-pipe-900.webp",
         "width": 720,
         "height": 960,
-        "original": "/images/jobs/ejector-pump-swap/shot-1.jpg",
+        "original": "/images/jobs/ejector-pump-swap/new-ejector-pump-basin-white-discharge-pipe.jpg",
         "alt": "New ejector pump in its basin with the white discharge pipe"
       }
     ]
@@ -879,18 +897,18 @@
     ],
     "photos": [
       {
-        "src": "/images/jobs/frost-free-hose-bib-swap/shot-1-900.webp",
+        "src": "/images/jobs/frost-free-hose-bib-swap/new-frost-free-hose-bib-vinyl-siding-900.webp",
         "width": 900,
         "height": 672,
-        "original": "/images/jobs/frost-free-hose-bib-swap/shot-1.jpg",
+        "original": "/images/jobs/frost-free-hose-bib-swap/new-frost-free-hose-bib-vinyl-siding.jpg",
         "alt": "New frost-free hose bib on vinyl siding",
         "edited": "Widened with Google Flow (surroundings only). The untouched photo is in the vault harvest folder."
       },
       {
-        "src": "/images/jobs/frost-free-hose-bib-swap/shot-2-900.webp",
+        "src": "/images/jobs/frost-free-hose-bib-swap/frost-free-hose-bib-hose-attached-900.webp",
         "width": 900,
         "height": 900,
-        "original": "/images/jobs/frost-free-hose-bib-swap/shot-2.jpg",
+        "original": "/images/jobs/frost-free-hose-bib-swap/frost-free-hose-bib-hose-attached.jpg",
         "alt": "Frost-free hose bib with a hose attached"
       }
     ]
@@ -903,17 +921,17 @@
     "date": "2026-08",
     "photos": [
       {
-        "src": "/images/jobs/jacuzzi-tub-to-walk-in-shower/shot-1-900.webp",
+        "src": "/images/jobs/jacuzzi-tub-to-walk-in-shower/bathroom-alcove-stripped-back-after-old-tub-900.webp",
         "width": 900,
         "height": 1196,
-        "original": "/images/jobs/jacuzzi-tub-to-walk-in-shower/shot-1.jpg",
+        "original": "/images/jobs/jacuzzi-tub-to-walk-in-shower/bathroom-alcove-stripped-back-after-old-tub.jpg",
         "alt": "Bathroom alcove stripped back after the old tub came out"
       },
       {
-        "src": "/images/jobs/jacuzzi-tub-to-walk-in-shower/shot-2-900.webp",
+        "src": "/images/jobs/jacuzzi-tub-to-walk-in-shower/new-walk-in-shower-stall-set-in-alcove-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/jacuzzi-tub-to-walk-in-shower/shot-2.jpg",
+        "original": "/images/jobs/jacuzzi-tub-to-walk-in-shower/new-walk-in-shower-stall-set-in-alcove.jpg",
         "alt": "New walk-in shower stall set in the alcove"
       }
     ]
@@ -926,24 +944,24 @@
     "date": "2026-08",
     "photos": [
       {
-        "src": "/images/jobs/whole-house-water-filter/shot-1-900.webp",
+        "src": "/images/jobs/whole-house-water-filter/supply-line-water-meter-before-filter-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/whole-house-water-filter/shot-1.jpg",
+        "original": "/images/jobs/whole-house-water-filter/supply-line-water-meter-before-filter.jpg",
         "alt": "Supply line and water meter before the filter"
       },
       {
-        "src": "/images/jobs/whole-house-water-filter/shot-2-900.webp",
+        "src": "/images/jobs/whole-house-water-filter/new-blue-filter-housing-copper-supply-line-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/whole-house-water-filter/shot-2.jpg",
+        "original": "/images/jobs/whole-house-water-filter/new-blue-filter-housing-copper-supply-line.jpg",
         "alt": "New blue filter housing on the copper supply line"
       },
       {
-        "src": "/images/jobs/whole-house-water-filter/shot-3-900.webp",
+        "src": "/images/jobs/whole-house-water-filter/filter-housing-carbon-tank-supply-line-900.webp",
         "width": 900,
         "height": 1200,
-        "original": "/images/jobs/whole-house-water-filter/shot-3.jpg",
+        "original": "/images/jobs/whole-house-water-filter/filter-housing-carbon-tank-supply-line.jpg",
         "alt": "Filter housing and carbon tank on the supply line"
       }
     ]

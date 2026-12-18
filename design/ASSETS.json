@@ -125,7 +125,7 @@
       "id": "hero-photos",
       "type": "photo",
       "path": "public/images/hero/{van-wide,van-tall,manifold,rough,finished,owner,wallpaper}-*.{avif,webp}",
-      "source": "Crops of Shane's own photos made by scripts/make-hero-photos.mjs (van-side.jpg; jobs/boiler-manifold-room/shot-1.jpg; jobs/kitchen-bath-remodel/shot-2.jpg and shot-3.jpg; shane.jpg in black and white; jobs/twin-water-heaters/shot-1.jpg blurred as a phone wallpaper). No retouching, no generated content, metadata (GPS) dropped",
+      "source": "Crops of Shane's own photos made by scripts/make-hero-photos.mjs (van-side.jpg; jobs/boiler-manifold-room/high-efficiency-boiler-indirect-tank-zone-manifold.jpg; jobs/kitchen-bath-remodel/finished-kitchen-gray-shaker-cabinets-stainless-range.jpg and rough-in-new-drain-lines-opened-floor.jpg; shane.jpg in black and white; jobs/twin-water-heaters/two-gas-water-heaters-side-by-side.jpg blurred as a phone wallpaper). No retouching, no generated content, metadata (GPS) dropped",
       "rights": "Supplied by Shane for his own site",
       "status": "pending",
       "notes": "Review only until Irving picks a hero"
